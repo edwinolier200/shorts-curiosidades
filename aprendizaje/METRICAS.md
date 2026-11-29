@@ -1,4 +1,18 @@
 # Métricas del canal (las actualiza el estudio semanal con TubeAlfred; datos públicos: vistas, likes, comentarios)
 
-| semana | video | publicado | vistas | likes | comentarios | likes/1000 vistas | nota |
-|---|---|---|---|---|---|---|---|
+| semana (medido) | video | publicado | vistas | likes | comentarios | likes/1000 vistas | duración | nota |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-29 | Escorpión de Higuita: ¿tú atajarías con los talones? | 2026-11-27 | 1247 | 12 | 1 | 9.6 | 72 s |  |
+| 2026-11-29 | ¿Aguantas 10 segundos en un pie? (Don Tito) | 2026-11-29 | 1156 | 11 | 0 | 9.5 | 65 s | publicado hace < 1 día |
+| 2026-11-29 | Colombia tiene casi 2.000 aves: ¿lo sabías? | 2026-11-26 | 1286 | 15 | 0 | 11.7 | 61 s |  |
+| 2026-11-29 | Shakira: la sacaron del coro y mira lo que pasó | 2026-11-25 | 1564 | 27 | 0 | 17.3 | 65 s |  |
+| 2026-11-29 | Ciudad de México se hunde más rápido que tus uñas | 2026-11-24 | 939 | 7 | 0 | 7.5 | 69 s |  |
+| 2026-11-29 | ¿Qué país tiene marina de guerra pero no tiene mar? (reto) | 2026-11-23 | 1172 | 11 | 5 | 9.4 | 43 s |  |
+| 2026-11-29 | Colombia: ¿el país con más aves del mundo? | 2026-11-22 | 907 | 12 | 0 | 13.2 | 45 s |  |
+| 2026-11-29 | 46 tarjetas rojas: el colombiano más expulsado | 2026-11-21 | 1171 | 12 | 0 | 10.2 | 51 s |  |
+| 2026-11-29 | Esta guerra duró menos que un partido de fútbol | 2026-11-19 | 95 | 4 | 0 | 42.1 | 46 s |  |
+| 2026-11-29 | El hombre que sobrevivió a 7 rayos | 2026-11-19 | 275 | 14 | 0 | 50.9 | 48 s |  |
+| 2026-11-29 | Pasó 382 días SIN COMER… | 2026-11-17 | 1207 | 24 | 1 | 19.9 | 46 s |  |
+| 2026-11-29 | Estuvo 11 días SIN DORMIR… | 2026-11-17 | 1131 | 24 | 2 | 21.2 | 49 s |  |
+
+Canal real: "Edin Tops", handle **@EdinTops16** (UCDuubcxo3t9V8HOnclNWZVw), 15 suscriptores el 2026-11-29. Datos públicos de TubeAlfred; las vistas son aproximadas.

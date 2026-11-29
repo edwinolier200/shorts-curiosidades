@@ -266,3 +266,6 @@ El usuario pidió que Don Tito presente los lunes. Se mantiene el estilo infogra
 - **Cierre:** Don Tito en primer plano anuncia el próximo lunes (ENLACE) como reto o pregunta + tarjeta final "@EdinTops · LUNES DEL CUERPO CON DON TITO" con remate musical.
 - La voz es la misma narración (Don Tito habla en primera persona o el narrador lo cita: "Don Tito siempre dice…").
 - Ejemplo de composición: examples/lunes_con_don_tito_film.js · aprendizaje/estilo_lunes_con_don_tito.png. Referencia completa de video: episodes/012-camina-despues-de-comer (Don Tito) + episodes/E02-el-secreto-de-tu-corazon (infografía del cuerpo).
+
+## Regla de comentarios (2026-11-29, a probar con datos)
+Cada video incluye UNA interacción con respuesta retrasada o con 2 bandos: "escribe tu respuesta ANTES de que se revele", "¿Colombia o Perú?", "¿siesta o vuelta a la cuadra?". En el estudio de la semana, el único reto así dio 5 de 9 comentarios. Evitar el "te leo en los comentarios" sin pregunta concreta.

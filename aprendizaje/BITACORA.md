@@ -27,3 +27,8 @@
 - Encontrado (transcripción con Whisper medium + análisis de los últimos segundos): "comprébalo", "mírete", "plecómetro/bucómetro", "Dontito"; frase del estudio enredada y sin "30 minutos"; tarjeta "adultos" vs voz "personas"; leyenda "caminando" antes de tiempo; valores del medidor sin "ejemplo"; final = 3 s de imagen quieta + música desvaneciéndose.
 - Arreglado en el video: frases reescritas con palabras fáciles ("haz la prueba", "medidor de azúcar"), toma de "Don Tito" claro, voz = pantalla, leyendas sincronizadas, "valores de ejemplo", escena de próxima prueba + tarjeta final + remate musical. QA 12/12 (antes 9/9 con el QA viejo, que no veía estos fallos).
 - Arreglado en el sistema: TTS rechaza palabras mal dichas y recorta/desvanece cada línea; QA con pronunciación (medium), final completo y cierre audible; score con remate; fin calculado desde la última palabra; reglas en PLAYBOOK.
+
+## 2026-11-29 · 015 Canal de Panamá (sesión diaria; recuperado de su resumen porque no pudo hacer push)
+- Mejora de hoy: mapas en estilo infografía en engine/maps.js (MAP.info*), barco portacontenedores dibujado (K.ship) y kit de comercio (shipTop, cart, priceTag, barrel, cloud, money, clothesTag, lock); recorte automático de colas de ruido al final de cada frase de la voz; setup.sh enlaza python3 al mismo Python que pip.
+- Resultado: mapa en 11 de 14 escenas, QA 12/12, 68,4 s, cambios visuales 16 por cada 10 s (012: 12,2).
+- PERDIDO: ese código quedó solo en la sesión diaria (commit 418ef19 sin push). Hay que rehacerlo cuando la rutina pueda guardar.
