@@ -3,7 +3,7 @@
 | prioridad | mejora | cómo medirla | estado |
 |---|---|---|---|
 | 0 | SISTEMA: que la rutina diaria pueda hacer push (añadir edwinolier200/shorts-curiosidades a las fuentes de la rutina) — sin esto las mejoras del motor se pierden | commits diarios en main | bloqueado: lo tiene que hacer el usuario en la configuración de la rutina |
-| 0 | Handle: unificar @EdinTops vs @EdinTops16 (marca de agua, descripciones, tarjeta final) | búsqueda del canal en YouTube encuentra el handle que mostramos | pendiente: confirmar con el usuario |
+| 0 | Handle: unificar @EdinTops vs @EdinTops16 (marca de agua, descripciones, tarjeta final) | búsqueda del canal en YouTube encuentra el handle que mostramos | hecho 2026-11-30: todo dice @EdinTops16 (ui.js HANDLE, PLAYBOOK, plantillas, tarea diaria) |
 | 1 | Adivinanza o pregunta de 2 bandos en cada video ("escribe tu respuesta antes de que se revele") | comentarios por video (hoy 0-2; el reto dio 5) | nuevo 29-nov |
 | 1 | Contar cada dato a través de una persona o del espectador (historias al límite / superación) | likes por 1000 vistas (personas: 17-21; lugar técnico: 7,5) | nuevo 29-nov |
 | 1 | Primer fotograma con gancho visual + texto grande (los primeros 2 s deciden si se quedan) | % de vistas que siguen viendo (Analytics del usuario) / revisión de la hoja | pendiente |

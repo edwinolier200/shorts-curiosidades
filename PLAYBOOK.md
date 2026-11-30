@@ -1,6 +1,6 @@
 # Playbook: un Short diario de curiosidades para Colombia y Latinoamérica
 
-Canal: **@EdinTops**. Úsalo en la marca de agua, en la descripción ("Suscríbete a @EdinTops") y en el texto de REDES.
+Canal: **@EdinTops16**. Úsalo en la marca de agua, en la descripción ("Suscríbete a @EdinTops16") y en el texto de REDES.
 
 Este repositorio produce un YouTube Short en español al día, listo para subir: vídeo vertical
 1080x1920, miniaturas, título, descripción, etiquetas y ajustes. Lo ejecuta una sesión programada
@@ -32,7 +32,7 @@ Inspirado en el lenguaje visual de los Shorts latinos que más crecen. Ejemplo c
   - `UI.statCard(ctx, '5.700 M $', 'lo que gana el canal en un año 🚢', t, t0)`: cada cifra clave va en una tarjeta azul oscuro con el número amarillo.
   - `UI.pill(...)` (PRECIO ↑) y `UI.stamp(...)` (EN PARO, CANCELADO) como remates visuales de los chistes.
   - `UI.stage(ctx)` dibuja el escenario de mesa de madera y fondo azul para objetos dibujados en código (podios, barras, contadores).
-  - `UI.watermark(ctx)`: pone **@EdinTops** (el @ del canal), pequeño, a media altura a la izquierda. Va en TODOS los vídeos.
+  - `UI.watermark(ctx)`: pone **@EdinTops16** (el @ del canal), pequeño, a media altura a la izquierda. Va en TODOS los vídeos.
 - Ritmo: un cambio visual cada 2-3 s (nuevo objeto, tarjeta, sello o movimiento de cámara). Cámara siempre con un acercamiento lento.
 - Lo que el usuario ve en YouTube tapa la parte de arriba (y < 260), la columna derecha (x > 930, y 1000-1700) y la parte de abajo (y > 1700): no pongas nada importante ahí.
 
@@ -239,7 +239,7 @@ Inspirado en el tipo de Short de salud práctica que más se comparte (ver apren
 - Las etiquetas en pantalla no pueden adelantarse a la voz (no escribir "caminando" antes de hablar de caminar). Valores inventados para ilustrar → "valores de ejemplo".
 - tools/tts_chatterbox.py ahora rechaza cualquier toma donde una palabra de 4+ letras no se oiga tal cual; si imprime "WARNING mal pronunciadas", REESCRIBE esa frase con palabras más fáciles (no la dejes así).
 **Final (nunca termina "cortado"):**
-- La última frase anuncia el próximo capítulo de la serie (enlace) y es seguida de una escena de cierre y una tarjeta final (@EdinTops + nombre de la serie + aviso si aplica) de ~1,4 s con un remate musical (score con "sting"; ya no se desvanece en silencio).
+- La última frase anuncia el próximo capítulo de la serie (enlace) y es seguida de una escena de cierre y una tarjeta final (@EdinTops16 + nombre de la serie + aviso si aplica) de ~1,4 s con un remate musical (score con "sting"; ya no se desvanece en silencio).
 - El final del video se calcula desde la ÚLTIMA PALABRA hablada (+1,7 s), nunca desde la duración del archivo de voz (que puede traer silencio).
 - tools/qa.py revisa: pronunciación palabra por palabra (modelo medium), voz que termina 0,8-2,5 s antes del final y último segundo audible. Un ❌ en cualquiera de esos tres bloquea la entrega.
 
@@ -263,7 +263,7 @@ El usuario pidió que Don Tito presente los lunes. Se mantiene el estilo infogra
 - **Apertura (0-3 s):** Don Tito en primer plano o en la esquina lanza el gancho (Fórmulas de gancho Don Tito) y aparece un rótulo pequeño "LUNES DEL CUERPO".
 - **Durante el video:** el órgano dibujado es el protagonista en el centro; Don Tito queda en la esquina inferior izquierda (≈ 560 px), mirando al órgano, y reacciona (mood 'wow' en el dato más sorprendente, 'serious' en las advertencias). No debe tapar el órgano, los datos ni los subtítulos.
 - **Regla de Don Tito:** cada lunes deja una frase memorable de una línea (en una tarjeta dorada) que resume la curiosidad.
-- **Cierre:** Don Tito en primer plano anuncia el próximo lunes (ENLACE) como reto o pregunta + tarjeta final "@EdinTops · LUNES DEL CUERPO CON DON TITO" con remate musical.
+- **Cierre:** Don Tito en primer plano anuncia el próximo lunes (ENLACE) como reto o pregunta + tarjeta final "@EdinTops16 · LUNES DEL CUERPO CON DON TITO" con remate musical.
 - La voz es la misma narración (Don Tito habla en primera persona o el narrador lo cita: "Don Tito siempre dice…").
 - Ejemplo de composición: examples/lunes_con_don_tito_film.js · aprendizaje/estilo_lunes_con_don_tito.png. Referencia completa de video: episodes/012-camina-despues-de-comer (Don Tito) + episodes/E02-el-secreto-de-tu-corazon (infografía del cuerpo).
 

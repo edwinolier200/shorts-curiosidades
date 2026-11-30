@@ -1,6 +1,6 @@
 ---
 name: mejora-continua
-description: Ciclo diario de mejora del canal @EdinTops. Úsalo SIEMPRE al producir el Short del día (y cuando el usuario pida mejorar los videos o aprender de los resultados) — antes de escribir el guion y después de renderizar. Mide el video anterior, aprende de los datos y de la competencia, aplica UNA mejora concreta y reutilizable al motor, y deja todo registrado en aprendizaje/.
+description: Ciclo diario de mejora del canal @EdinTops16. Úsalo SIEMPRE al producir el Short del día (y cuando el usuario pida mejorar los videos o aprender de los resultados) — antes de escribir el guion y después de renderizar. Mide el video anterior, aprende de los datos y de la competencia, aplica UNA mejora concreta y reutilizable al motor, y deja todo registrado en aprendizaje/.
 ---
 
 # Mejora continua (un poco mejor cada día)
