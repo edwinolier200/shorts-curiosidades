@@ -269,3 +269,19 @@ El usuario pidió que Don Tito presente los lunes. Se mantiene el estilo infogra
 
 ## Regla de comentarios (2026-11-29, a probar con datos)
 Cada video incluye UNA interacción con respuesta retrasada o con 2 bandos: "escribe tu respuesta ANTES de que se revele", "¿Colombia o Perú?", "¿siesta o vuelta a la cuadra?". En el estudio de la semana, el único reto así dio 5 de 9 comentarios. Evitar el "te leo en los comentarios" sin pregunta concreta.
+
+## Parrilla v7 (desde 2026-12-02): temas virales de salud, fitness, alimentación, autocuidado y artistas
+Investigación del 2026-12-01 (vidIQ, Shorts en español de las 2 últimas semanas, crecimiento por hora): "El ejercicio que chupa el azúcar en la sangre después de comer" 763 mil vistas en 2 días · "Chocolates buenos y malos para la salud" 1,6 M (14 s) · "5 raíces poderosas… ¡la número 1 te sorprenderá!" 644 mil (canal de 1.700 subs) · "11 hábitos para envejecer sano" 174 mil · "¿Entrenar diario destruye tus ganancias?" 271 mil · "El músculo que más cambia tu silueta" 92 mil (canal de 117 subs) · Artistas: "La cantante de los 90 que murió mientras dormía" 454 mil · "Artistas que solo tuvieron 1 canción viral" 233 mil (292 comentarios) · "3 cantantes que hicieron doblaje" 210 mil. Referente de estrategia del usuario: Reel "La rutina de Tom Holland para Spider-Man" (@curiosotactico): 48,8 mil me gusta, 32,5 mil GUARDADOS, 9,6 mil compartidos.
+**Voz:** acento de España (voices/narrador.wav = referencia en español de España; Chatterbox la imita). Muestras en aprendizaje/voces_espana/.
+### 🍫 Martes · ¿Bueno o malo? (15-35 s)
+Gancho: "Panes: los buenos y los malos para tu salud". 4-6 productos de la vida diaria latina, cada uno con ✓ verde o ✗ rojo y el porqué en 5 palabras (azúcar, fibra, sal, ultraprocesado). Ritmo rapidísimo (1 producto cada 3-4 s), el peor al final. Comentarios: "¿Cuál comes tú?". Cifras con fuente (etiquetas nutricionales típicas, OMS: azúcares libres < 10 % de la energía). Nunca marcas comerciales: productos genéricos dibujados.
+### 🎤 Miércoles · Artistas virales (35-60 s)
+Historias verificadas de cantantes (antes de la fama, el origen de un nombre o de un éxito, récords). Gancho con el espectador ("¿Te imaginas a Bad Bunny empacándote el mercado?"). NUNCA su cara ni un dibujo parecido: objetos icónicos (micrófono, disco, el lugar), siluetas genéricas, contadores. Sin fragmentos de canciones con derechos: solo nuestra música.
+### 🥊 Viernes · ¿Aguantas la rutina de…? (30-45 s) — estrategia del Reel de referencia
+1) Gancho "FAMOSO hace X… y tú revientas por UN SOLO ERROR" con marcador FAMOSO n | RONDA | TÚ ? (athlete2d.scoreboard). 2) La rutina en tarjetas apiladas (A.card con mini atleta). 3) Fuente en pantalla. 4) Técnica correcta con ✓/✗. 5) EL ERROR (✗ grande) y 6) la solución con contador de repeticiones (A.repPill). 7) Versión para principiantes (seguridad). 8) "¿Cuántas rondas aguantas?" (comentarios) + "GUÁRDALO para tu próximo entrenamiento" (los guardados son la métrica clave) + compartir. Personaje: engine/athlete2d.js (atleta genérico "TÚ", nunca parecido al famoso). Música: tools/score_workout.py. Piloto: episodes/020-rutina-mike-tyson.
+### 🌱 Sábado · Top 5 de autocuidado (30-50 s)
+Cuenta regresiva 5→1 con "y el número 1 te va a sorprender" en el gancho (y que de verdad sorprenda). Hábitos/alimentos con evidencia (2 fuentes médicas), un dibujo por punto, contador grande. Comentarios: "¿Cuántos haces tú?". Llamada a GUARDAR.
+### 🤯 Domingo · ¿Qué le pasa a tu cuerpo si…? (40-60 s)
+Línea de tiempo (día 1 → semana → mes) con el cuerpo dibujado (organs2d/props2d) cambiando. Solo efectos con evidencia; nada de promesas milagro.
+### Para todas
+Fórmulas de gancho Don Tito, Regla de comentarios, Reglas de LENGUAJE y FINAL, y pedir GUARDAR en los videos útiles (rutinas, listas, pruebas): es lo que más comparte la gente en salud.
