@@ -22,7 +22,7 @@ T=dict(tyson=at(1,'tyson'), diez=at(1,'diez'), revientas=at(1,'revientas'), erro
  empezando=at(9,'empezando'), mitad2=at(9,'mitad'),
  cuantas=at(10,'cuántas'), comentarios=at(10,'comentarios'),
  guardalo=at(11,'guárdalo'), amigo=at(11,'amigo'), todos=at(11,'todos'),
- proximo=at(12,'próximo'), navy=at(12,'navy'),
+ proximo=at(12,'próximo'), navy=at(12,'soldado'),
  end=round(d['segments'][-1]['end']+1.7,2))
 json.dump({"S":S,"T":T,"twist_scene":6},open('timing.json','w'),indent=1)
 print(S); print(T)

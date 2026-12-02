@@ -1,7 +1,7 @@
 import json,re
 d=json.load(open('vo.json'))
 REP=[("diez veces","10 veces"),("Doscientos abdominales,","200 abdominales,"),("cincuenta fondos,","50 fondos,"),("cincuenta flexiones","50 flexiones"),("cincuenta encogimientos","50 encogimientos"),("diez rondas,","10 rondas,"),("seis días","6 días"),("dos mil abdominales","2.000 abdominales"),("quinientas flexiones","500 flexiones"),("diez flexiones,","10 flexiones,"),("diez segundos,","10 segundos,")]
-KEY={"Tyson","10","error.","200","50","rondas,","6","2.000","500","pecho","tabla.","barriga,","cuello.","error:","tirón.","brazos","Pártelo:","respira","10","empezando,","mitad","rondas","comentarios.","Guárdalo","amigo","próximo:","Navy","SEAL?"}
+KEY={"Tyson","10","error.","200","50","rondas,","6","2.000","500","pecho","tabla.","barriga,","cuello.","error:","tirón.","brazos","Pártelo:","respira","10","empezando,","mitad","rondas","comentarios.","Guárdalo","amigo","próximo:","soldado","élite?"}
 out=[]
 for s in d['segments']:
     toks=[(w['w'],w['t']) for w in s['words']]

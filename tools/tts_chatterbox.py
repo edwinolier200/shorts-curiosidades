@@ -22,7 +22,7 @@ def words(s):
     out = []
     for w in norm(s):
         out += norm(num2words(int(w), lang='es')) if w.isdigit() else [w]
-    return out
+    return [re.sub(r'ientas$', 'ientos', w) for w in out]   # doscientas/quinientas == 200/500
 def score(audio, sr, text):
     """(ratio, bad words): bad = script words of 4+ letters that Whisper did not hear as written (mispronounced,
     swallowed or cut). Names may be heard glued ("dontito"), so a word also counts if it appears inside the glued text."""

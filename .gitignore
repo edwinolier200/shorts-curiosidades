@@ -8,3 +8,4 @@ package-lock.json
 episodes/zz-*/
 
 !voices/narrador.wav
+voices/piper/

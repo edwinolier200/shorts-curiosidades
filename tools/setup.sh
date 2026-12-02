@@ -23,3 +23,6 @@ snapshot_download('latent-consistency/lcm-lora-ssd-1b')"
 echo "setup ok"
 # 3-D cinematic style (three.js via engine/gl.js; served from /node_modules by render.mjs)
 [ -d node_modules/three ] || npm i --no-audit --no-fund three@0.170.0 opentype.js@1.3.4
+
+# channel voice (Piper es_ES davefx): python package + model (downloaded on first use by tools/tts_piper.py)
+python3 -c "import piper" 2>/dev/null || pip install -q piper-tts

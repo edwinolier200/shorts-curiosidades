@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
-# Voice (Chatterbox multilingual by default; VOICE=kokoro for the old Kokoro em_alex) -> word alignment -> timing.json -> captions.json -> music + beats.json -> film.json duration.
+# Voice (Piper es_ES davefx, Spain, by default; VOICE=chatterbox or VOICE=kokoro for the older voices) -> word alignment -> timing.json -> captions.json -> music + beats.json -> film.json duration.
 #   bash tools/build_audio.sh episodes/<slug>
 set -eo pipefail; export HF_HUB_DISABLE_XET=1; R=$PWD; E=$1
 cd $E/audio
-if [ "${VOICE:-chatterbox}" = kokoro ]; then
+if [ "${VOICE:-piper}" = piper ]; then            # channel voice since 2026-12-02: Piper es_ES davefx (Spain, man)
+  python3 $R/tools/tts_piper.py 2>&1 | grep -E "^[0-9]+ |WARNING|Error|error"
+elif [ "${VOICE}" = kokoro ]; then
   $R/.kenv/bin/python kokoro_lines.py 2>&1 | grep -E "^[0-9]+ |Error"
 else
   PYTHONPATH=$R/tools/shim python3 $R/tools/tts_chatterbox.py 2>&1 | grep -E "^[0-9]+ |Error|error"

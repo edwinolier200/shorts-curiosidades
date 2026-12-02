@@ -58,7 +58,7 @@ M.film({
 
     // 1 · hook: athlete grinding push-ups, scoreboard TYSON 10 vs TÚ ?, red ✗ on "error"
     const k1 = show(t, 0, S[1]);
-    if (k1 > 0) { pop(ctx, k1, 540, 1420, () => A.athlete(ctx, 0, 0, 980, { pose: 'pushup', p: rep(1.3), effort: clamp(t / 3), face: t > T.revientas ? 'strain' : 'ok' }));
+    if (k1 > 0) { pop(ctx, k1, 500, 1460, () => A.athlete(ctx, 0, 0, 760, { pose: 'pushup', p: rep(1.3), effort: clamp(t / 3), face: t > T.revientas ? 'strain' : 'ok' }));
       A.scoreboard(ctx, 540, 640, 'MIKE TYSON', '10', '1', t > T.revientas ? '0' : '?', show(t, 0.05, S[1]));
       A.mark(ctx, 860, 900, 70, 'x', show(t, T.error - 0.05, S[1], SPRING.bouncy)); }
 
@@ -86,27 +86,27 @@ M.film({
 
     // 5 · push-up form: chest near the floor + straight body
     const k5 = show(t, S[4], S[5]);
-    if (k5 > 0) { pop(ctx, k5, 540, 1380, () => { A.athlete(ctx, 0, 0, 1000, { pose: 'pushup', p: rep(0.6), effort: 0.4 });
+    if (k5 > 0) { pop(ctx, k5, 500, 1420, () => { A.athlete(ctx, 0, 0, 780, { pose: 'pushup', p: rep(0.6), effort: 0.4 });
         ctx.setLineDash([22, 16]); ctx.strokeStyle = '#3BE37A'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(-470, -150); ctx.lineTo(420, -340); ctx.stroke(); ctx.setLineDash([]); });
       A.mark(ctx, 540, 820, 80, 'ok', show(t, T.tabla - 0.1, S[5], SPRING.bouncy)); bigText(ctx, 'CUERPO RECTO', 540, 980, 64, show(t, T.tabla - 0.1, S[5]), '#7CF2A8'); }
 
     // 6 · sit-up form: lift with the belly, not pulling the neck
     const k6 = show(t, S[5], S[6]);
-    if (k6 > 0) { pop(ctx, k6, 540, 1420, () => A.athlete(ctx, 0, 0, 1000, { pose: 'situp', p: rep(0.7), effort: 0.4 }));
+    if (k6 > 0) { pop(ctx, k6, 520, 1460, () => A.athlete(ctx, 0, 0, 800, { pose: 'situp', p: rep(0.7), effort: 0.4 }));
       A.mark(ctx, 330, 820, 70, 'x', show(t, T.cuello - 0.4, S[6])); bigText(ctx, 'NO JALES EL CUELLO', 540, 980, 58, show(t, T.cuello - 0.4, S[6]), '#FF8A8A');
       A.mark(ctx, 750, 820, 70, 'ok', show(t, T.barriga - 0.1, S[6])); }
 
     // 7 · the error: all at once → arms give up halfway
     const k7 = show(t, S[6], S[7]);
     if (k7 > 0) { const fast = clamp((t - S[6]) / (T.mitad - S[6] + 0.01)), dead = t > T.brazos;
-      pop(ctx, k7, 540, 1420, () => A.athlete(ctx, 0, 0, 1000, { pose: 'pushup', p: dead ? 0.5 : rep(2.2), effort: 0.6 + 0.4 * fast, face: dead ? 'dead' : 'strain' }));
+      pop(ctx, k7, 500, 1460, () => A.athlete(ctx, 0, 0, 760, { pose: 'pushup', p: dead ? 0.5 : rep(2.2), effort: 0.6 + 0.4 * fast, face: dead ? 'dead' : 'strain' }));
       A.repPill(ctx, 540, 820, Math.min(25, Math.floor(fast * 25) + 1), show(t, S[6] + 0.1, S[7]), { size: 70 });
       A.mark(ctx, 540, 640, 90, 'x', show(t, T.error2 - 0.05, S[7], SPRING.bouncy)); bigText(ctx, 'DE UN TIRÓN', 540, 1000, 70, show(t, T.tiron - 0.1, S[7]), '#FF8A8A'); }
 
     // 8 · the fix: 10 reps → breathe 10 s → again (rep counter + rest ring)
     const k8 = show(t, S[7], S[8]);
     if (k8 > 0) { const n = Math.min(10, Math.floor((t - T.partelo) / 0.13) + 1), resting = t > T.respira - 0.1 && t < T.otra;
-      pop(ctx, k8, 540, 1420, () => A.athlete(ctx, 0, 0, 1000, { pose: resting ? 'stand' : 'pushup', p: resting ? 0 : rep(1.6), effort: 0.3 }));
+      pop(ctx, k8, 500, 1560, () => A.athlete(ctx, 0, 0, resting ? 460 : 760, { pose: resting ? 'stand' : 'pushup', p: resting ? 0 : rep(1.6), effort: 0.3 }));
       if (!resting) A.repPill(ctx, 540, 820, Math.max(1, n), k8, { done: n >= 10, size: 70 });
       if (resting) { const rp = clamp((t - T.respira + 0.1) / Math.max(0.5, T.otra - T.respira)); ctx.save(); ctx.translate(540, 820); ctx.lineWidth = 22; ctx.strokeStyle = 'rgba(255,255,255,0.15)'; ctx.beginPath(); ctx.arc(0, 0, 110, 0, 6.283); ctx.stroke();
         ctx.strokeStyle = '#4DA3FF'; ctx.beginPath(); ctx.arc(0, 0, 110, -Math.PI / 2, -Math.PI / 2 + rp * 6.283); ctx.stroke(); ctx.font = font(64, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText('10 s', 0, 22); ctx.restore();
@@ -122,9 +122,9 @@ M.film({
 
     // 10 · comments: how many rounds would YOU last?
     const k10 = show(t, S[9], S[10]);
-    if (k10 > 0) { pop(ctx, k10, 540, 1420, () => A.athlete(ctx, 0, 0, 900, { pose: 'stand', effort: 0.5, face: 'strain' }));
+    if (k10 > 0) { pop(ctx, k10, 540, 1600, () => A.athlete(ctx, 0, 0, 460, { pose: 'stand', effort: 0.5, face: 'strain' }));
       A.scoreboard(ctx, 540, 640, 'MIKE TYSON', '10', 'RONDAS', `¿${Math.floor(t * 4) % 2 ? '?' : ''}?`, k10, { midLabel: '' });
-      bigText(ctx, '¿CUÁNTAS RONDAS?', 540, 880, 76, show(t, T.cuantas - 0.1, S[10], SPRING.bouncy), GOLD); bigText(ctx, 'ESCRÍBELO ABAJO 👇', 540, 980, 52, show(t, T.comentarios - 0.1, S[10])); }
+      bigText(ctx, '¿CUÁNTAS RONDAS?', 540, 880, 76, show(t, T.cuantas - 0.1, S[10], SPRING.bouncy), GOLD); bigText(ctx, 'ESCRÍBELO EN LOS COMENTARIOS', 540, 980, 52, show(t, T.comentarios - 0.1, S[10])); }
 
     // 11 · save it + share it
     const k11 = show(t, S[10], S[11]);
@@ -133,12 +133,12 @@ M.film({
 
     // 12 · next episode teaser → closing card
     const k12 = show(t, S[11], T.end - 1.4);
-    if (k12 > 0) { pop(ctx, k12, 540, 1420, () => A.athlete(ctx, 0, 0, 800, { pose: 'pullup', p: rep(0.8), effort: 0.6 }));
-      bigText(ctx, 'PRÓXIMO:', 540, 620, 64, show(t, T.proximo - 0.1, T.end - 1.4), '#9CCBFF'); bigText(ctx, '¿LA RUTINA DE LOS NAVY SEAL?', 540, 720, 62, show(t, T.navy - 0.1, T.end - 1.4, SPRING.bouncy), GOLD); }
+    if (k12 > 0) { pop(ctx, k12, 540, 1640, () => A.athlete(ctx, 0, 0, 520, { pose: 'pullup', p: rep(0.8), effort: 0.6 }));
+      bigText(ctx, 'PRÓXIMO:', 540, 620, 64, show(t, T.proximo - 0.1, T.end - 1.4), '#9CCBFF'); bigText(ctx, 'RETO MURPH (NAVY SEAL)', 540, 720, 62, show(t, T.navy - 0.1, T.end - 1.4, SPRING.bouncy), GOLD); }
     const kEnd = show(t, T.end - 1.4);
     if (kEnd > 0) { ctx.save(); ctx.globalAlpha = kEnd; ctx.fillStyle = 'rgba(18,14,40,0.92)'; ctx.fillRect(0, 0, W, H); ctx.restore();
       bigText(ctx, '@EdinTops16', 540, 700, 96, kEnd, GOLD); bigText(ctx, '¿AGUANTAS LA RUTINA DE…?', 540, 800, 54, kEnd);
-      pop(ctx, kEnd, 540, 1300, () => A.athlete(ctx, 0, 0, 640, { pose: 'stand', effort: 0.2 }));
+      pop(ctx, kEnd, 540, 1420, () => A.athlete(ctx, 0, 0, 420, { pose: 'stand', effort: 0.2 }));
       ctx.save(); ctx.globalAlpha = kEnd * 0.9; ctx.font = font(30, 800, 'UI'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText('Si tienes una lesión o sientes dolor, consulta a un profesional.', W / 2, 1500); ctx.restore(); }
 
     if (t < T.end - 1.4) { karaoke(ctx, t); UI.watermark(ctx, undefined, { y: 470 }); }

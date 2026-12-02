@@ -52,6 +52,7 @@ try:
         hw = []
         for w in norm(heard): hw += norm(num2words(int(w), lang='es')) if w.isdigit() else [w]
         match = round(difflib.SequenceMatcher(None, script, hw).ratio(), 3)
+        g = lambda L: [re.sub(r'ientas$', 'ientos', w) for w in L]; script, hw = g(script), g(hw)   # quinientas == 500
         glued = ''.join(hw)
         misheard = sorted({w for w in script if len(w) >= 4 and w not in hw and w not in glued})
     open(os.path.join(out, 'transcripcion.txt'), 'w').write(heard)

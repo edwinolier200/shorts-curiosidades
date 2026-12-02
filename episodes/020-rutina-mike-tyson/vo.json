@@ -1,0 +1,757 @@
+{
+ "duration": 49.159,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 5.109,
+   "text": "Mike Tyson repetía este circuito diez veces al día, y tú revientas en la primera ronda por un solo error.",
+   "words": [
+    {
+     "w": "Mike",
+     "t": 0.25
+    },
+    {
+     "w": "Tyson",
+     "t": 0.61
+    },
+    {
+     "w": "repetía",
+     "t": 1.05
+    },
+    {
+     "w": "este",
+     "t": 1.13
+    },
+    {
+     "w": "circuito",
+     "t": 1.27
+    },
+    {
+     "w": "diez",
+     "t": 1.73
+    },
+    {
+     "w": "veces",
+     "t": 1.85
+    },
+    {
+     "w": "al",
+     "t": 2.09
+    },
+    {
+     "w": "día,",
+     "t": 2.27
+    },
+    {
+     "w": "y",
+     "t": 2.47
+    },
+    {
+     "w": "tú",
+     "t": 2.85
+    },
+    {
+     "w": "revientas",
+     "t": 2.99
+    },
+    {
+     "w": "en",
+     "t": 3.47
+    },
+    {
+     "w": "la",
+     "t": 3.55
+    },
+    {
+     "w": "primera",
+     "t": 3.63
+    },
+    {
+     "w": "ronda",
+     "t": 3.83
+    },
+    {
+     "w": "por",
+     "t": 4.21
+    },
+    {
+     "w": "un",
+     "t": 4.37
+    },
+    {
+     "w": "solo",
+     "t": 4.49
+    },
+    {
+     "w": "error.",
+     "t": 4.65
+    }
+   ],
+   "heard": " Miquetís  un  repetí  a  este  circuito  diez  veces  al  día  y  tú  revientas  a  la  primera  ronda  por  un  solo  error.",
+   "match": 0.8
+  },
+  {
+   "i": 2,
+   "start": 5.229,
+   "end": 9.903,
+   "text": "Doscientos abdominales, cincuenta fondos, cincuenta flexiones y cincuenta encogimientos de hombros.",
+   "words": [
+    {
+     "w": "Doscientos",
+     "t": 5.229
+    },
+    {
+     "w": "abdominales,",
+     "t": 5.529
+    },
+    {
+     "w": "cincuenta",
+     "t": 6.529
+    },
+    {
+     "w": "fondos,",
+     "t": 6.729
+    },
+    {
+     "w": "cincuenta",
+     "t": 7.429
+    },
+    {
+     "w": "flexiones",
+     "t": 7.669
+    },
+    {
+     "w": "y",
+     "t": 8.229
+    },
+    {
+     "w": "cincuenta",
+     "t": 8.409
+    },
+    {
+     "w": "encogimientos",
+     "t": 8.569
+    },
+    {
+     "w": "de",
+     "t": 9.229
+    },
+    {
+     "w": "hombros.",
+     "t": 9.409
+    }
+   ],
+   "heard": " 200  abdominales,  50  fondos,  50  flexiones  y  50  encogimientos  de  hombros.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 10.023,
+   "end": 15.893,
+   "text": "Así lo contó un terapeuta que trabajó con él: diez rondas, seis días a la semana, cuando preparaba una pelea.",
+   "words": [
+    {
+     "w": "Así",
+     "t": 10.023
+    },
+    {
+     "w": "lo",
+     "t": 10.183
+    },
+    {
+     "w": "contó",
+     "t": 10.283
+    },
+    {
+     "w": "un",
+     "t": 10.683
+    },
+    {
+     "w": "terapeuta",
+     "t": 10.743
+    },
+    {
+     "w": "que",
+     "t": 11.243
+    },
+    {
+     "w": "trabajó",
+     "t": 11.403
+    },
+    {
+     "w": "con",
+     "t": 11.783
+    },
+    {
+     "w": "él:",
+     "t": 11.923
+    },
+    {
+     "w": "diez",
+     "t": 12.083
+    },
+    {
+     "w": "rondas,",
+     "t": 12.623
+    },
+    {
+     "w": "seis",
+     "t": 13.163
+    },
+    {
+     "w": "días",
+     "t": 13.503
+    },
+    {
+     "w": "a",
+     "t": 13.723
+    },
+    {
+     "w": "la",
+     "t": 13.903
+    },
+    {
+     "w": "semana,",
+     "t": 13.983
+    },
+    {
+     "w": "cuando",
+     "t": 14.263
+    },
+    {
+     "w": "preparaba",
+     "t": 14.763
+    },
+    {
+     "w": "una",
+     "t": 15.303
+    },
+    {
+     "w": "pelea.",
+     "t": 15.443
+    }
+   ],
+   "heard": " ha  sido  contó  un  teraperta  que  trabajó  con  él  10  rondas  6  días  a  la  semana  cuando  preparaba  una  pelea.",
+   "match": 0.85
+  },
+  {
+   "i": 4,
+   "start": 16.013,
+   "end": 19.279,
+   "text": "Eso son dos mil abdominales y quinientas flexiones en un solo día.",
+   "words": [
+    {
+     "w": "Eso",
+     "t": 16.013
+    },
+    {
+     "w": "son",
+     "t": 16.273
+    },
+    {
+     "w": "dos",
+     "t": 16.393
+    },
+    {
+     "w": "mil",
+     "t": 16.613
+    },
+    {
+     "w": "abdominales",
+     "t": 16.793
+    },
+    {
+     "w": "y",
+     "t": 17.413
+    },
+    {
+     "w": "quinientas",
+     "t": 17.493
+    },
+    {
+     "w": "flexiones",
+     "t": 17.753
+    },
+    {
+     "w": "en",
+     "t": 18.373
+    },
+    {
+     "w": "un",
+     "t": 18.613
+    },
+    {
+     "w": "solo",
+     "t": 18.713
+    },
+    {
+     "w": "día.",
+     "t": 18.913
+    }
+   ],
+   "heard": " Estos  son  2 .000  abdominales  y  500  flexiones  en  un  solo  día.",
+   "match": 0.75
+  },
+  {
+   "i": 5,
+   "start": 19.399,
+   "end": 22.894,
+   "text": "Flexiones: pecho cerca del suelo y el cuerpo recto como una tabla.",
+   "words": [
+    {
+     "w": "Flexiones:",
+     "t": 19.399
+    },
+    {
+     "w": "pecho",
+     "t": 20.159
+    },
+    {
+     "w": "cerca",
+     "t": 20.419
+    },
+    {
+     "w": "del",
+     "t": 20.579
+    },
+    {
+     "w": "suelo",
+     "t": 20.819
+    },
+    {
+     "w": "y",
+     "t": 21.159
+    },
+    {
+     "w": "el",
+     "t": 21.279
+    },
+    {
+     "w": "cuerpo",
+     "t": 21.379
+    },
+    {
+     "w": "recto",
+     "t": 21.579
+    },
+    {
+     "w": "como",
+     "t": 22.019
+    },
+    {
+     "w": "una",
+     "t": 22.199
+    },
+    {
+     "w": "tabla.",
+     "t": 22.399
+    }
+   ],
+   "heard": " flexiones,  pecho  cerca  del  suelo  y  el  cuerpo  recto  como  una  tabla.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 23.014,
+   "end": 26.137,
+   "text": "Abdominales: sube con la barriga, no jalando el cuello.",
+   "words": [
+    {
+     "w": "Abdominales:",
+     "t": 23.014
+    },
+    {
+     "w": "sube",
+     "t": 23.954
+    },
+    {
+     "w": "con",
+     "t": 24.194
+    },
+    {
+     "w": "la",
+     "t": 24.354
+    },
+    {
+     "w": "barriga,",
+     "t": 24.454
+    },
+    {
+     "w": "no",
+     "t": 25.174
+    },
+    {
+     "w": "jalando",
+     "t": 25.274
+    },
+    {
+     "w": "el",
+     "t": 25.654
+    },
+    {
+     "w": "cuello.",
+     "t": 25.774
+    }
+   ],
+   "heard": " abdominales,  sube  con  la  barriga,  no  jalando  el  cuello.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 26.257,
+   "end": 30.424,
+   "text": "Y el error: hacerlo todo de un tirón. A la mitad, tus brazos ya no pueden más.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 26.257
+    },
+    {
+     "w": "el",
+     "t": 26.337
+    },
+    {
+     "w": "error:",
+     "t": 26.437
+    },
+    {
+     "w": "hacerlo",
+     "t": 26.837
+    },
+    {
+     "w": "todo",
+     "t": 27.117
+    },
+    {
+     "w": "de",
+     "t": 27.397
+    },
+    {
+     "w": "un",
+     "t": 27.597
+    },
+    {
+     "w": "tirón.",
+     "t": 27.677
+    },
+    {
+     "w": "A",
+     "t": 28.317
+    },
+    {
+     "w": "la",
+     "t": 28.357
+    },
+    {
+     "w": "mitad,",
+     "t": 28.597
+    },
+    {
+     "w": "tus",
+     "t": 29.037
+    },
+    {
+     "w": "brazos",
+     "t": 29.117
+    },
+    {
+     "w": "ya",
+     "t": 29.457
+    },
+    {
+     "w": "no",
+     "t": 29.617
+    },
+    {
+     "w": "pueden",
+     "t": 29.737
+    },
+    {
+     "w": "más.",
+     "t": 29.957
+    }
+   ],
+   "heard": " Y  el  error,  hacerlo  todo  de  un  tirón.  Ahora  mitad,  tus  brazos  ya  no  pueden  más.",
+   "match": 0.88
+  },
+  {
+   "i": 8,
+   "start": 30.544,
+   "end": 33.83,
+   "text": "Pártelo: diez flexiones, respira diez segundos, y otra vez.",
+   "words": [
+    {
+     "w": "Pártelo:",
+     "t": 30.544
+    },
+    {
+     "w": "diez",
+     "t": 30.904
+    },
+    {
+     "w": "flexiones,",
+     "t": 31.264
+    },
+    {
+     "w": "respira",
+     "t": 31.924
+    },
+    {
+     "w": "diez",
+     "t": 32.364
+    },
+    {
+     "w": "segundos,",
+     "t": 32.524
+    },
+    {
+     "w": "y",
+     "t": 32.904
+    },
+    {
+     "w": "otra",
+     "t": 33.364
+    },
+    {
+     "w": "vez.",
+     "t": 33.484
+    }
+   ],
+   "heard": " Compártelo  10  flexiones,  respira  10  segundos  y  otra  vez.",
+   "match": 0.89
+  },
+  {
+   "i": 9,
+   "start": 33.95,
+   "end": 36.691,
+   "text": "Si estás empezando, haz una sola ronda con la mitad de todo.",
+   "words": [
+    {
+     "w": "Si",
+     "t": 33.95
+    },
+    {
+     "w": "estás",
+     "t": 34.05
+    },
+    {
+     "w": "empezando,",
+     "t": 34.21
+    },
+    {
+     "w": "haz",
+     "t": 34.93
+    },
+    {
+     "w": "una",
+     "t": 35.01
+    },
+    {
+     "w": "sola",
+     "t": 35.15
+    },
+    {
+     "w": "ronda",
+     "t": 35.35
+    },
+    {
+     "w": "con",
+     "t": 35.73
+    },
+    {
+     "w": "la",
+     "t": 35.89
+    },
+    {
+     "w": "mitad",
+     "t": 36.01
+    },
+    {
+     "w": "de",
+     "t": 36.19
+    },
+    {
+     "w": "todo.",
+     "t": 36.37
+    }
+   ],
+   "heard": " Si  estás  empezando,  haz  una  sola  ronda  con  la  mitad  de  todo.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 36.811,
+   "end": 40.305,
+   "text": "¿Cuántas rondas aguantas tú? Escríbelo en los comentarios.",
+   "words": [
+    {
+     "w": "¿Cuántas",
+     "t": 36.811
+    },
+    {
+     "w": "rondas",
+     "t": 37.151
+    },
+    {
+     "w": "aguantas",
+     "t": 37.511
+    },
+    {
+     "w": "tú?",
+     "t": 37.931
+    },
+    {
+     "w": "Escríbelo",
+     "t": 38.631
+    },
+    {
+     "w": "en",
+     "t": 39.271
+    },
+    {
+     "w": "los",
+     "t": 39.351
+    },
+    {
+     "w": "comentarios.",
+     "t": 39.471
+    }
+   ],
+   "heard": " ¿Cuántas  rondas  aguantas  tú?  Escríbelo  en  los  comentarios.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 40.425,
+   "end": 45.362,
+   "text": "Guárdalo para tu próximo entrenamiento, y mándaselo a ese amigo que dice que entrena todos los días.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 40.425
+    },
+    {
+     "w": "para",
+     "t": 40.685
+    },
+    {
+     "w": "tu",
+     "t": 40.825
+    },
+    {
+     "w": "próximo",
+     "t": 40.985
+    },
+    {
+     "w": "entrenamiento,",
+     "t": 41.285
+    },
+    {
+     "w": "y",
+     "t": 42.365
+    },
+    {
+     "w": "mándaselo",
+     "t": 42.605
+    },
+    {
+     "w": "a",
+     "t": 43.065
+    },
+    {
+     "w": "ese",
+     "t": 43.145
+    },
+    {
+     "w": "amigo",
+     "t": 43.265
+    },
+    {
+     "w": "que",
+     "t": 43.505
+    },
+    {
+     "w": "dice",
+     "t": 43.705
+    },
+    {
+     "w": "que",
+     "t": 43.925
+    },
+    {
+     "w": "entrena",
+     "t": 44.085
+    },
+    {
+     "w": "todos",
+     "t": 44.505
+    },
+    {
+     "w": "los",
+     "t": 44.665
+    },
+    {
+     "w": "días.",
+     "t": 44.885
+    }
+   ],
+   "heard": " Guárdalo  para  tu  próximo  entrenamiento,  y  mandaselo  a  ese  amigo  que  dice  que  entren  a  todos  los  días.",
+   "match": 0.88
+  },
+  {
+   "i": 12,
+   "start": 45.482,
+   "end": 48.339,
+   "text": "En el próximo: ¿aguantas el reto de un soldado de élite?",
+   "words": [
+    {
+     "w": "En",
+     "t": 45.482
+    },
+    {
+     "w": "el",
+     "t": 45.582
+    },
+    {
+     "w": "próximo:",
+     "t": 45.682
+    },
+    {
+     "w": "¿aguantas",
+     "t": 46.502
+    },
+    {
+     "w": "el",
+     "t": 46.822
+    },
+    {
+     "w": "reto",
+     "t": 47.002
+    },
+    {
+     "w": "de",
+     "t": 47.262
+    },
+    {
+     "w": "un",
+     "t": 47.362
+    },
+    {
+     "w": "soldado",
+     "t": 47.422
+    },
+    {
+     "w": "de",
+     "t": 47.802
+    },
+    {
+     "w": "élite?",
+     "t": 47.882
+    }
+   ],
+   "heard": " En  el  próximo,  aguantas  el  reto  de  un  soldado  de  élite.",
+   "match": 1.0
+  }
+ ]
+}
