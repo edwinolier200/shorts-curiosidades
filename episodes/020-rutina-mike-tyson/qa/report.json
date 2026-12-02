@@ -1,0 +1,18 @@
+{
+ "slug": "020-rutina-mike-tyson",
+ "date": "2026-12-02",
+ "duration": 50.0,
+ "mean_light": 50.0,
+ "worst_blown_pct": 0.5,
+ "worst_crushed_pct": 0.1,
+ "visual_changes_per_10s": 19.6,
+ "longest_still_s": 1.0,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 0.981,
+ "misheard_words": [],
+ "voice_end_s": 48.28,
+ "tail_mean_db": -32.5,
+ "passed": 12,
+ "total": 12
+}

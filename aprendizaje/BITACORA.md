@@ -32,3 +32,8 @@
 - Mejora de hoy: mapas en estilo infografía en engine/maps.js (MAP.info*), barco portacontenedores dibujado (K.ship) y kit de comercio (shipTop, cart, priceTag, barrel, cloud, money, clothesTag, lock); recorte automático de colas de ruido al final de cada frase de la voz; setup.sh enlaza python3 al mismo Python que pip.
 - Resultado: mapa en 11 de 14 escenas, QA 12/12, 68,4 s, cambios visuales 16 por cada 10 s (012: 12,2).
 - PERDIDO: ese código quedó solo en la sesión diaria (commit 418ef19 sin push). Hay que rehacerlo cuando la rutina pueda guardar.
+
+## 2026-12-02 · 020-rutina-mike-tyson · 🥊 ¿Aguantas la rutina de…? (piloto)
+- Mejora de hoy: nueva serie copiando la estrategia del Reel de referencia (FAMOSO vs TÚ, "un solo error", tarjetas, ✓/✗, contador de repeticiones, GUARDAR), engine/athlete2d.js (atleta genérico con poses), tools/score_workout.py (música de gimnasio con remate) y la voz del canal Piper es_ES davefx (tools/tts_piper.py). QA 12/12, 50 s.
+- Aprendido: Piper no dice bien el inglés ("Navy SEAL" → "Navisel") → en voz, español; en pantalla, el nombre. El comprobador marcaba "quinientas" vs "500" → corregido (femenino de las centenas).
+- A mejorar: el atleta de pie es muy delgado (palo); darle volumen a brazos y piernas; más poses (sentadilla, dominada, plancha, correr).

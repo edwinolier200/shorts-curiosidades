@@ -41,7 +41,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 017 | 2026-12-01 | ¿Sabes cuántas veces late tu corazón ahora mismo? Tómate el pulso en reposo y mira si es un buen número (ENLACE con "El secreto de tu corazón") | 🧪 Prueba en casa (Don Tito) |  | pendiente |
 | 018 | 2026-12-02 | ¿Te imaginas a Bad Bunny empacándote el mercado? Lo que hacían tus artistas favoritos antes de la fama | 🎤 Miércoles de artistas virales |  | pendiente |
 | 019 | 2026-12-03 | ¿Puedes sentarte en el piso y levantarte sin usar las manos? La prueba que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | pendiente |
-| 020 | 2026-12-04 | ¿Aguantas la rutina de Mike Tyson? 2.000 abdominales al día… y tú revientas por un solo error (PILOTO: lo produce la sesión principal; la sesión diaria NO lo rehace) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
+| 020 | 2026-12-04 | ¿Aguantas la rutina de Mike Tyson? 2.000 abdominales al día… y tú revientas por un solo error (PILOTO) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | hecho (2026-12-02, sesión principal; subir el viernes 4) |
 | 021 | 2026-12-05 | 5 hábitos que frenan el envejecimiento (y el número 1 te va a sorprender) | 🌱 Sábado: Top 5 de autocuidado |  | pendiente |
 | 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | pendiente |
 | 023 | 2026-12-07 | ¿Te ha pasado que te levantas y no sientes el pie? Esto es lo que pasa cuando se te duerme | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
