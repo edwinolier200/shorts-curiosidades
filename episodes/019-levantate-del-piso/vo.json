@@ -1,0 +1,1043 @@
+{
+ "duration": 60.9,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 4.004,
+   "text": "¿Puedes sentarte en el piso y levantarte sin usar las manos? Pruébalo ahora.",
+   "words": [
+    {
+     "w": "¿Puedes",
+     "t": 0.25
+    },
+    {
+     "w": "sentarte",
+     "t": 0.45
+    },
+    {
+     "w": "en",
+     "t": 0.79
+    },
+    {
+     "w": "el",
+     "t": 0.89
+    },
+    {
+     "w": "piso",
+     "t": 0.95
+    },
+    {
+     "w": "y",
+     "t": 1.23
+    },
+    {
+     "w": "levantarte",
+     "t": 1.35
+    },
+    {
+     "w": "sin",
+     "t": 1.83
+    },
+    {
+     "w": "usar",
+     "t": 1.97
+    },
+    {
+     "w": "las",
+     "t": 2.23
+    },
+    {
+     "w": "manos?",
+     "t": 2.39
+    },
+    {
+     "w": "Pruébalo",
+     "t": 3.23
+    },
+    {
+     "w": "ahora.",
+     "t": 3.63
+    }
+   ],
+   "heard": " Puedes  sentarte  en  el  piso  y  levantarte  sin  usar  las  manos.  Pruebalo  ahora.",
+   "match": 0.92
+  },
+  {
+   "i": 2,
+   "start": 4.124,
+   "end": 7.958,
+   "text": "Don Tito la llama la prueba del piso, y dice mucho de tu fuerza y tu equilibrio.",
+   "words": [
+    {
+     "w": "Don",
+     "t": 4.124
+    },
+    {
+     "w": "Tito",
+     "t": 4.244
+    },
+    {
+     "w": "la",
+     "t": 4.504
+    },
+    {
+     "w": "llama",
+     "t": 4.604
+    },
+    {
+     "w": "la",
+     "t": 4.784
+    },
+    {
+     "w": "prueba",
+     "t": 4.944
+    },
+    {
+     "w": "del",
+     "t": 5.124
+    },
+    {
+     "w": "piso,",
+     "t": 5.344
+    },
+    {
+     "w": "y",
+     "t": 5.724
+    },
+    {
+     "w": "dice",
+     "t": 6.084
+    },
+    {
+     "w": "mucho",
+     "t": 6.264
+    },
+    {
+     "w": "de",
+     "t": 6.504
+    },
+    {
+     "w": "tu",
+     "t": 6.664
+    },
+    {
+     "w": "fuerza",
+     "t": 6.764
+    },
+    {
+     "w": "y",
+     "t": 7.004
+    },
+    {
+     "w": "tu",
+     "t": 7.204
+    },
+    {
+     "w": "equilibrio.",
+     "t": 7.304
+    }
+   ],
+   "heard": " Don  Tito  la  llama  la  prueba  del  piso  y  dice  mucho  de  tu  fuerza  y  tu  equilibrio.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 8.078,
+   "end": 11.317,
+   "text": "La prueba vale diez puntos: cinco al bajar y cinco al subir.",
+   "words": [
+    {
+     "w": "La",
+     "t": 8.078
+    },
+    {
+     "w": "prueba",
+     "t": 8.178
+    },
+    {
+     "w": "vale",
+     "t": 8.398
+    },
+    {
+     "w": "diez",
+     "t": 8.718
+    },
+    {
+     "w": "puntos:",
+     "t": 9.018
+    },
+    {
+     "w": "cinco",
+     "t": 9.618
+    },
+    {
+     "w": "al",
+     "t": 9.858
+    },
+    {
+     "w": "bajar",
+     "t": 10.038
+    },
+    {
+     "w": "y",
+     "t": 10.378
+    },
+    {
+     "w": "cinco",
+     "t": 10.478
+    },
+    {
+     "w": "al",
+     "t": 10.718
+    },
+    {
+     "w": "subir.",
+     "t": 10.898
+    }
+   ],
+   "heard": " La  prueba  vale  10  puntos,  5  al  bajar  y  5  al  subir.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 11.437,
+   "end": 14.562,
+   "text": "Cruza los pies, baja despacio hasta sentarte y vuelve a ponerte de pie.",
+   "words": [
+    {
+     "w": "Cruza",
+     "t": 11.437
+    },
+    {
+     "w": "los",
+     "t": 11.657
+    },
+    {
+     "w": "pies,",
+     "t": 11.797
+    },
+    {
+     "w": "baja",
+     "t": 12.297
+    },
+    {
+     "w": "despacio",
+     "t": 12.437
+    },
+    {
+     "w": "hasta",
+     "t": 12.877
+    },
+    {
+     "w": "sentarte",
+     "t": 13.037
+    },
+    {
+     "w": "y",
+     "t": 13.437
+    },
+    {
+     "w": "vuelve",
+     "t": 13.557
+    },
+    {
+     "w": "a",
+     "t": 13.797
+    },
+    {
+     "w": "ponerte",
+     "t": 13.837
+    },
+    {
+     "w": "de",
+     "t": 14.157
+    },
+    {
+     "w": "pie.",
+     "t": 14.277
+    }
+   ],
+   "heard": " Cruza  los  pies,  baja  despacio  hasta  sentarte  y  vuelve  a  ponerte  de  pie.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 14.682,
+   "end": 17.738,
+   "text": "Cada vez que te apoyas con una mano o una rodilla, pierdes un punto.",
+   "words": [
+    {
+     "w": "Cada",
+     "t": 14.682
+    },
+    {
+     "w": "vez",
+     "t": 14.782
+    },
+    {
+     "w": "que",
+     "t": 14.942
+    },
+    {
+     "w": "te",
+     "t": 15.082
+    },
+    {
+     "w": "apoyas",
+     "t": 15.202
+    },
+    {
+     "w": "con",
+     "t": 15.502
+    },
+    {
+     "w": "una",
+     "t": 15.642
+    },
+    {
+     "w": "mano",
+     "t": 15.782
+    },
+    {
+     "w": "o",
+     "t": 16.042
+    },
+    {
+     "w": "una",
+     "t": 16.182
+    },
+    {
+     "w": "rodilla,",
+     "t": 16.282
+    },
+    {
+     "w": "pierdes",
+     "t": 16.862
+    },
+    {
+     "w": "un",
+     "t": 17.122
+    },
+    {
+     "w": "punto.",
+     "t": 17.222
+    }
+   ],
+   "heard": " Cada  vez  que  te  apoyas  con  una  mano  o  una  rodilla,  pierdes  un  punto.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 17.858,
+   "end": 20.322,
+   "text": "Y si pierdes el equilibrio, pierdes medio punto.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 17.858
+    },
+    {
+     "w": "si",
+     "t": 17.938
+    },
+    {
+     "w": "pierdes",
+     "t": 18.018
+    },
+    {
+     "w": "el",
+     "t": 18.418
+    },
+    {
+     "w": "equilibrio,",
+     "t": 18.558
+    },
+    {
+     "w": "pierdes",
+     "t": 19.098
+    },
+    {
+     "w": "medio",
+     "t": 19.498
+    },
+    {
+     "w": "punto.",
+     "t": 19.698
+    }
+   ],
+   "heard": " y  si  pierdes  el  equilibrio  pierdes  medio  punto.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 20.442,
+   "end": 24.066,
+   "text": "De ocho a diez puntos, muy bien. Menos de ocho, toca entrenar.",
+   "words": [
+    {
+     "w": "De",
+     "t": 20.442
+    },
+    {
+     "w": "ocho",
+     "t": 20.582
+    },
+    {
+     "w": "a",
+     "t": 20.722
+    },
+    {
+     "w": "diez",
+     "t": 20.862
+    },
+    {
+     "w": "puntos,",
+     "t": 21.062
+    },
+    {
+     "w": "muy",
+     "t": 21.322
+    },
+    {
+     "w": "bien.",
+     "t": 21.762
+    },
+    {
+     "w": "Menos",
+     "t": 22.482
+    },
+    {
+     "w": "de",
+     "t": 22.902
+    },
+    {
+     "w": "ocho,",
+     "t": 22.982
+    },
+    {
+     "w": "toca",
+     "t": 23.142
+    },
+    {
+     "w": "entrenar.",
+     "t": 23.462
+    }
+   ],
+   "heard": " de  8  a  10  puntos  muy  bien.  Menos  de  8  toca  entrenar.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 24.186,
+   "end": 29.053,
+   "text": "En un estudio en Brasil, más de cuatro mil adultos de cuarenta y seis a setenta y cinco años hicieron esta prueba.",
+   "words": [
+    {
+     "w": "En",
+     "t": 24.186
+    },
+    {
+     "w": "un",
+     "t": 24.306
+    },
+    {
+     "w": "estudio",
+     "t": 24.386
+    },
+    {
+     "w": "en",
+     "t": 24.606
+    },
+    {
+     "w": "Brasil,",
+     "t": 24.766
+    },
+    {
+     "w": "más",
+     "t": 25.386
+    },
+    {
+     "w": "de",
+     "t": 25.506
+    },
+    {
+     "w": "cuatro",
+     "t": 25.606
+    },
+    {
+     "w": "mil",
+     "t": 25.766
+    },
+    {
+     "w": "adultos",
+     "t": 26.026
+    },
+    {
+     "w": "de",
+     "t": 26.366
+    },
+    {
+     "w": "cuarenta",
+     "t": 26.446
+    },
+    {
+     "w": "y",
+     "t": 26.486
+    },
+    {
+     "w": "seis",
+     "t": 26.526
+    },
+    {
+     "w": "a",
+     "t": 26.906
+    },
+    {
+     "w": "setenta",
+     "t": 27.126
+    },
+    {
+     "w": "y",
+     "t": 27.166
+    },
+    {
+     "w": "cinco",
+     "t": 27.206
+    },
+    {
+     "w": "años",
+     "t": 27.606
+    },
+    {
+     "w": "hicieron",
+     "t": 27.986
+    },
+    {
+     "w": "esta",
+     "t": 28.386
+    },
+    {
+     "w": "prueba.",
+     "t": 28.566
+    }
+   ],
+   "heard": " en  un  estudio  en  Brasil.  Más  de  4 .000  adultos  de  46  a  75  años  hicieron  esta  prueba.",
+   "match": 0.95
+  },
+  {
+   "i": 9,
+   "start": 29.173,
+   "end": 34.632,
+   "text": "Doce años después, los que sacaron menos de cinco tuvieron casi cuatro veces más riesgo de morir que los que sacaron diez.",
+   "words": [
+    {
+     "w": "Doce",
+     "t": 29.173
+    },
+    {
+     "w": "años",
+     "t": 29.373
+    },
+    {
+     "w": "después,",
+     "t": 29.593
+    },
+    {
+     "w": "los",
+     "t": 30.333
+    },
+    {
+     "w": "que",
+     "t": 30.473
+    },
+    {
+     "w": "sacaron",
+     "t": 30.593
+    },
+    {
+     "w": "menos",
+     "t": 30.933
+    },
+    {
+     "w": "de",
+     "t": 31.093
+    },
+    {
+     "w": "cinco",
+     "t": 31.273
+    },
+    {
+     "w": "tuvieron",
+     "t": 31.473
+    },
+    {
+     "w": "casi",
+     "t": 31.873
+    },
+    {
+     "w": "cuatro",
+     "t": 32.053
+    },
+    {
+     "w": "veces",
+     "t": 32.373
+    },
+    {
+     "w": "más",
+     "t": 32.673
+    },
+    {
+     "w": "riesgo",
+     "t": 32.893
+    },
+    {
+     "w": "de",
+     "t": 33.273
+    },
+    {
+     "w": "morir",
+     "t": 33.373
+    },
+    {
+     "w": "que",
+     "t": 33.673
+    },
+    {
+     "w": "los",
+     "t": 33.733
+    },
+    {
+     "w": "que",
+     "t": 33.853
+    },
+    {
+     "w": "sacaron",
+     "t": 33.953
+    },
+    {
+     "w": "diez.",
+     "t": 34.313
+    }
+   ],
+   "heard": " 12  años  después,  los  que  sacaron  menos  de  5  tuvieron  casi  4  veces  más  riesgo  de  morir  que  los  que  sacaron  10.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 34.752,
+   "end": 37.709,
+   "text": "Don Tito siempre dice: el que se levanta solo, llega lejos.",
+   "words": [
+    {
+     "w": "Don",
+     "t": 34.752
+    },
+    {
+     "w": "Tito",
+     "t": 34.792
+    },
+    {
+     "w": "siempre",
+     "t": 35.052
+    },
+    {
+     "w": "dice:",
+     "t": 35.292
+    },
+    {
+     "w": "el",
+     "t": 35.972
+    },
+    {
+     "w": "que",
+     "t": 36.072
+    },
+    {
+     "w": "se",
+     "t": 36.172
+    },
+    {
+     "w": "levanta",
+     "t": 36.272
+    },
+    {
+     "w": "solo,",
+     "t": 36.652
+    },
+    {
+     "w": "llega",
+     "t": 36.852
+    },
+    {
+     "w": "lejos.",
+     "t": 37.132
+    }
+   ],
+   "heard": " Dóntito  siempre  dice,  el  que  se  levanta  solo  llega  lejos.",
+   "match": 0.82
+  },
+  {
+   "i": 11,
+   "start": 37.829,
+   "end": 42.786,
+   "text": "La buena noticia: se puede entrenar. Sentadillas y equilibrio, unos minutos al día.",
+   "words": [
+    {
+     "w": "La",
+     "t": 37.829
+    },
+    {
+     "w": "buena",
+     "t": 37.929
+    },
+    {
+     "w": "noticia:",
+     "t": 38.089
+    },
+    {
+     "w": "se",
+     "t": 38.629
+    },
+    {
+     "w": "puede",
+     "t": 38.949
+    },
+    {
+     "w": "entrenar.",
+     "t": 39.169
+    },
+    {
+     "w": "Sentadillas",
+     "t": 40.289
+    },
+    {
+     "w": "y",
+     "t": 40.849
+    },
+    {
+     "w": "equilibrio,",
+     "t": 40.989
+    },
+    {
+     "w": "unos",
+     "t": 41.549
+    },
+    {
+     "w": "minutos",
+     "t": 41.829
+    },
+    {
+     "w": "al",
+     "t": 42.269
+    },
+    {
+     "w": "día.",
+     "t": 42.509
+    }
+   ],
+   "heard": " La  buena  noticia  se  puede  entrenar.  Sentadillas  y  equilibrio  unos  minutos  al  día.",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 42.906,
+   "end": 47.241,
+   "text": "Si te duelen las rodillas o la cadera, hazla con alguien al lado, o pregúntale a tu médico.",
+   "words": [
+    {
+     "w": "Si",
+     "t": 42.906
+    },
+    {
+     "w": "te",
+     "t": 43.026
+    },
+    {
+     "w": "duelen",
+     "t": 43.166
+    },
+    {
+     "w": "las",
+     "t": 43.426
+    },
+    {
+     "w": "rodillas",
+     "t": 43.586
+    },
+    {
+     "w": "o",
+     "t": 44.006
+    },
+    {
+     "w": "la",
+     "t": 44.146
+    },
+    {
+     "w": "cadera,",
+     "t": 44.266
+    },
+    {
+     "w": "hazla",
+     "t": 44.846
+    },
+    {
+     "w": "con",
+     "t": 45.146
+    },
+    {
+     "w": "alguien",
+     "t": 45.286
+    },
+    {
+     "w": "al",
+     "t": 45.486
+    },
+    {
+     "w": "lado,",
+     "t": 45.626
+    },
+    {
+     "w": "o",
+     "t": 45.846
+    },
+    {
+     "w": "pregúntale",
+     "t": 46.106
+    },
+    {
+     "w": "a",
+     "t": 46.586
+    },
+    {
+     "w": "tu",
+     "t": 46.646
+    },
+    {
+     "w": "médico.",
+     "t": 46.746
+    }
+   ],
+   "heard": " Si  te  duelen  las  rodillas  o  la  cadera,  hazla  con  alguien  al  lado  o  pregúntale  a  tu  médico.",
+   "match": 1.0
+  },
+  {
+   "i": 13,
+   "start": 47.361,
+   "end": 53.036,
+   "text": "¿Tú lo lograste sin manos, sí o no? Escríbelo en los comentarios y guarda este video para repetir la prueba.",
+   "words": [
+    {
+     "w": "¿Tú",
+     "t": 47.361
+    },
+    {
+     "w": "lo",
+     "t": 47.441
+    },
+    {
+     "w": "lograste",
+     "t": 47.541
+    },
+    {
+     "w": "sin",
+     "t": 47.921
+    },
+    {
+     "w": "manos,",
+     "t": 48.141
+    },
+    {
+     "w": "sí",
+     "t": 48.561
+    },
+    {
+     "w": "o",
+     "t": 48.681
+    },
+    {
+     "w": "no?",
+     "t": 48.821
+    },
+    {
+     "w": "Escríbelo",
+     "t": 49.601
+    },
+    {
+     "w": "en",
+     "t": 50.041
+    },
+    {
+     "w": "los",
+     "t": 50.101
+    },
+    {
+     "w": "comentarios",
+     "t": 50.221
+    },
+    {
+     "w": "y",
+     "t": 50.681
+    },
+    {
+     "w": "guarda",
+     "t": 51.041
+    },
+    {
+     "w": "este",
+     "t": 51.361
+    },
+    {
+     "w": "video",
+     "t": 51.521
+    },
+    {
+     "w": "para",
+     "t": 51.781
+    },
+    {
+     "w": "repetir",
+     "t": 52.001
+    },
+    {
+     "w": "la",
+     "t": 52.501
+    },
+    {
+     "w": "prueba.",
+     "t": 52.601
+    }
+   ],
+   "heard": " Tú  lo  lograste  sin  manos,  si  o  no.  Escríbelo  en  los  comentarios  y  guarda  este  video  para  repetir  la  prueba.",
+   "match": 0.95
+  },
+  {
+   "i": 14,
+   "start": 53.156,
+   "end": 55.607,
+   "text": "Mándaselo a tu papá, que dice que está como un roble.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 53.156
+    },
+    {
+     "w": "a",
+     "t": 53.636
+    },
+    {
+     "w": "tu",
+     "t": 53.716
+    },
+    {
+     "w": "papá,",
+     "t": 53.796
+    },
+    {
+     "w": "que",
+     "t": 54.236
+    },
+    {
+     "w": "dice",
+     "t": 54.336
+    },
+    {
+     "w": "que",
+     "t": 54.556
+    },
+    {
+     "w": "está",
+     "t": 54.696
+    },
+    {
+     "w": "como",
+     "t": 54.836
+    },
+    {
+     "w": "un",
+     "t": 55.036
+    },
+    {
+     "w": "roble.",
+     "t": 55.136
+    }
+   ],
+   "heard": " ¡Mándaselo  a  tu  papá,  que  dice  que  está  como  un  roble!",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 55.727,
+   "end": 60.08,
+   "text": "En la próxima prueba: mira el color de tu orina. Te dice cuánta agua te falta.",
+   "words": [
+    {
+     "w": "En",
+     "t": 55.727
+    },
+    {
+     "w": "la",
+     "t": 55.827
+    },
+    {
+     "w": "próxima",
+     "t": 55.927
+    },
+    {
+     "w": "prueba:",
+     "t": 56.207
+    },
+    {
+     "w": "mira",
+     "t": 56.967
+    },
+    {
+     "w": "el",
+     "t": 57.227
+    },
+    {
+     "w": "color",
+     "t": 57.427
+    },
+    {
+     "w": "de",
+     "t": 57.647
+    },
+    {
+     "w": "tu",
+     "t": 57.807
+    },
+    {
+     "w": "orina.",
+     "t": 57.947
+    },
+    {
+     "w": "Te",
+     "t": 58.667
+    },
+    {
+     "w": "dice",
+     "t": 58.827
+    },
+    {
+     "w": "cuánta",
+     "t": 59.007
+    },
+    {
+     "w": "agua",
+     "t": 59.367
+    },
+    {
+     "w": "te",
+     "t": 59.547
+    },
+    {
+     "w": "falta.",
+     "t": 59.667
+    }
+   ],
+   "heard": " En  la  próxima  prueba,  mira  el  color  de  tu  harina.  Te  dice  cuánta  agua  te  falta.",
+   "match": 0.94
+  }
+ ]
+}

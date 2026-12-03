@@ -37,3 +37,10 @@
 - Mejora de hoy: nueva serie copiando la estrategia del Reel de referencia (FAMOSO vs TÚ, "un solo error", tarjetas, ✓/✗, contador de repeticiones, GUARDAR), engine/athlete2d.js (atleta genérico con poses), tools/score_workout.py (música de gimnasio con remate) y la voz del canal Piper es_ES davefx (tools/tts_piper.py). QA 12/12, 50 s.
 - Aprendido: Piper no dice bien el inglés ("Navy SEAL" → "Navisel") → en voz, español; en pantalla, el nombre. El comprobador marcaba "quinientas" vs "500" → corregido (femenino de las centenas).
 - A mejorar: el atleta de pie es muy delgado (palo); darle volumen a brazos y piernas; más poses (sentadilla, dominada, plancha, correr).
+
+## 2026-12-03 · 019-levantate-del-piso · 🧪 Prueba en casa con Don Tito
+- Mejora de hoy: engine/athlete2d.js → A.floorTest, un esqueleto con articulaciones y poses clave (de pie → pies cruzados → cuclillas → sentado → de pie) con apoyos de mano/rodilla y tambaleo, que devuelve dónde está la mano/rodilla para marcarla; y más volumen en el atleta (piernas y brazos más gruesos; la pierna y el brazo de atrás en un tono más oscuro). Cómo medirla: la prueba se ve paso a paso sin sonido en la hoja de contacto. → resultado: QA 12/12 (anterior 020: 12/12), 61,8 s, se entiende cada paso sin audio.
+- Datos verificados con 2 fuentes: Araújo et al. 2025 (Eur J Prev Cardiol; 4.282 adultos 46-75 años; 0-4 vs 10 puntos ≈3,84× muerte natural) + Brito et al. 2012 (2.002 adultos 51-80; −21 % por punto) + resumen de Harvard Health.
+- Lenguaje: Piper dijo "Enviezas" por "Empiezas" (confirmado con Whisper medium) → frase reescrita: "La prueba vale diez puntos". "Orina" se entendía bien con el modelo medium (el small oía "harina").
+- A mejorar: 38-40 s ("se puede entrenar") tiene 1,5 s solo con el letrero → que el atleta aparezca con la palabra "entrenar". El video quedó en 62 s (la serie pide 35-50 s): recortar a 13 frases en el próximo.
+- Tiempo de render: ~11 min (3 workers).

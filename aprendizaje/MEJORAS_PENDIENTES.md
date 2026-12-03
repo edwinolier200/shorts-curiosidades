@@ -15,3 +15,6 @@
 | 7 | Miniatura A/B: generar 2-3 variantes por video y anotar cuál eligió el usuario | APRENDIZAJES.md | en marcha 24-nov: miniaturas dibujadas en estilo infografía (examples/miniatura_infografia_film.js), 3 variantes A/B/C |
 | 8 | Acelerar el render | minutos de render en la bitácora | hecho 24-nov: 2D infografía 5 min (3D era 45 min) |
 | 9 | Ninguna imagen quieta > 3 s (QA) | tools/qa.py | E02 v4 cumple; E01 no (5 s) |
+| 1 | athlete2d.js: esqueleto con articulaciones y poses clave (A.floorTest: de pie → sentado en el piso → de pie, apoyos de mano/rodilla, tambaleo) + más volumen (piernas y brazos más gruesos, pierna/brazo de atrás en tono oscuro) | usado en 019; reutilizable para plancha, zancada, burpee | hecho 2026-12-03 |
+| 2 | Pasar las demás poses del atleta (flexión, abdominal, sentadilla) al esqueleto con poses clave, para que todas se muevan igual de suave | hoja de contacto de 027 (Murph) | nuevo 3-dic |
+| 3 | props2d.js: vaso/frasco con escala de color de la orina (para 026) | usado en 026 | nuevo 3-dic |

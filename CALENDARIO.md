@@ -35,7 +35,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 011 | 2026-11-25 | Shakira antes de ser famosa: la niña que escribió su primera canción | ⭐ Miércoles de famosos |  | pendiente |
 | 012 | 2026-11-26 | Camina 10 minutos después de comer: lo que le pasa a tu azúcar en la sangre | 🧪 Prueba en casa (Don Tito) |  | hecho (2026-11-25, adelantado) |
 | 013 | 2026-11-27 | René Higuita y el escorpión de Wembley (1995) | ⚽ Viernes de fútbol |  | pendiente |
-| 014 | 2026-11-28 | ¿Aguantas 10 segundos parado en un pie? La prueba de equilibrio que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | pendiente |
+| 014 | 2026-11-28 | ¿Aguantas 10 segundos parado en un pie? La prueba de equilibrio que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | hecho (2026-12-03, QA 12/12) |
 | 015 | 2026-11-29 | Lo que compras en el súper podría subir de precio: ¿qué pasaría si el Canal de Panamá cerrara un mes? | 🤯 Domingo de ¿Qué pasaría si…? |  | pendiente |
 | 016 | 2026-11-30 | Tu hígado puede volver a crecer aunque te quiten más de la mitad. ENLACE: abre con "En el capítulo anterior te conté que tu corazón casi no se renueva… pero hay un órgano que hace lo contrario" (sigue a E02) | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
 | 017 | 2026-12-01 | ¿Sabes cuántas veces late tu corazón ahora mismo? Tómate el pulso en reposo y mira si es un buen número (ENLACE con "El secreto de tu corazón") | 🧪 Prueba en casa (Don Tito) |  | pendiente |

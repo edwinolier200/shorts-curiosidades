@@ -2,6 +2,7 @@
 // any real person) drawn side-on with thick rounded limbs, so every exercise reads at a glance on a phone.
 //   import * as A from './lib/athlete2d.js';
 //   A.athlete(ctx, x, y, size, { pose: 'pushup'|'situp'|'dip'|'shrug'|'stand'|'squat'|'pullup', p: 0..1 (rep phase), effort: 0..1, face: 'ok'|'strain'|'dead' })
+//   A.floorTest(ctx, x, y, size, { p: 0..1 (stand → sit cross-legged → stand), support: null|'hand'|'knee', wobble: 0..1, face, effort })
 //   A.skyline(ctx, W, H, t)   sunset city backdrop      A.card(...)  A.scoreboard(...)  A.repPill(...)  A.mark(ctx,x,y,r,'ok'|'x',k)
 const SK = '#E9A77E', SKD = '#C98660', SHIRT = '#3B7BEA', SHIRTD = '#2A5FC0', SHORTS = '#262A3A', SHOE = '#F4F4F4', HAIR = '#2B1D16';
 const rad = (d) => (d * Math.PI) / 180;
@@ -35,7 +36,7 @@ const ease = (p) => 0.5 - 0.5 * Math.cos(p * Math.PI * 2);                // 0 �
 
 export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, face = 'ok' } = {}) {
   const s = size / 600; ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-  const e = ease(p), L = 120, W = 44;                                     // limb segment length / width (units ≈ px at size 600)
+  const e = ease(p), L = 120, W = 54;                                     // limb segment length / width (units ≈ px at size 600)
   ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.ellipse(0, 8, 260, 22, 0, 0, 6.283); ctx.fill();   // floor shadow (y = 0 is the floor)
   if (pose === 'pushup') {                                                 // side plank on toes; e: 0 up → 1 down
     const fx = -230, ang = -(14 - 10 * e), hipX = fx + Math.cos(rad(ang)) * 250, hipY = -30 + Math.sin(rad(ang)) * 250;
@@ -43,13 +44,13 @@ export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, fa
     limb(ctx, hipX, hipY, 180 + ang, 125, 180 + ang + 4, 125, W, SK, SKD); shoe(ctx, fx - 10, -18, -10);
     const hand = [shX + 6, 0], dy = hand[1] - shY, el = Math.min(1, Math.max(0, dy / 240));
     limb(ctx, shX, shY, 90 + 40 * (1 - el) - 10, L * 0.9, 90 - 30 * (1 - el), L * 0.9 * el + 30, W * 0.8, SK, SKD);
-    torso(ctx, hipX, hipY, shX, shY, 86);
+    torso(ctx, hipX, hipY, shX, shY, 100);
     head(ctx, shX + 60, shY - 20, 52, ang * 0.6, face, effort);
   } else if (pose === 'situp') {                                           // lying, knees bent; e: 0 down → 1 up (≈ 70°)
     const hipX = -40, hipY = -40, tAng = -180 + 70 * e;                    // torso angle from the hip
     limb(ctx, hipX, hipY, -40, 130, 40, 130, W, SK, SKD); shoe(ctx, hipX + 200, -16);
     const shX = hipX + Math.cos(rad(tAng)) * 200, shY = hipY + Math.sin(rad(tAng)) * 200;
-    torso(ctx, hipX, hipY, shX, shY, 86);
+    torso(ctx, hipX, hipY, shX, shY, 100);
     limb(ctx, shX, shY, tAng + 150, 90, tAng + 200, 80, W * 0.8, SK, SKD);    // hands near the chest
     head(ctx, shX + Math.cos(rad(tAng)) * 55, shY + Math.sin(rad(tAng)) * 55, 52, tAng + 180, face, effort);
   } else if (pose === 'dip' || pose === 'pullup') {                        // parallel bars (dip) or high bar (pull-up); e lowers/raises the body
@@ -60,7 +61,7 @@ export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, fa
     ctx.stroke();
     const shY = pose === 'pullup' ? -560 - 120 * up : -330 + 20 - 90 * (1 - up), shX = 0, hipY = shY + 200;
     limb(ctx, shX, hipY, 100, 120, pose === 'dip' ? 160 : 95, 110, W, SK, SKD); shoe(ctx, pose === 'dip' ? -100 : 20, hipY + 230 - (pose === 'dip' ? 110 : 0));
-    torso(ctx, shX, hipY, shX, shY, 86);
+    torso(ctx, shX, hipY, shX, shY, 100);
     if (pose === 'dip') limb(ctx, shX, shY + 10, 120 - 50 * up, 110, 60 + 25 * up, 120 - 20 * up, W * 0.8, SK, SKD);
     else limb(ctx, shX, shY + 10, -60 - 25 * up, 120, -100 + 20 * up, 120, W * 0.8, SK, SKD);
     head(ctx, shX + 10, shY - 62, 52, 0, face, effort);
@@ -69,12 +70,49 @@ export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, fa
     const hipY = -250 + 110 * sq, kneeA = 90 - 60 * sq;
     limb(ctx, -10, hipY, kneeA + 30 * sq, 125, 90 + 20 * sq, 125, W, SK, SKD); shoe(ctx, -10 + Math.cos(rad(kneeA)) * 0, -16);
     const shY = hipY - 200 - lift;
-    torso(ctx, -10, hipY, -10 + 20 * sq, shY, 86);
+    torso(ctx, -10, hipY, -10 + 20 * sq, shY, 100);
     limb(ctx, -10 + 20 * sq, shY + 10, pose === 'squat' ? 0 : 92, 115, pose === 'squat' ? 0 : 88, 110, W * 0.8, SK, SKD);
     if (pose === 'shrug') { const by = shY + 235; ctx.strokeStyle = '#8A94A6'; ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(-170, by); ctx.lineTo(170, by); ctx.stroke(); [-150, 150].forEach((px) => { ctx.fillStyle = '#3A4256'; ctx.beginPath(); ctx.roundRect(px - 16, by - 60, 32, 120, 10); ctx.fill(); }); }
     head(ctx, 0 + 20 * sq, shY - 66 + lift * 0.4, 52, 0, face, effort);
   }
   ctx.restore();
+}
+
+// ---- the sitting-rising test (2026-12-03): a joint skeleton with keyframes, so the athlete can sit on the floor and get up.
+// Joints are in units of the 600-size figure, floor at y = 0, facing right. Back limbs are drawn first in a darker tone (volume).
+const KF = {
+  stand: { hip: [0, -250], knee: [4, -125], foot: [0, 0], knee2: [-8, -125], foot2: [-16, 0], sh: [0, -450], el: [40, -360], hand: [110, -300], el2: [-30, -360], hand2: [-60, -290] },
+  cross: { hip: [-10, -240], knee: [30, -120], foot: [-30, 0], knee2: [-40, -120], foot2: [20, 0], sh: [10, -440], el: [110, -410], hand: [210, -410], el2: [90, -400], hand2: [190, -395] },
+  squat: { hip: [-60, -120], knee: [80, -170], foot: [-10, 0], knee2: [70, -150], foot2: [10, 0], sh: [60, -300], el: [160, -310], hand: [260, -300], el2: [150, -300], hand2: [250, -290] },
+  sit:   { hip: [-40, -52], knee: [110, -70], foot: [10, -24], knee2: [90, -50], foot2: [-20, -20], sh: [-10, -252], el: [60, -170], hand: [130, -96], el2: [40, -165], hand2: [110, -90] },
+};
+const mixKF = (a, b, k) => Object.fromEntries(Object.keys(a).map((j) => [j, [a[j][0] + (b[j][0] - a[j][0]) * k, a[j][1] + (b[j][1] - a[j][1]) * k]]));
+const sm = (x) => x * x * (3 - 2 * x), cl = (x) => Math.max(0, Math.min(1, x));
+function floorPose(p) {             // 0 stand · .12 cross · .3 squat · .45-.55 sit · .7 squat · .88 cross · 1 stand
+  const path = [[0, 'stand'], [0.12, 'cross'], [0.3, 'squat'], [0.45, 'sit'], [0.55, 'sit'], [0.7, 'squat'], [0.88, 'cross'], [1, 'stand']];
+  for (let i = 0; i < path.length - 1; i++) if (p <= path[i + 1][0]) return mixKF(KF[path[i][1]], KF[path[i + 1][1]], sm(cl((p - path[i][0]) / (path[i + 1][0] - path[i][0]))));
+  return KF.stand;
+}
+function seg3(ctx, pts, w, col, colD) {
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  [[colD, w + 7], [col, w]].forEach(([c, lw]) => { ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.beginPath(); ctx.moveTo(...pts[0]); pts.slice(1).forEach((q) => ctx.lineTo(...q)); ctx.stroke(); });
+}
+export function floorTest(ctx, x, y, size, { p = 0, support = null, wobble = 0, face = 'ok', effort = 0 } = {}) {
+  const s = size / 600, J = floorPose(p), low = cl(1 - Math.abs(p - 0.5) / 0.25);   // low: 1 when near the floor
+  if (support === 'hand') { const k = sm(low); J.el2 = [J.el2[0] + (-90 - J.el2[0]) * k, J.el2[1] + (-110 - J.el2[1]) * k]; J.hand2 = [J.hand2[0] + (-150 - J.hand2[0]) * k, J.hand2[1] + (0 - J.hand2[1]) * k]; }
+  if (support === 'knee') { const k = sm(cl(1 - Math.abs(p - 0.68) / 0.12)); J.knee2 = [J.knee2[0] + (60 - J.knee2[0]) * k, J.knee2[1] + (-4 - J.knee2[1]) * k]; J.foot2 = [J.foot2[0] + (-110 - J.foot2[0]) * k, J.foot2[1] + (-20 - J.foot2[1]) * k]; }
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.ellipse(0, 8, 240, 22, 0, 0, 6.283); ctx.fill();
+  ctx.save(); ctx.rotate(Math.sin(wobble * 9) * 0.05 * wobble); ctx.translate(0, 0);
+  seg3(ctx, [J.sh, J.el2, J.hand2], 44, SKD, '#A86E4C');                           // back arm
+  seg3(ctx, [J.hip, J.knee2, J.foot2], 58, SHORTS, '#10131C'); seg3(ctx, [J.knee2, J.foot2], 50, SKD, '#A86E4C'); shoe(ctx, J.foot2[0], J.foot2[1] - 14);
+  torso(ctx, J.hip[0], J.hip[1], J.sh[0], J.sh[1], 104);
+  seg3(ctx, [J.hip, J.knee, J.foot], 60, SHORTS, '#10131C'); seg3(ctx, [J.knee, J.foot], 52, SK, SKD); shoe(ctx, J.foot[0], J.foot[1] - 14);   // front leg (shorts to the knee)
+  seg3(ctx, [J.sh, J.el, J.hand], 46, SHIRT, SHIRTD); seg3(ctx, [J.el, J.hand], 42, SK, SKD);                                                 // front arm (sleeve)
+  const dx = J.sh[0] - J.hip[0], dy = J.sh[1] - J.hip[1], d = Math.hypot(dx, dy);
+  head(ctx, J.sh[0] + (dx / d) * 70, J.sh[1] + (dy / d) * 70, 56, Math.atan2(dy, dx) * 57.3 + 90, face, effort);
+  ctx.restore(); ctx.restore();
+  return { hand: [x + J.hand2[0] * s, y + J.hand2[1] * s], knee: [x + J.knee2[0] * s, y + J.knee2[1] * s] };
 }
 
 // ---- sunset city backdrop (purple → orange sky, layered skyline, lit windows)

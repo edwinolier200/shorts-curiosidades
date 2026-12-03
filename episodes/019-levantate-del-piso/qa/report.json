@@ -1,0 +1,18 @@
+{
+ "slug": "019-levantate-del-piso",
+ "date": "2026-12-03",
+ "duration": 61.8,
+ "mean_light": 63.7,
+ "worst_blown_pct": 2.1,
+ "worst_crushed_pct": 0.4,
+ "visual_changes_per_10s": 14.7,
+ "longest_still_s": 3.0,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 0.995,
+ "misheard_words": [],
+ "voice_end_s": 59.98,
+ "tail_mean_db": -29.6,
+ "passed": 12,
+ "total": 12
+}
