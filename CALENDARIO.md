@@ -28,19 +28,19 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 004 | 2026-11-18 | Una barra de hierro le atravesó el cerebro… y siguió vivo (Phineas Gage, 1848) | cuerpo + historia |  | hecho (2026-11-18) |
 | 005 | 2026-11-19 | La guerra más corta de la historia: 38 minutos (Zanzíbar, 1896) | historia |  | hecho (2026-11-19) |
 | 006 | 2026-11-20 | Gerardo Bedoya: el jugador más expulsado de la historia (46 rojas) | ⚽ famoso | 🇨🇴 | hecho (2026-11-20) |
-| 007 | 2026-11-21 | Colombia, el país con más especies de aves del mundo | 🏞️ Sábado de lugares increíbles |  | pendiente |
-| 008 | 2026-11-22 | Adivina el país latino en 3 pistas (reto #1) | ❓ Domingo de reto |  | pendiente |
-| 009 | 2026-11-23 | Lo que le pasa a tu corazón durante una tanda de penales | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
-| 010 | 2026-11-24 | Ciudad de México se hunde cada año | 🏙️ Martes de ciudades |  | pendiente |
-| 011 | 2026-11-25 | Shakira antes de ser famosa: la niña que escribió su primera canción | ⭐ Miércoles de famosos |  | pendiente |
+| 007 | 2026-11-21 | Colombia, el país con más especies de aves del mundo | 🏞️ Sábado de lugares increíbles |  | hecho (publicado; el estado se perdió porque la sesión diaria no podía hacer push) |
+| 008 | 2026-11-22 | Adivina el país latino en 3 pistas (reto #1) | ❓ Domingo de reto |  | hecho (publicado; el estado se perdió porque la sesión diaria no podía hacer push) |
+| 009 | 2026-11-23 | Lo que le pasa a tu corazón durante una tanda de penales | 🫀 Lunes del cuerpo (con Don Tito) |  | ¿hecho? (lo produjo la sesión diaria sin poder hacer push; confirmar con el usuario antes de rehacerlo) |
+| 010 | 2026-11-24 | Ciudad de México se hunde cada año | 🏙️ Martes de ciudades |  | hecho (publicado; el estado se perdió porque la sesión diaria no podía hacer push) |
+| 011 | 2026-11-25 | Shakira antes de ser famosa: la niña que escribió su primera canción | ⭐ Miércoles de famosos |  | hecho (publicado; el estado se perdió porque la sesión diaria no podía hacer push) |
 | 012 | 2026-11-26 | Camina 10 minutos después de comer: lo que le pasa a tu azúcar en la sangre | 🧪 Prueba en casa (Don Tito) |  | hecho (2026-11-25, adelantado) |
-| 013 | 2026-11-27 | René Higuita y el escorpión de Wembley (1995) | ⚽ Viernes de fútbol |  | pendiente |
-| 014 | 2026-11-28 | ¿Aguantas 10 segundos parado en un pie? La prueba de equilibrio que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | hecho (2026-12-03, QA 12/12) |
-| 015 | 2026-11-29 | Lo que compras en el súper podría subir de precio: ¿qué pasaría si el Canal de Panamá cerrara un mes? | 🤯 Domingo de ¿Qué pasaría si…? |  | pendiente |
-| 016 | 2026-11-30 | Tu hígado puede volver a crecer aunque te quiten más de la mitad. ENLACE: abre con "En el capítulo anterior te conté que tu corazón casi no se renueva… pero hay un órgano que hace lo contrario" (sigue a E02) | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
-| 017 | 2026-12-01 | ¿Sabes cuántas veces late tu corazón ahora mismo? Tómate el pulso en reposo y mira si es un buen número (ENLACE con "El secreto de tu corazón") | 🧪 Prueba en casa (Don Tito) |  | pendiente |
-| 018 | 2026-12-02 | ¿Te imaginas a Bad Bunny empacándote el mercado? Lo que hacían tus artistas favoritos antes de la fama | 🎤 Miércoles de artistas virales |  | pendiente |
-| 019 | 2026-12-03 | ¿Puedes sentarte en el piso y levantarte sin usar las manos? La prueba que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | pendiente |
+| 013 | 2026-11-27 | René Higuita y el escorpión de Wembley (1995) | ⚽ Viernes de fútbol |  | hecho (publicado; el estado se perdió porque la sesión diaria no podía hacer push) |
+| 014 | 2026-11-28 | ¿Aguantas 10 segundos parado en un pie? La prueba de equilibrio que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | hecho (publicado el 2026-11-29) |
+| 015 | 2026-11-29 | Lo que compras en el súper podría subir de precio: ¿qué pasaría si el Canal de Panamá cerrara un mes? | 🤯 Domingo de ¿Qué pasaría si…? |  | ¿hecho? (lo produjo la sesión diaria sin poder hacer push; confirmar con el usuario antes de rehacerlo) |
+| 016 | 2026-11-30 | Tu hígado puede volver a crecer aunque te quiten más de la mitad. ENLACE: abre con "En el capítulo anterior te conté que tu corazón casi no se renueva… pero hay un órgano que hace lo contrario" (sigue a E02) | 🫀 Lunes del cuerpo (con Don Tito) |  | ¿hecho? (lo produjo la sesión diaria sin poder hacer push; confirmar con el usuario antes de rehacerlo) |
+| 017 | 2026-12-01 | ¿Sabes cuántas veces late tu corazón ahora mismo? Tómate el pulso en reposo y mira si es un buen número (ENLACE con "El secreto de tu corazón") | 🧪 Prueba en casa (Don Tito) |  | ¿hecho? (lo produjo la sesión diaria sin poder hacer push; confirmar con el usuario antes de rehacerlo) |
+| 018 | 2026-12-02 | ¿Te imaginas a Bad Bunny empacándote el mercado? Lo que hacían tus artistas favoritos antes de la fama | 🎤 Miércoles de artistas virales |  | ¿hecho? (lo produjo la sesión diaria sin poder hacer push; confirmar con el usuario antes de rehacerlo) |
+| 019 | 2026-12-03 | ¿Puedes sentarte en el piso y levantarte sin usar las manos? La prueba que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | hecho (2026-12-03, QA 12/12) |
 | 020 | 2026-12-04 | ¿Aguantas la rutina de Mike Tyson? 2.000 abdominales al día… y tú revientas por un solo error (PILOTO) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | hecho (2026-12-02, sesión principal; subir el viernes 4) |
 | 021 | 2026-12-05 | 5 hábitos que frenan el envejecimiento (y el número 1 te va a sorprender) | 🌱 Sábado: Top 5 de autocuidado |  | pendiente |
 | 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | pendiente |
