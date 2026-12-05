@@ -1,0 +1,18 @@
+{
+ "slug": "021-top5-envejecer-lento",
+ "date": "2026-12-05",
+ "duration": 55.1,
+ "mean_light": 62.4,
+ "worst_blown_pct": 2.2,
+ "worst_crushed_pct": 0.3,
+ "visual_changes_per_10s": 13.6,
+ "longest_still_s": 3.0,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 1.0,
+ "misheard_words": [],
+ "voice_end_s": 53.28,
+ "tail_mean_db": -30.5,
+ "passed": 12,
+ "total": 12
+}

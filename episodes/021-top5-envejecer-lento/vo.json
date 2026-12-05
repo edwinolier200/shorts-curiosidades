@@ -1,0 +1,865 @@
+{
+ "duration": 54.206,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 5.651,
+   "text": "¿Cuántos de estos cinco hábitos haces tú? Cuenta con los dedos. El número uno te va a sorprender.",
+   "words": [
+    {
+     "w": "¿Cuántos",
+     "t": 0.25
+    },
+    {
+     "w": "de",
+     "t": 0.57
+    },
+    {
+     "w": "estos",
+     "t": 0.65
+    },
+    {
+     "w": "cinco",
+     "t": 0.77
+    },
+    {
+     "w": "hábitos",
+     "t": 1.05
+    },
+    {
+     "w": "haces",
+     "t": 1.55
+    },
+    {
+     "w": "tú?",
+     "t": 1.79
+    },
+    {
+     "w": "Cuenta",
+     "t": 2.41
+    },
+    {
+     "w": "con",
+     "t": 2.75
+    },
+    {
+     "w": "los",
+     "t": 2.93
+    },
+    {
+     "w": "dedos.",
+     "t": 3.05
+    },
+    {
+     "w": "El",
+     "t": 3.87
+    },
+    {
+     "w": "número",
+     "t": 4.05
+    },
+    {
+     "w": "uno",
+     "t": 4.29
+    },
+    {
+     "w": "te",
+     "t": 4.51
+    },
+    {
+     "w": "va",
+     "t": 4.69
+    },
+    {
+     "w": "a",
+     "t": 4.85
+    },
+    {
+     "w": "sorprender.",
+     "t": 4.93
+    }
+   ],
+   "heard": " ¿Cuántos  de  estos  cinco  hábitos  haces  tú?  Cuenta  con  los  dedos.  El  número  uno  te  va  a  sorprender.",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 5.771,
+   "end": 8.107,
+   "text": "Número cinco: protector solar todos los días.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 5.771
+    },
+    {
+     "w": "cinco:",
+     "t": 6.071
+    },
+    {
+     "w": "protector",
+     "t": 6.431
+    },
+    {
+     "w": "solar",
+     "t": 6.871
+    },
+    {
+     "w": "todos",
+     "t": 7.111
+    },
+    {
+     "w": "los",
+     "t": 7.431
+    },
+    {
+     "w": "días.",
+     "t": 7.671
+    }
+   ],
+   "heard": " Número  5.  Protector  solar  todos  los  días.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 8.227,
+   "end": 15.216,
+   "text": "En un estudio de cuatro años, la piel de quienes lo usaban a diario envejeció un veinticuatro por ciento menos que la de quienes lo usaban de vez en cuando.",
+   "words": [
+    {
+     "w": "En",
+     "t": 8.227
+    },
+    {
+     "w": "un",
+     "t": 8.327
+    },
+    {
+     "w": "estudio",
+     "t": 8.427
+    },
+    {
+     "w": "de",
+     "t": 8.667
+    },
+    {
+     "w": "cuatro",
+     "t": 8.867
+    },
+    {
+     "w": "años,",
+     "t": 9.027
+    },
+    {
+     "w": "la",
+     "t": 9.787
+    },
+    {
+     "w": "piel",
+     "t": 10.047
+    },
+    {
+     "w": "de",
+     "t": 10.247
+    },
+    {
+     "w": "quienes",
+     "t": 10.407
+    },
+    {
+     "w": "lo",
+     "t": 10.547
+    },
+    {
+     "w": "usaban",
+     "t": 10.787
+    },
+    {
+     "w": "a",
+     "t": 11.147
+    },
+    {
+     "w": "diario",
+     "t": 11.247
+    },
+    {
+     "w": "envejeció",
+     "t": 11.567
+    },
+    {
+     "w": "un",
+     "t": 11.987
+    },
+    {
+     "w": "veinticuatro",
+     "t": 12.107
+    },
+    {
+     "w": "por",
+     "t": 12.313
+    },
+    {
+     "w": "ciento",
+     "t": 12.52
+    },
+    {
+     "w": "menos",
+     "t": 12.727
+    },
+    {
+     "w": "que",
+     "t": 13.307
+    },
+    {
+     "w": "la",
+     "t": 13.527
+    },
+    {
+     "w": "de",
+     "t": 13.607
+    },
+    {
+     "w": "quienes",
+     "t": 13.727
+    },
+    {
+     "w": "lo",
+     "t": 13.887
+    },
+    {
+     "w": "usaban",
+     "t": 14.067
+    },
+    {
+     "w": "de",
+     "t": 14.427
+    },
+    {
+     "w": "vez",
+     "t": 14.507
+    },
+    {
+     "w": "en",
+     "t": 14.647
+    },
+    {
+     "w": "cuando.",
+     "t": 14.807
+    }
+   ],
+   "heard": " En  un  estudio  de  cuatro  años,  la  piel  de  quienes  lo  usaban  a  diario  envejeció  un  24 %  menos  que  la  de  quienes  lo  usaban  de  vez  en  cuando.",
+   "match": 0.93
+  },
+  {
+   "i": 4,
+   "start": 15.336,
+   "end": 20.991,
+   "text": "Número cuatro: dormir al menos siete horas. Dormir poco se relaciona con problemas del corazón y del azúcar.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 15.336
+    },
+    {
+     "w": "cuatro:",
+     "t": 15.616
+    },
+    {
+     "w": "dormir",
+     "t": 16.156
+    },
+    {
+     "w": "al",
+     "t": 16.456
+    },
+    {
+     "w": "menos",
+     "t": 16.556
+    },
+    {
+     "w": "siete",
+     "t": 16.696
+    },
+    {
+     "w": "horas.",
+     "t": 16.976
+    },
+    {
+     "w": "Dormir",
+     "t": 17.856
+    },
+    {
+     "w": "poco",
+     "t": 18.196
+    },
+    {
+     "w": "se",
+     "t": 18.376
+    },
+    {
+     "w": "relaciona",
+     "t": 18.596
+    },
+    {
+     "w": "con",
+     "t": 19.116
+    },
+    {
+     "w": "problemas",
+     "t": 19.216
+    },
+    {
+     "w": "del",
+     "t": 19.556
+    },
+    {
+     "w": "corazón",
+     "t": 19.776
+    },
+    {
+     "w": "y",
+     "t": 20.136
+    },
+    {
+     "w": "del",
+     "t": 20.376
+    },
+    {
+     "w": "azúcar.",
+     "t": 20.496
+    }
+   ],
+   "heard": " Número  4.  Dormir  al  menos  7  horas.  Dormir  poco  se  relaciona  con  problemas  del  corazón  y  del  azúcar.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 21.111,
+   "end": 25.765,
+   "text": "Número tres: moverte ciento cincuenta minutos a la semana. Son unos veinte minutos al día.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 21.111
+    },
+    {
+     "w": "tres:",
+     "t": 21.391
+    },
+    {
+     "w": "moverte",
+     "t": 21.811
+    },
+    {
+     "w": "ciento",
+     "t": 22.151
+    },
+    {
+     "w": "cincuenta",
+     "t": 22.191
+    },
+    {
+     "w": "minutos",
+     "t": 22.631
+    },
+    {
+     "w": "a",
+     "t": 23.211
+    },
+    {
+     "w": "la",
+     "t": 23.351
+    },
+    {
+     "w": "semana.",
+     "t": 23.391
+    },
+    {
+     "w": "Son",
+     "t": 23.971
+    },
+    {
+     "w": "unos",
+     "t": 24.331
+    },
+    {
+     "w": "veinte",
+     "t": 24.531
+    },
+    {
+     "w": "minutos",
+     "t": 24.811
+    },
+    {
+     "w": "al",
+     "t": 25.171
+    },
+    {
+     "w": "día.",
+     "t": 25.411
+    }
+   ],
+   "heard": " Número  3,  moverte  150  minutos  a  la  semana.  Son  unos  20  minutos  al  día.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 25.885,
+   "end": 30.088,
+   "text": "Número dos: ejercicios de fuerza dos días por semana, para no perder músculo con los años.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 25.885
+    },
+    {
+     "w": "dos:",
+     "t": 26.165
+    },
+    {
+     "w": "ejercicios",
+     "t": 26.645
+    },
+    {
+     "w": "de",
+     "t": 27.025
+    },
+    {
+     "w": "fuerza",
+     "t": 27.145
+    },
+    {
+     "w": "dos",
+     "t": 27.305
+    },
+    {
+     "w": "días",
+     "t": 27.545
+    },
+    {
+     "w": "por",
+     "t": 27.685
+    },
+    {
+     "w": "semana,",
+     "t": 27.865
+    },
+    {
+     "w": "para",
+     "t": 28.465
+    },
+    {
+     "w": "no",
+     "t": 28.605
+    },
+    {
+     "w": "perder",
+     "t": 28.725
+    },
+    {
+     "w": "músculo",
+     "t": 28.925
+    },
+    {
+     "w": "con",
+     "t": 29.345
+    },
+    {
+     "w": "los",
+     "t": 29.505
+    },
+    {
+     "w": "años.",
+     "t": 29.605
+    }
+   ],
+   "heard": " Número  2,  ejercicios  de  fuerza  dos  días  por  semana,  para  no  perder  músculo  con  los  años.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 30.208,
+   "end": 31.627,
+   "text": "Y el número uno… tus amigos.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 30.208
+    },
+    {
+     "w": "el",
+     "t": 30.308
+    },
+    {
+     "w": "número",
+     "t": 30.408
+    },
+    {
+     "w": "uno…",
+     "t": 30.668
+    },
+    {
+     "w": "tus",
+     "t": 30.968
+    },
+    {
+     "w": "amigos.",
+     "t": 31.068
+    }
+   ],
+   "heard": " y  el  número  uno  de  tus  amigos.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 31.747,
+   "end": 39.754,
+   "text": "Un análisis de ciento cuarenta y ocho estudios encontró que las personas con buenas relaciones tenían un cincuenta por ciento más de probabilidad de seguir vivas.",
+   "words": [
+    {
+     "w": "Un",
+     "t": 31.747
+    },
+    {
+     "w": "análisis",
+     "t": 31.907
+    },
+    {
+     "w": "de",
+     "t": 32.367
+    },
+    {
+     "w": "ciento",
+     "t": 32.487
+    },
+    {
+     "w": "cuarenta",
+     "t": 32.527
+    },
+    {
+     "w": "y",
+     "t": 32.967
+    },
+    {
+     "w": "ocho",
+     "t": 33.587
+    },
+    {
+     "w": "estudios",
+     "t": 33.747
+    },
+    {
+     "w": "encontró",
+     "t": 34.207
+    },
+    {
+     "w": "que",
+     "t": 34.667
+    },
+    {
+     "w": "las",
+     "t": 34.767
+    },
+    {
+     "w": "personas",
+     "t": 34.867
+    },
+    {
+     "w": "con",
+     "t": 35.267
+    },
+    {
+     "w": "buenas",
+     "t": 35.507
+    },
+    {
+     "w": "relaciones",
+     "t": 35.867
+    },
+    {
+     "w": "tenían",
+     "t": 36.487
+    },
+    {
+     "w": "un",
+     "t": 36.807
+    },
+    {
+     "w": "cincuenta",
+     "t": 37.047
+    },
+    {
+     "w": "por",
+     "t": 37.293
+    },
+    {
+     "w": "ciento",
+     "t": 37.54
+    },
+    {
+     "w": "más",
+     "t": 37.787
+    },
+    {
+     "w": "de",
+     "t": 38.107
+    },
+    {
+     "w": "probabilidad",
+     "t": 38.227
+    },
+    {
+     "w": "de",
+     "t": 38.907
+    },
+    {
+     "w": "seguir",
+     "t": 39.007
+    },
+    {
+     "w": "vivas.",
+     "t": 39.227
+    }
+   ],
+   "heard": " Un  análisis  de  140  y  8  estudios  encontró  que  las  personas  con  buenas  relaciones  tenían  un  50 %  más  de  probabilidad  de  seguir  vivas.",
+   "match": 0.92
+  },
+  {
+   "i": 9,
+   "start": 39.874,
+   "end": 43.042,
+   "text": "Y como siempre dice Don Tito: cuida tu cuerpo, pero también a tu gente.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 39.874
+    },
+    {
+     "w": "como",
+     "t": 39.954
+    },
+    {
+     "w": "siempre",
+     "t": 40.074
+    },
+    {
+     "w": "dice",
+     "t": 40.294
+    },
+    {
+     "w": "Don",
+     "t": 40.694
+    },
+    {
+     "w": "Tito:",
+     "t": 40.734
+    },
+    {
+     "w": "cuida",
+     "t": 41.254
+    },
+    {
+     "w": "tu",
+     "t": 41.474
+    },
+    {
+     "w": "cuerpo,",
+     "t": 41.614
+    },
+    {
+     "w": "pero",
+     "t": 41.954
+    },
+    {
+     "w": "también",
+     "t": 42.094
+    },
+    {
+     "w": "a",
+     "t": 42.334
+    },
+    {
+     "w": "tu",
+     "t": 42.474
+    },
+    {
+     "w": "gente.",
+     "t": 42.534
+    }
+   ],
+   "heard": " Y  como  siempre  dice,  lontito,  cuida  tu  cuerpo,  pero  también  a  tu  gente.",
+   "match": 0.86
+  },
+  {
+   "i": 10,
+   "start": 43.162,
+   "end": 47.763,
+   "text": "¿Cuántos haces tú, de cero a cinco? Escríbelo en los comentarios y guarda este video.",
+   "words": [
+    {
+     "w": "¿Cuántos",
+     "t": 43.162
+    },
+    {
+     "w": "haces",
+     "t": 43.462
+    },
+    {
+     "w": "tú,",
+     "t": 43.722
+    },
+    {
+     "w": "de",
+     "t": 43.922
+    },
+    {
+     "w": "cero",
+     "t": 44.202
+    },
+    {
+     "w": "a",
+     "t": 44.422
+    },
+    {
+     "w": "cinco?",
+     "t": 44.502
+    },
+    {
+     "w": "Escríbelo",
+     "t": 45.442
+    },
+    {
+     "w": "en",
+     "t": 45.882
+    },
+    {
+     "w": "los",
+     "t": 45.962
+    },
+    {
+     "w": "comentarios",
+     "t": 46.042
+    },
+    {
+     "w": "y",
+     "t": 46.522
+    },
+    {
+     "w": "guarda",
+     "t": 46.842
+    },
+    {
+     "w": "este",
+     "t": 47.182
+    },
+    {
+     "w": "video.",
+     "t": 47.322
+    }
+   ],
+   "heard": " ¿Cuántos  haces  tú  de  cero  a  cinco?  Escríbelo  en  los  comentarios  y  guarda  este  video.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 47.883,
+   "end": 50.023,
+   "text": "Mándaselo a ese amigo que hace tiempo no ves.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 47.883
+    },
+    {
+     "w": "a",
+     "t": 48.363
+    },
+    {
+     "w": "ese",
+     "t": 48.463
+    },
+    {
+     "w": "amigo",
+     "t": 48.583
+    },
+    {
+     "w": "que",
+     "t": 48.823
+    },
+    {
+     "w": "hace",
+     "t": 48.963
+    },
+    {
+     "w": "tiempo",
+     "t": 49.123
+    },
+    {
+     "w": "no",
+     "t": 49.403
+    },
+    {
+     "w": "ves.",
+     "t": 49.603
+    }
+   ],
+   "heard": " mandaselo  a  ese  amigo  que  hace  tiempo  no  ves",
+   "match": 0.89
+  },
+  {
+   "i": 12,
+   "start": 50.143,
+   "end": 53.386,
+   "text": "El próximo sábado: cinco alimentos que te ayudan a dormir mejor.",
+   "words": [
+    {
+     "w": "El",
+     "t": 50.143
+    },
+    {
+     "w": "próximo",
+     "t": 50.283
+    },
+    {
+     "w": "sábado:",
+     "t": 50.523
+    },
+    {
+     "w": "cinco",
+     "t": 51.263
+    },
+    {
+     "w": "alimentos",
+     "t": 51.463
+    },
+    {
+     "w": "que",
+     "t": 51.803
+    },
+    {
+     "w": "te",
+     "t": 52.123
+    },
+    {
+     "w": "ayudan",
+     "t": 52.243
+    },
+    {
+     "w": "a",
+     "t": 52.603
+    },
+    {
+     "w": "dormir",
+     "t": 52.643
+    },
+    {
+     "w": "mejor.",
+     "t": 52.843
+    }
+   ],
+   "heard": " el  próximo  sábado,  5  alimentos  que  te  ayudan  a  dormir  mejor.",
+   "match": 1.0
+  }
+ ]
+}

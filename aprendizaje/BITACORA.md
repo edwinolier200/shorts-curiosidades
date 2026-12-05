@@ -44,3 +44,10 @@
 - Lenguaje: Piper dijo "Enviezas" por "Empiezas" (confirmado con Whisper medium) → frase reescrita: "La prueba vale diez puntos". "Orina" se entendía bien con el modelo medium (el small oía "harina").
 - A mejorar: 38-40 s ("se puede entrenar") tiene 1,5 s solo con el letrero → que el atleta aparezca con la palabra "entrenar". El video quedó en 62 s (la serie pide 35-50 s): recortar a 13 frases en el próximo.
 - Tiempo de render: ~11 min (3 workers).
+
+## 2026-12-05 · 021-top5-envejecer-lento · 🌱 Top 5 de autocuidado (primer episodio de la serie)
+- Mejora de hoy: engine/top5.js, kit reutilizable de los sábados: insignia "Nº n" con estallido, riel de progreso 5→1 que se llena con los iconos de cada hábito, lista resumen final para el momento "¿cuántos haces tú?" y objetos de autocuidado dibujados (protector solar sin marca, cama con Z, zapatilla, mancuerna, grupo de amigos, sol). → resultado: QA 12/12 (anterior 019: 12/12), 55 s; la cuenta atrás se sigue sin sonido gracias al riel.
+- Giro: el Nº 1 son los amigos (Holt-Lunstad 2010, 148 estudios). Datos con 2+ fuentes: Hughes 2013 (protector solar), consenso AASM/SRS 2015 (≥ 7 h), OMS 2020 (150 min + fuerza 2 días).
+- Lenguaje: el primer QA dio 11/12: "Don Tito" sonaba "Nondito". Arreglo: "Y como siempre dice Don Tito…" con PIPER_LENGTH=1.02 (regla nueva en APRENDIZAJES). El largo bajó de 62 s (019) a 55 s; la serie pide 30-50 s → próximo sábado, 11 frases.
+- A mejorar: en la lista resumen las filas entran en 1,4 s; que cada fila caiga con un "tic" de sonido.
+- Tiempo de render: ~9 min por pasada (2 pasadas).

@@ -23,3 +23,4 @@
 4. **Duración:** los de 61-72 s (esta semana) no rinden peor que los de 43-51 s; no hay evidencia para cambiarla todavía.
 5. **Falta la competencia esta semana:** las búsquedas de TubeAlfred volvieron vacías y el lote de métricas costó 12 créditos (quedan 13). La semana que viene: 1 búsqueda + 1 transcripción, y métricas solo de los videos nuevos.
 **Problemas de sistema encontrados:** (a) las sesiones diarias NO pueden guardar en GitHub (el repositorio no está en las fuentes de la rutina): sus mejoras del motor se pierden cada día (ej. 29-nov: mapas en estilo infografía, barco y kit de comercio). (b) El handle real es @EdinTops16, pero la marca de agua y las descripciones dicen @EdinTops.
+- 2026-12-05: con la voz Piper, "Don Tito" al empezar la frase o tras "Don Tito siempre dice" rápido sale "Nondito". Escribir "como siempre dice Don Tito" y generar esa línea con PIPER_LENGTH=1.0. El Whisper small del alineado no sirve para juzgar nombres: usar el medium.

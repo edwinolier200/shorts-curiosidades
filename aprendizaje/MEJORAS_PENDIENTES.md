@@ -18,3 +18,6 @@
 | 1 | athlete2d.js: esqueleto con articulaciones y poses clave (A.floorTest: de pie → sentado en el piso → de pie, apoyos de mano/rodilla, tambaleo) + más volumen (piernas y brazos más gruesos, pierna/brazo de atrás en tono oscuro) | usado en 019; reutilizable para plancha, zancada, burpee | hecho 2026-12-03 |
 | 2 | Pasar las demás poses del atleta (flexión, abdominal, sentadilla) al esqueleto con poses clave, para que todas se muevan igual de suave | hoja de contacto de 027 (Murph) | nuevo 3-dic |
 | 3 | props2d.js: vaso/frasco con escala de color de la orina (para 026) | usado en 026 | nuevo 3-dic |
+| 1 | engine/top5.js: kit de la serie de los sábados (insignia Nº con estallido, riel de progreso 5→1 que se llena con los iconos, lista resumen final) + objetos de autocuidado (protector solar sin marca, cama con Z, zapatilla, mancuerna, grupo de amigos, sol) | usado en 021; se reutiliza cada sábado | hecho 2026-12-05 |
+| 1 | "Don Tito" con Piper: al inicio de frase suena "Nondito/Lontito". Escribirlo DESPUÉS de una vocal ("como siempre dice Don Tito") y con PIPER_LENGTH 1.0; comprobar con Whisper medium | QA de pronunciación sin ❌ en "tito" | regla nueva 5-dic |
+
