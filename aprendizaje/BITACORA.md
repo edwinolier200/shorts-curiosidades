@@ -58,3 +58,8 @@
 - Primer QA 10/12: también la gráfica quedó 3,5 s casi quieta → banda de luz que la recorre. Regla: toda gráfica que se dibuja despacio lleva un movimiento propio.
 - Datos con 2+ fuentes: Paluch 2022 (Lancet Public Health, 15 cohortes), Murtagh 2015 (32 ensayos, −3,6 mmHg en ~19 semanas → en el guion "si sigues unos meses", no "al mes"), OMS (sueño), origen del manpo-kei (1965) según varias fuentes. No se dijo el número de participantes de Paluch porque no se pudo confirmar.
 - Tiempo de render: ~10 min por pasada (2 pasadas).
+
+## 2026-12-06 · Estudio semanal
+- Métricas de 4 Shorts nuevos (TubeAlfred, 6 llamadas en total; quedan 6 créditos) y 1 competidor (vidIQ, outliers + transcripción). Aprendizajes en APRENDIZAJES.md ("Semana 2026-12-06"); regla de duración del PLAYBOOK unificada en 40-55 s.
+- Recuperación: esta semana no hubo sesiones diarias separadas (desde el 2-dic el video se hace en la conversación principal), así que no hay bitácoras perdidas. El Short "Buñuelo o aguardiente" (publicado el 6-dic) no está en el repo: no se sabe qué sesión lo hizo.
+- Enlace roto: el video de Panamá promete "el próximo domingo: ¿qué pasaría si el Amazonas se secara?", pero los domingos ahora son "¿Qué le pasa a tu cuerpo si…?". No se puede corregir lo publicado; si el usuario quiere, el Amazonas puede ir como especial.

@@ -42,7 +42,7 @@ Inspirado en lo que mejor funciona ahora con el público colombiano ("¿Qué pas
 2. **Escalera de 5 a 7 bloques** con etiqueta en pantalla (días de la semana LUNES…DOMINGO, pasos 1/7…, años, kilómetros…). Usa `lib/blocks.js`: `blockTag(ctx, 'LUNES', '☕', t, T.lunes)` y `ladder(...)` para los puntos de progreso. Cada bloque dura 6-10 s: **un dato verificado y un remate con humor** ("tu cafecito a precio de cóctel"). El humor es ligero y nunca se burla de personas, países ni grupos.
 3. **Golpe emocional cerca del final** (orgullo, nostalgia, la familia o la diáspora), y luego un **remate final con humor o rivalidad sana** entre países (arepa, café, fútbol), siempre con cariño.
 4. **Cierre:** una pregunta para comentar y una **llamada a compartir concreta**: "Envíaselo a ese amigo [colombiano/mexicano…] que [rasgo reconocible]". Ponla también en la descripción y en el texto de REDES.
-- **Duración:** 60-90 s con la escalera (pueden llegar a 110 s si cada bloque cumple). Sin escalera, 35-55 s. Si un bloque no aporta un dato nuevo o un remate, se corta.
+- **Duración (regla 2026-12-06, reemplaza la de 60-90 s):** 40-55 s, nunca más de 58 s, también con escalera. Los de 68-69 s sacaron 311-687 vistas frente a 1.229-1.325 los de 54-55 s. Frases de 8 palabras o menos, con un remate corto en cada escalón. Si un bloque no aporta un dato nuevo o un remate, se corta.
 - **Serie de los domingos desde el 29-11: "🤯 ¿Qué pasaría si…?"**, un escenario hipotético contado día a día o paso a paso. Lo hipotético debe quedar claro ("solo es un vídeo") y cada consecuencia tiene que apoyarse en datos reales y verificados.
 - La regla de verificación no cambia: cada cifra de cada bloque, con 2 fuentes.
 
@@ -56,7 +56,7 @@ Objetivo de cada Short: que el espectador **no deslice en los primeros 2 segundo
 3. **Escalada:** de 3 a 4 datos que van a más, con un cambio visual cada 2-3 s.
 4. **Giro final:** el dato que nadie espera (cumple la promesa del bucle).
 5. **Pregunta de identidad para comentar:** "¿Desde qué país lo ves?", "¿Tú lo viste jugar?", "¿En tu ciudad pasa lo mismo?". La última frase debe enlazar con la primera para que la repetición se sienta continua.
-- **Duración:** ver el Formato v4 (60-90 s con la escalera; 35-55 s sin ella).
+- **Duración:** 40-55 s, nunca más de 58 s (regla 2026-12-06, ver el Formato v4).
 - Lenguaje de conversación latinoamericano, frases cortas, verbos en presente. Sin relleno ("hoy te voy a contar…").
 
 **Título (≤ 55 caracteres):** `[Sujeto conocido o palabra clave]: [dato con número] [1 emoji]`.

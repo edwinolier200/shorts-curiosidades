@@ -14,5 +14,12 @@
 | 2026-11-29 | El hombre que sobrevivió a 7 rayos | 2026-11-19 | 275 | 14 | 0 | 50.9 | 48 s |  |
 | 2026-11-29 | Pasó 382 días SIN COMER… | 2026-11-17 | 1207 | 24 | 1 | 19.9 | 46 s |  |
 | 2026-11-29 | Estuvo 11 días SIN DORMIR… | 2026-11-17 | 1131 | 24 | 2 | 21.2 | 49 s |  |
+| 2026-12-06 | Buñuelo o aguardiente: ¿qué tiene más calorías? | 2026-12-06 | 1325 | 8 | 1 | 6.0 | 55 s | publicado hace < 1 día; no está en el repo (lo hizo otra sesión o el usuario) |
+| 2026-12-06 | Bad Bunny fue empacador de supermercado: ¿te imaginas? | 2026-12-02 | 1229 | 14 | 0 | 11.4 | 54 s | 018 |
+| 2026-12-06 | Tu hígado vuelve a crecer aunque te quiten la mitad | 2026-11-30 | 687 | 13 | 0 | 18.9 | 68 s | 016 |
+| 2026-12-06 | ¿Qué pasaría si el Canal de Panamá cerrara? | 2026-11-30 | 311 | 12 | 0 | 38.6 | 69 s | 015; muestra pequeña |
 
 Canal real: "Edin Tops", handle **@EdinTops16** (UCDuubcxo3t9V8HOnclNWZVw), 15 suscriptores el 2026-11-29. Datos públicos de TubeAlfred; las vistas son aproximadas.
+
+
+2026-12-06: el canal tiene 16 Shorts publicados. Aún NO están publicados: 017 (pulso), 019 (prueba del piso), 020 (Mike Tyson, tocaba el viernes 4), 021 (Top 5) y 022 (10.000 pasos). Los 12 videos de la semana pasada no se volvieron a medir (para ahorrar créditos de TubeAlfred: quedan 6).
