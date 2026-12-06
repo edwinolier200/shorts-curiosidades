@@ -43,7 +43,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 019 | 2026-12-03 | ¿Puedes sentarte en el piso y levantarte sin usar las manos? La prueba que dice mucho de tu salud | 🧪 Prueba en casa (Don Tito) |  | hecho (2026-12-03, QA 12/12) |
 | 020 | 2026-12-04 | ¿Aguantas la rutina de Mike Tyson? 2.000 abdominales al día… y tú revientas por un solo error (PILOTO) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | hecho (2026-12-02, sesión principal; subir el viernes 4) |
 | 021 | 2026-12-05 | 5 hábitos que frenan el envejecimiento (y el número 1 te va a sorprender) | 🌱 Sábado: Top 5 de autocuidado |  | hecho (2026-12-05, QA 12/12) |
-| 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | pendiente |
+| 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | hecho (2026-12-06, QA 12/12) |
 | 023 | 2026-12-07 | ¿Te ha pasado que te levantas y no sientes el pie? Esto es lo que pasa cuando se te duerme | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
 | 024 | 2026-12-08 | Panes: los buenos y los malos para tu salud (¿el tuyo cuál es?) | 🍫 Martes: ¿Bueno o malo? (alimentación) |  | pendiente |
 | 025 | 2026-12-09 | ¿Por qué Maluma se llama Maluma? El secreto de su nombre artístico | 🎤 Miércoles de artistas virales |  | pendiente |

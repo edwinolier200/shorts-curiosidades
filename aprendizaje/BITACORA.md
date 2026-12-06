@@ -51,3 +51,10 @@
 - Lenguaje: el primer QA dio 11/12: "Don Tito" sonaba "Nondito". Arreglo: "Y como siempre dice Don Tito…" con PIPER_LENGTH=1.02 (regla nueva en APRENDIZAJES). El largo bajó de 62 s (019) a 55 s; la serie pide 30-50 s → próximo sábado, 11 frases.
 - A mejorar: en la lista resumen las filas entran en 1,4 s; que cada fila caiga con un "tic" de sonido.
 - Tiempo de render: ~9 min por pasada (2 pasadas).
+
+## 2026-12-06 · 022-diez-mil-pasos · 🤯 ¿Qué le pasa a tu cuerpo si…? (primer episodio de la serie)
+- Mejora de hoy: engine/timeline2d.js, kit reutilizable de los domingos: camino con hitos DÍA 1 → SEMANA 1 → MES 1 → MESES con un punto que avanza al ritmo de la voz, calendario con hoja que pasa, celular genérico con anillo de pasos, contador de pasos antiguo y curva de beneficio que se aplana con zonas sombreadas. → resultado: QA 12/12 (tras 2 arreglos; antes 021: 12/12), 58 s.
+- Arreglo del sistema: tools/qa.py ahora ignora frases que Whisper inventa sobre la música ("Subtítulos realizados por la comunidad de Amara.org"); habían movido el "fin de la voz" al remate y daban un falso ❌ de final.
+- Primer QA 10/12: también la gráfica quedó 3,5 s casi quieta → banda de luz que la recorre. Regla: toda gráfica que se dibuja despacio lleva un movimiento propio.
+- Datos con 2+ fuentes: Paluch 2022 (Lancet Public Health, 15 cohortes), Murtagh 2015 (32 ensayos, −3,6 mmHg en ~19 semanas → en el guion "si sigues unos meses", no "al mes"), OMS (sueño), origen del manpo-kei (1965) según varias fuentes. No se dijo el número de participantes de Paluch porque no se pudo confirmar.
+- Tiempo de render: ~10 min por pasada (2 pasadas).
