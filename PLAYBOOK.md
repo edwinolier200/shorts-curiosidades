@@ -285,3 +285,8 @@ Cuenta regresiva 5→1 con "y el número 1 te va a sorprender" en el gancho (y q
 Línea de tiempo (día 1 → semana → mes) con el cuerpo dibujado (organs2d/props2d) cambiando. Solo efectos con evidencia; nada de promesas milagro.
 ### Para todas
 Fórmulas de gancho Don Tito, Regla de comentarios, Reglas de LENGUAJE y FINAL, y pedir GUARDAR en los videos útiles (rutinas, listas, pruebas): es lo que más comparte la gente en salud.
+
+## Instagram (desde el 2026-12-06): @saludcondontito ("Salud con Don Tito")
+- Cada video sale en 2 versiones: YouTube (@EdinTops16) y Instagram. La tarjeta final y la marca de agua usan `UI.HANDLE`; nunca escribir el @ a mano en film.js.
+- `bash tools/instagram.sh episodes/<slug>` → `publicar/video_instagram.mp4` (renderiza con `--handle @saludcondontito`, la voz no cambia) + escribir `publicar/instagram.txt` (texto del Reel, comentario fijado, historia; modelo: 022).
+- Guía y foto de perfil: `instagram/`.

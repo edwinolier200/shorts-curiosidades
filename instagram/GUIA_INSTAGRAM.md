@@ -2,7 +2,7 @@
 
 ## Nombre
 - Nombre visible: **Salud con Don Tito**
-- Usuario (el primero que esté libre): @saludcondontito · @dontito.salud · @elconsejodedontito
+- Usuario elegido: **@saludcondontito** (2026-12-06)
 - Alternativas de nombre: "Don Tito te cuida" · "El consejo de Don Tito"
 
 ## Foto de perfil

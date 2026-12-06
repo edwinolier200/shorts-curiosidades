@@ -204,7 +204,7 @@ M.film({
     }
     const kEnd = show(t, T.end - 1.4);
     if (kEnd > 0) { ctx.save(); ctx.globalAlpha = kEnd; ctx.fillStyle = 'rgba(8,24,32,0.92)'; ctx.fillRect(0, 0, W, H); ctx.restore();
-      pop(ctx, kEnd, 540, 900, () => { T5.badge(ctx, 0, 60, 150, 5, 1, { hue: '#3BE37A' }); ctx.font = font(96, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = GOLD; ctx.fillText('@EdinTops16', 0, -330);
+      pop(ctx, kEnd, 540, 900, () => { T5.badge(ctx, 0, 60, 150, 5, 1, { hue: '#3BE37A' }); ctx.font = font(96, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = GOLD; ctx.fillText(UI.HANDLE, 0, -330);
         ctx.font = font(52, 900, 'Heavy'); ctx.fillStyle = '#fff'; ctx.fillText('TOP 5 DE AUTOCUIDADO', 0, -250); });
       ctx.save(); ctx.globalAlpha = kEnd * 0.9; ctx.font = font(32, 800, 'UI'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText('Esto no reemplaza la consulta con tu médico.', W / 2, 1420); ctx.restore(); }
     if (t < T.end - 1.4) karaoke(ctx, t);

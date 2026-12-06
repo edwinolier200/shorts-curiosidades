@@ -137,7 +137,7 @@ M.film({
       bigText(ctx, 'PRÓXIMO:', 540, 620, 64, show(t, T.proximo - 0.1, T.end - 1.4), '#9CCBFF'); bigText(ctx, 'RETO MURPH (NAVY SEAL)', 540, 720, 62, show(t, T.navy - 0.1, T.end - 1.4, SPRING.bouncy), GOLD); }
     const kEnd = show(t, T.end - 1.4);
     if (kEnd > 0) { ctx.save(); ctx.globalAlpha = kEnd; ctx.fillStyle = 'rgba(18,14,40,0.92)'; ctx.fillRect(0, 0, W, H); ctx.restore();
-      bigText(ctx, '@EdinTops16', 540, 700, 96, kEnd, GOLD); bigText(ctx, '¿AGUANTAS LA RUTINA DE…?', 540, 800, 54, kEnd);
+      bigText(ctx, UI.HANDLE, 540, 700, 96, kEnd, GOLD); bigText(ctx, '¿AGUANTAS LA RUTINA DE…?', 540, 800, 54, kEnd);
       pop(ctx, kEnd, 540, 1420, () => A.athlete(ctx, 0, 0, 420, { pose: 'stand', effort: 0.2 }));
       ctx.save(); ctx.globalAlpha = kEnd * 0.9; ctx.font = font(30, 800, 'UI'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText('Si tienes una lesión o sientes dolor, consulta a un profesional.', W / 2, 1500); ctx.restore(); }
 
