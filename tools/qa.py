@@ -40,7 +40,10 @@ try:
     import soundfile as sf
     a, _ = sf.read(wav, dtype='float32')
     segs, _ = WhisperModel(os.environ.get('QA_WHISPER', 'medium'), device='cpu', compute_type='int8').transcribe(a, language='es', beam_size=5, word_timestamps=True)
-    segs = list(segs); heard = ' '.join(s.text for s in segs); os.remove(wav)
+    # Whisper invents stock phrases over music/silence ("Subtítulos realizados por la comunidad de Amara.org", "Gracias por ver"):
+    # drop those segments so they neither count as speech nor move the "voice end" into the closing sting (2026-12-06, video 022).
+    HALLU = re.compile(r'amara\.org|subt[ií]tulos (realizados|por)|gracias por ver|suscr[ií]bete al canal', re.I)
+    segs = [s for s in segs if not HALLU.search(s.text)]; heard = ' '.join(s.text for s in segs); os.remove(wav)
     last_word_end = max((w.end for s in segs for w in (s.words or [])), default=None)
     import unicodedata
     plain = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn')

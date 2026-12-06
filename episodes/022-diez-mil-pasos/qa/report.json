@@ -1,0 +1,18 @@
+{
+ "slug": "022-diez-mil-pasos",
+ "date": "2026-12-06",
+ "duration": 58.2,
+ "mean_light": 53.3,
+ "worst_blown_pct": 2.6,
+ "worst_crushed_pct": 0.4,
+ "visual_changes_per_10s": 13.4,
+ "longest_still_s": 3.5,
+ "lufs": -14.2,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 0.936,
+ "misheard_words": [],
+ "voice_end_s": 58.1,
+ "tail_mean_db": -29.7,
+ "passed": 10,
+ "total": 12
+}

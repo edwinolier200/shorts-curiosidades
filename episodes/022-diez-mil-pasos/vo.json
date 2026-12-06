@@ -1,0 +1,981 @@
+{
+ "duration": 57.362,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 3.933,
+   "text": "Si caminas diez mil pasos al día durante un mes, mira lo que le pasa a tu cuerpo.",
+   "words": [
+    {
+     "w": "Si",
+     "t": 0.25
+    },
+    {
+     "w": "caminas",
+     "t": 0.35
+    },
+    {
+     "w": "diez",
+     "t": 0.71
+    },
+    {
+     "w": "mil",
+     "t": 0.87
+    },
+    {
+     "w": "pasos",
+     "t": 1.09
+    },
+    {
+     "w": "al",
+     "t": 1.43
+    },
+    {
+     "w": "día",
+     "t": 1.55
+    },
+    {
+     "w": "durante",
+     "t": 1.65
+    },
+    {
+     "w": "un",
+     "t": 1.89
+    },
+    {
+     "w": "mes,",
+     "t": 2.15
+    },
+    {
+     "w": "mira",
+     "t": 2.53
+    },
+    {
+     "w": "lo",
+     "t": 2.67
+    },
+    {
+     "w": "que",
+     "t": 2.83
+    },
+    {
+     "w": "le",
+     "t": 2.91
+    },
+    {
+     "w": "pasa",
+     "t": 2.99
+    },
+    {
+     "w": "a",
+     "t": 3.21
+    },
+    {
+     "w": "tu",
+     "t": 3.33
+    },
+    {
+     "w": "cuerpo.",
+     "t": 3.43
+    }
+   ],
+   "heard": " Si  caminas  10 .000  pasos  al  día  durante  un  mes,  mira  lo  que  le  pasa  a  tu  cuerpo.",
+   "match": 0.94
+  },
+  {
+   "i": 2,
+   "start": 4.053,
+   "end": 8.389,
+   "text": "Diez mil pasos son unos siete u ocho kilómetros: más o menos hora y media caminando.",
+   "words": [
+    {
+     "w": "Diez",
+     "t": 4.053
+    },
+    {
+     "w": "mil",
+     "t": 4.173
+    },
+    {
+     "w": "pasos",
+     "t": 4.393
+    },
+    {
+     "w": "son",
+     "t": 4.713
+    },
+    {
+     "w": "unos",
+     "t": 4.833
+    },
+    {
+     "w": "siete",
+     "t": 4.973
+    },
+    {
+     "w": "u",
+     "t": 5.253
+    },
+    {
+     "w": "ocho",
+     "t": 5.413
+    },
+    {
+     "w": "kilómetros:",
+     "t": 5.613
+    },
+    {
+     "w": "más",
+     "t": 6.553
+    },
+    {
+     "w": "o",
+     "t": 6.673
+    },
+    {
+     "w": "menos",
+     "t": 6.893
+    },
+    {
+     "w": "hora",
+     "t": 7.053
+    },
+    {
+     "w": "y",
+     "t": 7.333
+    },
+    {
+     "w": "media",
+     "t": 7.513
+    },
+    {
+     "w": "caminando.",
+     "t": 7.693
+    }
+   ],
+   "heard": " 10 .000  pasos  son  unos  7  o  8  kilómetros,  más  o  menos  hora  y  media  caminando.",
+   "match": 0.88
+  },
+  {
+   "i": 3,
+   "start": 8.509,
+   "end": 12.854,
+   "text": "Día uno: tus músculos usan más azúcar de la sangre, sobre todo si caminas después de comer.",
+   "words": [
+    {
+     "w": "Día",
+     "t": 8.509
+    },
+    {
+     "w": "uno:",
+     "t": 8.689
+    },
+    {
+     "w": "tus",
+     "t": 9.129
+    },
+    {
+     "w": "músculos",
+     "t": 9.229
+    },
+    {
+     "w": "usan",
+     "t": 9.709
+    },
+    {
+     "w": "más",
+     "t": 10.009
+    },
+    {
+     "w": "azúcar",
+     "t": 10.169
+    },
+    {
+     "w": "de",
+     "t": 10.469
+    },
+    {
+     "w": "la",
+     "t": 10.649
+    },
+    {
+     "w": "sangre,",
+     "t": 10.749
+    },
+    {
+     "w": "sobre",
+     "t": 11.169
+    },
+    {
+     "w": "todo",
+     "t": 11.309
+    },
+    {
+     "w": "si",
+     "t": 11.569
+    },
+    {
+     "w": "caminas",
+     "t": 11.729
+    },
+    {
+     "w": "después",
+     "t": 12.069
+    },
+    {
+     "w": "de",
+     "t": 12.309
+    },
+    {
+     "w": "comer.",
+     "t": 12.469
+    }
+   ],
+   "heard": " Día  1,  tus  músculos  usan  más  azúcar  de  la  sangre,  sobre  todo  si  caminas  después  de  comer.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 12.974,
+   "end": 17.716,
+   "text": "Primera semana: moverte cada día te ayuda a dormir mejor, según la Organización Mundial de la Salud.",
+   "words": [
+    {
+     "w": "Primera",
+     "t": 12.974
+    },
+    {
+     "w": "semana:",
+     "t": 13.294
+    },
+    {
+     "w": "moverte",
+     "t": 13.834
+    },
+    {
+     "w": "cada",
+     "t": 14.174
+    },
+    {
+     "w": "día",
+     "t": 14.354
+    },
+    {
+     "w": "te",
+     "t": 14.554
+    },
+    {
+     "w": "ayuda",
+     "t": 14.714
+    },
+    {
+     "w": "a",
+     "t": 14.934
+    },
+    {
+     "w": "dormir",
+     "t": 15.094
+    },
+    {
+     "w": "mejor,",
+     "t": 15.314
+    },
+    {
+     "w": "según",
+     "t": 15.854
+    },
+    {
+     "w": "la",
+     "t": 16.074
+    },
+    {
+     "w": "Organización",
+     "t": 16.214
+    },
+    {
+     "w": "Mundial",
+     "t": 16.734
+    },
+    {
+     "w": "de",
+     "t": 17.154
+    },
+    {
+     "w": "la",
+     "t": 17.274
+    },
+    {
+     "w": "Salud.",
+     "t": 17.334
+    }
+   ],
+   "heard": " Primera  semana,  moverte  cada  día  te  ayuda  a  dormir  mejor,  según  la  Organización  Mundial  de  la  Salud.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 17.836,
+   "end": 24.038,
+   "text": "Al mes, caminar ya es parte de tu rutina. Y si sigues unos meses, tu presión puede bajar unos tres o cuatro puntos.",
+   "words": [
+    {
+     "w": "Al",
+     "t": 17.836
+    },
+    {
+     "w": "mes,",
+     "t": 17.956
+    },
+    {
+     "w": "caminar",
+     "t": 18.076
+    },
+    {
+     "w": "ya",
+     "t": 18.556
+    },
+    {
+     "w": "es",
+     "t": 18.676
+    },
+    {
+     "w": "parte",
+     "t": 18.816
+    },
+    {
+     "w": "de",
+     "t": 18.976
+    },
+    {
+     "w": "tu",
+     "t": 19.156
+    },
+    {
+     "w": "rutina.",
+     "t": 19.236
+    },
+    {
+     "w": "Y",
+     "t": 19.996
+    },
+    {
+     "w": "si",
+     "t": 20.236
+    },
+    {
+     "w": "sigues",
+     "t": 20.316
+    },
+    {
+     "w": "unos",
+     "t": 20.576
+    },
+    {
+     "w": "meses,",
+     "t": 20.676
+    },
+    {
+     "w": "tu",
+     "t": 21.056
+    },
+    {
+     "w": "presión",
+     "t": 21.556
+    },
+    {
+     "w": "puede",
+     "t": 21.916
+    },
+    {
+     "w": "bajar",
+     "t": 22.096
+    },
+    {
+     "w": "unos",
+     "t": 22.476
+    },
+    {
+     "w": "tres",
+     "t": 22.596
+    },
+    {
+     "w": "o",
+     "t": 22.896
+    },
+    {
+     "w": "cuatro",
+     "t": 23.176
+    },
+    {
+     "w": "puntos.",
+     "t": 23.476
+    }
+   ],
+   "heard": " al  mes  caminar  ya  es  parte  de  tu  rutina,  y  si  sigues  unos  meses  tu  presión  puede  bajar  unos  3  o  4  puntos.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 24.158,
+   "end": 27.509,
+   "text": "Pero aquí viene lo curioso: el número diez mil no salió de un estudio.",
+   "words": [
+    {
+     "w": "Pero",
+     "t": 24.158
+    },
+    {
+     "w": "aquí",
+     "t": 24.278
+    },
+    {
+     "w": "viene",
+     "t": 24.458
+    },
+    {
+     "w": "lo",
+     "t": 24.678
+    },
+    {
+     "w": "curioso:",
+     "t": 24.798
+    },
+    {
+     "w": "el",
+     "t": 25.538
+    },
+    {
+     "w": "número",
+     "t": 25.698
+    },
+    {
+     "w": "diez",
+     "t": 25.878
+    },
+    {
+     "w": "mil",
+     "t": 26.178
+    },
+    {
+     "w": "no",
+     "t": 26.378
+    },
+    {
+     "w": "salió",
+     "t": 26.498
+    },
+    {
+     "w": "de",
+     "t": 26.778
+    },
+    {
+     "w": "un",
+     "t": 26.898
+    },
+    {
+     "w": "estudio.",
+     "t": 26.998
+    }
+   ],
+   "heard": " Pero  aquí  viene  lo  curioso,  el  número  10 ,000  no  salió  de  un  estudio.",
+   "match": 0.93
+  },
+  {
+   "i": 7,
+   "start": 27.629,
+   "end": 31.933,
+   "text": "Salió de un aparato japonés para contar pasos, de los años sesenta, porque sonaba bien.",
+   "words": [
+    {
+     "w": "Salió",
+     "t": 27.629
+    },
+    {
+     "w": "de",
+     "t": 27.929
+    },
+    {
+     "w": "un",
+     "t": 28.029
+    },
+    {
+     "w": "aparato",
+     "t": 28.129
+    },
+    {
+     "w": "japonés",
+     "t": 28.469
+    },
+    {
+     "w": "para",
+     "t": 28.889
+    },
+    {
+     "w": "contar",
+     "t": 29.049
+    },
+    {
+     "w": "pasos,",
+     "t": 29.309
+    },
+    {
+     "w": "de",
+     "t": 29.909
+    },
+    {
+     "w": "los",
+     "t": 30.069
+    },
+    {
+     "w": "años",
+     "t": 30.189
+    },
+    {
+     "w": "sesenta,",
+     "t": 30.369
+    },
+    {
+     "w": "porque",
+     "t": 30.969
+    },
+    {
+     "w": "sonaba",
+     "t": 31.109
+    },
+    {
+     "w": "bien.",
+     "t": 31.449
+    }
+   ],
+   "heard": " salió  de  un  aparato  japonés  para  contar  pasos  de  los  años  60,  porque  sonaba  bien.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 32.053,
+   "end": 41.527,
+   "text": "Un análisis de quince estudios encontró que el beneficio deja de crecer antes: entre seis mil y ocho mil pasos si tienes más de sesenta años, y entre ocho mil y diez mil si eres más joven.",
+   "words": [
+    {
+     "w": "Un",
+     "t": 32.053
+    },
+    {
+     "w": "análisis",
+     "t": 32.233
+    },
+    {
+     "w": "de",
+     "t": 32.673
+    },
+    {
+     "w": "quince",
+     "t": 32.773
+    },
+    {
+     "w": "estudios",
+     "t": 32.973
+    },
+    {
+     "w": "encontró",
+     "t": 33.433
+    },
+    {
+     "w": "que",
+     "t": 33.853
+    },
+    {
+     "w": "el",
+     "t": 33.953
+    },
+    {
+     "w": "beneficio",
+     "t": 34.013
+    },
+    {
+     "w": "deja",
+     "t": 34.513
+    },
+    {
+     "w": "de",
+     "t": 34.713
+    },
+    {
+     "w": "crecer",
+     "t": 34.893
+    },
+    {
+     "w": "antes:",
+     "t": 35.173
+    },
+    {
+     "w": "entre",
+     "t": 35.973
+    },
+    {
+     "w": "seis",
+     "t": 36.193
+    },
+    {
+     "w": "mil",
+     "t": 36.473
+    },
+    {
+     "w": "y",
+     "t": 36.713
+    },
+    {
+     "w": "ocho",
+     "t": 36.813
+    },
+    {
+     "w": "mil",
+     "t": 36.933
+    },
+    {
+     "w": "pasos",
+     "t": 37.113
+    },
+    {
+     "w": "si",
+     "t": 37.433
+    },
+    {
+     "w": "tienes",
+     "t": 37.553
+    },
+    {
+     "w": "más",
+     "t": 37.793
+    },
+    {
+     "w": "de",
+     "t": 37.973
+    },
+    {
+     "w": "sesenta",
+     "t": 38.113
+    },
+    {
+     "w": "años,",
+     "t": 38.333
+    },
+    {
+     "w": "y",
+     "t": 39.213
+    },
+    {
+     "w": "entre",
+     "t": 39.433
+    },
+    {
+     "w": "ocho",
+     "t": 39.613
+    },
+    {
+     "w": "mil",
+     "t": 39.853
+    },
+    {
+     "w": "y",
+     "t": 40.173
+    },
+    {
+     "w": "diez",
+     "t": 40.253
+    },
+    {
+     "w": "mil",
+     "t": 40.433
+    },
+    {
+     "w": "si",
+     "t": 40.613
+    },
+    {
+     "w": "eres",
+     "t": 40.753
+    },
+    {
+     "w": "más",
+     "t": 40.853
+    },
+    {
+     "w": "joven.",
+     "t": 41.073
+    }
+   ],
+   "heard": " Un  análisis  de  15  estudios  encontró  que  el  beneficio  deja  de  crecer  antes,  entre  6 .000  y  8 .000  pasos  si  tienes  más  de  60  años,  y  entre  8 .000  y  10 .000  si  eres  más  joven.",
+   "match": 0.89
+  },
+  {
+   "i": 9,
+   "start": 41.647,
+   "end": 44.919,
+   "text": "Y como siempre dice Don Tito: el mejor paso es el que das hoy.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 41.647
+    },
+    {
+     "w": "como",
+     "t": 41.747
+    },
+    {
+     "w": "siempre",
+     "t": 41.907
+    },
+    {
+     "w": "dice",
+     "t": 42.227
+    },
+    {
+     "w": "Don",
+     "t": 42.487
+    },
+    {
+     "w": "Tito:",
+     "t": 42.687
+    },
+    {
+     "w": "el",
+     "t": 43.367
+    },
+    {
+     "w": "mejor",
+     "t": 43.467
+    },
+    {
+     "w": "paso",
+     "t": 43.687
+    },
+    {
+     "w": "es",
+     "t": 43.987
+    },
+    {
+     "w": "el",
+     "t": 44.167
+    },
+    {
+     "w": "que",
+     "t": 44.287
+    },
+    {
+     "w": "das",
+     "t": 44.427
+    },
+    {
+     "w": "hoy.",
+     "t": 44.627
+    }
+   ],
+   "heard": " Y  como  siempre  dice  don  Tito,  el  mejor  paso  es  el  que  eras  hoy.",
+   "match": 0.93
+  },
+  {
+   "i": 10,
+   "start": 45.039,
+   "end": 49.504,
+   "text": "¿Cuántos pasos das tú al día? Mira tu celular y escríbelo en los comentarios.",
+   "words": [
+    {
+     "w": "¿Cuántos",
+     "t": 45.039
+    },
+    {
+     "w": "pasos",
+     "t": 45.359
+    },
+    {
+     "w": "das",
+     "t": 45.699
+    },
+    {
+     "w": "tú",
+     "t": 45.839
+    },
+    {
+     "w": "al",
+     "t": 46.019
+    },
+    {
+     "w": "día?",
+     "t": 46.179
+    },
+    {
+     "w": "Mira",
+     "t": 46.859
+    },
+    {
+     "w": "tu",
+     "t": 47.079
+    },
+    {
+     "w": "celular",
+     "t": 47.299
+    },
+    {
+     "w": "y",
+     "t": 47.639
+    },
+    {
+     "w": "escríbelo",
+     "t": 47.939
+    },
+    {
+     "w": "en",
+     "t": 48.479
+    },
+    {
+     "w": "los",
+     "t": 48.579
+    },
+    {
+     "w": "comentarios.",
+     "t": 48.679
+    }
+   ],
+   "heard": " ¿Cuántos  pasos  estás  tú  al  día?  Mira  tu  celular  y  escríbelo  en  los  comentarios.",
+   "match": 0.93
+  },
+  {
+   "i": 11,
+   "start": 49.624,
+   "end": 52.636,
+   "text": "Mándaselo a ese amigo que dice que no tiene tiempo para el gimnasio.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 49.624
+    },
+    {
+     "w": "a",
+     "t": 50.104
+    },
+    {
+     "w": "ese",
+     "t": 50.224
+    },
+    {
+     "w": "amigo",
+     "t": 50.344
+    },
+    {
+     "w": "que",
+     "t": 50.584
+    },
+    {
+     "w": "dice",
+     "t": 50.764
+    },
+    {
+     "w": "que",
+     "t": 50.984
+    },
+    {
+     "w": "no",
+     "t": 51.144
+    },
+    {
+     "w": "tiene",
+     "t": 51.284
+    },
+    {
+     "w": "tiempo",
+     "t": 51.444
+    },
+    {
+     "w": "para",
+     "t": 51.744
+    },
+    {
+     "w": "el",
+     "t": 51.984
+    },
+    {
+     "w": "gimnasio.",
+     "t": 52.084
+    }
+   ],
+   "heard": " Mándaselo  a  ese  amigo  que  dice  que  no  tiene  tiempo  para  el  gimnasio.",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 52.756,
+   "end": 56.542,
+   "text": "El próximo domingo: ¿qué le pasa a tu cuerpo si duermes solo cinco horas cada noche?",
+   "words": [
+    {
+     "w": "El",
+     "t": 52.756
+    },
+    {
+     "w": "próximo",
+     "t": 52.876
+    },
+    {
+     "w": "domingo:",
+     "t": 53.096
+    },
+    {
+     "w": "¿qué",
+     "t": 53.676
+    },
+    {
+     "w": "le",
+     "t": 53.956
+    },
+    {
+     "w": "pasa",
+     "t": 54.056
+    },
+    {
+     "w": "a",
+     "t": 54.236
+    },
+    {
+     "w": "tu",
+     "t": 54.356
+    },
+    {
+     "w": "cuerpo",
+     "t": 54.436
+    },
+    {
+     "w": "si",
+     "t": 54.676
+    },
+    {
+     "w": "duermes",
+     "t": 54.856
+    },
+    {
+     "w": "solo",
+     "t": 55.136
+    },
+    {
+     "w": "cinco",
+     "t": 55.296
+    },
+    {
+     "w": "horas",
+     "t": 55.616
+    },
+    {
+     "w": "cada",
+     "t": 55.816
+    },
+    {
+     "w": "noche?",
+     "t": 56.036
+    }
+   ],
+   "heard": " el  próximo  domingo  que  le  pasa  a  tu  cuerpo  si  duerme  solo  5  horas  cada  noche.",
+   "match": 0.88
+  }
+ ]
+}

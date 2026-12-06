@@ -20,4 +20,6 @@
 | 3 | props2d.js: vaso/frasco con escala de color de la orina (para 026) | usado en 026 | nuevo 3-dic |
 | 1 | engine/top5.js: kit de la serie de los sábados (insignia Nº con estallido, riel de progreso 5→1 que se llena con los iconos, lista resumen final) + objetos de autocuidado (protector solar sin marca, cama con Z, zapatilla, mancuerna, grupo de amigos, sol) | usado en 021; se reutiliza cada sábado | hecho 2026-12-05 |
 | 1 | "Don Tito" con Piper: al inicio de frase suena "Nondito/Lontito". Escribirlo DESPUÉS de una vocal ("como siempre dice Don Tito") y con PIPER_LENGTH 1.0; comprobar con Whisper medium | QA de pronunciación sin ❌ en "tito" | regla nueva 5-dic |
+| 1 | engine/timeline2d.js: kit de los domingos (camino con hitos DÍA 1 → SEMANA 1 → MES 1 → MESES y punto que avanza, calendario con hoja que pasa, celular genérico con anillo de pasos, contador de pasos antiguo, curva de beneficio que se aplana con zonas) | usado en 022; se reutiliza cada domingo | hecho 2026-12-06 |
+| 2 | Escenas con "fuente" en pantalla: componente único (UI.source(ctx, texto)) en vez de escribir el texto a mano en cada film | menos código repetido; misma posición siempre | nuevo 6-dic |
 
