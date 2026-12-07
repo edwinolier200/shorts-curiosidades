@@ -117,3 +117,41 @@ export function stage(ctx, { horizon = 0.36 } = {}) {
   for (let i = 0; i < 26; i++) { const y = hy + (i / 26) ** 1.6 * (H - hy); ctx.lineWidth = 1 + i * 0.12; ctx.beginPath(); ctx.moveTo(0, y); ctx.bezierCurveTo(W * 0.3, y + 6, W * 0.7, y - 6, W, y + 2); ctx.stroke(); }
   ctx.restore();
 }
+// ---------------------------------------------------------------- A/B challenge with delayed answer (2026-12-07, weekly study: comments come from challenges)
+// UI.quiz(ctx, t, { a: 'LA SANGRE', b: 'EL NERVIO', t0, tA, tB, count: [t3, t2, t1], tReveal, correct: 'b', tEnd, iconA, iconB })
+//   two option cards (A left, B right) pop in on their words, a 3-2-1 ring counts down, "ESCRIBE A O B" invites the comment,
+//   then the right card turns green with ✓ and grows, the wrong one dims with ✗. iconA/iconB(ctx, size) draw at the origin.
+export function quiz(ctx, t, { a, b, t0, tA = t0, tB = t0, count = [], tReveal = Infinity, correct = 'b', tEnd = Infinity, iconA = null, iconB = null, y = 1020, banner = 'ESCRIBE A O B EN LOS COMENTARIOS' } = {}) {
+  if (t < t0 - 0.05 || t > tEnd + 0.3) return;
+  const out = 1 - E.inCubic(prog(t, tEnd - 0.05, tEnd + 0.25)), rv = clamp((t - tReveal) / 0.35);
+  const opt = (L, label, x, tt, icon) => {
+    const k = (t < tt - 0.1 ? 0 : Math.min(1, sp(t, tt - 0.1, SPRING.bouncy))) * out; if (k <= 0.001) return;
+    const good = (L === 'A' ? 'a' : 'b') === correct, s = k * (1 + (good ? 0.08 : -0.08) * rv);
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.globalAlpha = Math.min(1, k * 1.4) * (good ? 1 : 1 - 0.55 * rv);
+    ctx.fillStyle = 'rgba(0,0,0,0.4)'; rrect(ctx, -200 + 10, -230 + 14, 400, 460, 36); ctx.fill();
+    ctx.fillStyle = rv > 0 && good ? '#1E9E58' : '#14213D'; rrect(ctx, -200, -230, 400, 460, 36); ctx.fill();
+    ctx.strokeStyle = rv > 0 ? (good ? '#3BE37A' : '#FF5A66') : C.yellow; ctx.lineWidth = 10; ctx.stroke();
+    ctx.fillStyle = C.yellow; ctx.beginPath(); ctx.arc(0, -230, 62, 0, 6.283); ctx.fill(); ctx.strokeStyle = '#14121C'; ctx.lineWidth = 8; ctx.stroke();
+    ctx.fillStyle = '#14121C'; ctx.font = font(84, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillText(L, 0, -200);
+    if (icon) { ctx.save(); ctx.translate(0, -10); icon(ctx, 220); ctx.restore(); }
+    ctx.fillStyle = '#fff'; ctx.font = font(label.length > 10 ? 48 : 56, 900, 'Heavy'); ctx.fillText(label, 0, 185);
+    if (rv > 0) { ctx.save(); ctx.globalAlpha = rv; ctx.translate(150, -170); ctx.fillStyle = good ? '#3BE37A' : '#FF5A66'; ctx.beginPath(); ctx.arc(0, 0, 52, 0, 6.283); ctx.fill();
+      ctx.strokeStyle = '#fff'; ctx.lineWidth = 14; ctx.lineCap = 'round'; ctx.beginPath();
+      if (good) { ctx.moveTo(-22, 2); ctx.lineTo(-6, 20); ctx.lineTo(24, -18); } else { ctx.moveTo(-18, -18); ctx.lineTo(18, 18); ctx.moveTo(18, -18); ctx.lineTo(-18, 18); }
+      ctx.stroke(); ctx.restore(); }
+    ctx.restore();
+  };
+  opt('A', a, W / 2 - 235, tA, iconA); opt('B', b, W / 2 + 235, tB, iconB);
+  // countdown ring between the cards and the banner
+  const ci = count.reduce((acc, c, i) => (t >= c - 0.05 ? i : acc), -1);
+  if (ci >= 0 && t < tReveal) {
+    const c0 = count[ci], c1 = count[ci + 1] ?? tReveal, k = sp(t, c0 - 0.05, SPRING.bouncy), sweep = clamp((t - c0) / Math.max(0.2, c1 - c0));
+    ctx.save(); ctx.translate(W / 2, y + 400); ctx.scale(Math.min(1.15, k), Math.min(1.15, k));
+    ctx.fillStyle = 'rgba(8,14,32,0.85)'; ctx.beginPath(); ctx.arc(0, 0, 105, 0, 6.283); ctx.fill();
+    ctx.strokeStyle = C.yellow; ctx.lineWidth = 14; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(0, 0, 92, -Math.PI / 2, -Math.PI / 2 + 6.283 * (1 - sweep)); ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.font = font(130, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillText(String(count.length - ci), 0, 46); ctx.restore();
+  }
+  const kb = (count.length && t > count[0] - 0.4 ? Math.min(1, sp(t, count[0] - 0.4)) : 0) * (1 - clamp((t - tReveal) / 0.3)) * out;
+  if (kb > 0.01 && banner) { ctx.save(); ctx.globalAlpha = Math.min(1, kb); ctx.font = font(44, 900, 'Heavy'); const w = ctx.measureText(banner).width + 60;
+    ctx.fillStyle = C.yellow; rrect(ctx, W / 2 - w / 2, y + 560, w, 80, 20); ctx.fill(); ctx.fillStyle = '#14121C'; ctx.textAlign = 'center'; ctx.fillText(banner, W / 2, y + 615); ctx.restore(); }
+}
