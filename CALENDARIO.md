@@ -2,15 +2,15 @@
 
 **Temática (desde el 2026-11-20):** curiosidades con las que el público de **Colombia y Latinoamérica** se identifique. **Desde el 2026-11-21 cada día de la semana es una serie fija** (el público aprende qué toca cada día y vuelve):
 
-| Día | Serie (desde el 2026-12-02, según tendencias de salud, fitness, alimentación y artistas) |
+| Día | Serie (Parrilla v8, desde el 2026-12-08: pedido del usuario el 2026-12-07) |
 |---|---|
-| Lunes | 🫀 Lunes del cuerpo, presentado por Don Tito |
-| Martes | 🍫 ¿Bueno o malo? (alimentación sana: comparaciones con ✓/✗) |
-| Miércoles | 🎤 Artistas virales (historias y secretos de cantantes) |
-| Jueves | 🧪 Prueba en casa con Don Tito |
-| Viernes | 🥊 ¿Aguantas la rutina de…? (rutinas de famosos vs TÚ) |
-| Sábado | 🌱 Top 5 de autocuidado ("y el número 1 te va a sorprender") |
-| Domingo | 🤯 ¿Qué le pasa a tu cuerpo si…? |
+| Lunes | 🫀 Lunes del cuerpo (infografía, sin Don Tito) |
+| Martes | 🏙️ ¿Por qué se llama así? (ciudades) |
+| Miércoles | 🎤 Artistas virales |
+| Jueves | 🧪 Prueba en casa con Don Tito (único día de Don Tito) |
+| Viernes | 🥊 ¿Aguantas la rutina de…? |
+| Sábado | 🎤 Artistas: polémicas que sí pasaron |
+| Domingo | 🌎 ¿Por qué se llama así? (países) |
 
 **Desde el 2026-12-02** la parrilla semanal es fija (tabla de arriba): Prueba en casa pasa a los jueves. Países, ciudades, fútbol y lugares quedan en el banco (pidió temas virales de salud, fitness, alimentación, autocuidado y artistas). Antes: Prueba en casa rotaba 2 veces por semana. Formato y reglas de seguridad en PLAYBOOK → "Formato PRUEBA EN CASA". Los temas desplazados están en el banco de abajo para enero.
 
@@ -46,30 +46,45 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | hecho (2026-12-06, QA 12/12) |
 | 022b | 2026-12-06 | Buñuelo o aguardiente: ¿qué tiene más calorías? (no estaba en el calendario; lo hizo otra sesión o el usuario) | 🍫 ¿Bueno o malo? (especial de diciembre) |  | hecho (publicado el 2026-12-06) |
 | 023 | 2026-12-07 | ¿Te ha pasado que te levantas y no sientes el pie? Esto es lo que pasa cuando se te duerme | 🫀 Lunes del cuerpo (con Don Tito) |  | hecho (2026-12-07, QA 12/12; reto A/B) |
-| 024 | 2026-12-08 | Panes: los buenos y los malos para tu salud (¿el tuyo cuál es?) | 🍫 Martes: ¿Bueno o malo? (alimentación) |  | pendiente |
-| 025 | 2026-12-09 | ¿Por qué Maluma se llama Maluma? El secreto de su nombre artístico | 🎤 Miércoles de artistas virales |  | pendiente |
-| 026 | 2026-12-10 | Mira el color de tu orina: te dice cuánta agua te falta | 🧪 Prueba en casa (Don Tito) |  | pendiente |
-| 027 | 2026-12-11 | ¿Aguantas la rutina de los Navy SEAL? El reto "Murph" | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
-| 028 | 2026-12-12 | 5 alimentos que te ayudan a dormir mejor (y el número 1 lo tienes en la cocina) | 🌱 Sábado: Top 5 de autocuidado |  | pendiente |
-| 029 | 2026-12-13 | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas cada noche? (escalera de menos a más: 1 noche → 1 semana → 1 mes → años; frases de 8 palabras o menos; 40-55 s) | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | pendiente |
-| 030 | 2026-12-14 | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
-| 031 | 2026-12-15 | Bebidas: ¿cuál tiene más azúcar? Gaseosa, jugo de caja, té frío o agua de panela | 🍫 Martes: ¿Bueno o malo? (alimentación) |  | pendiente |
-| 032 | 2026-12-16 | Despacito: el video que rompió los récords de YouTube | 🎤 Miércoles de artistas virales |  | pendiente |
-| 033 | 2026-12-17 | ¿Subes 4 pisos de escaleras sin parar? Mira cuánto tardas y qué dice de tu corazón | 🧪 Prueba en casa (Don Tito) |  | pendiente |
-| 034 | 2026-12-18 | ¿Aguantas la rutina de Cristiano Ronaldo? (verificar fuentes; si no hay 2, usar otro deportista con rutina documentada) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
-| 035 | 2026-12-19 | 5 señales de que a tu cuerpo le falta agua | 🌱 Sábado: Top 5 de autocuidado |  | pendiente |
-| 036 | 2026-12-20 | ¿Qué le pasa a tu cuerpo si dejas el café (el tinto) una semana? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | pendiente |
-| 037 | 2026-12-21 | ¿Qué le pasa a tu cuerpo cuando gritas un gol? | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
-| 038 | 2026-12-22 | Desayunos colombianos: ¿bueno o malo? Arepa, calentado, changua y pan | 🍫 Martes: ¿Bueno o malo? (alimentación) |  | pendiente |
+| 024 | 2026-12-08 | ¿Sabes por qué Bogotá se llama Bogotá? No es una palabra española (Bacatá). Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
+| 025 | 2026-12-09 | ¿Por qué Maluma se llama Maluma? El secreto de su nombre artístico (prometido por el video de Bad Bunny) | 🎤 Miércoles de artistas virales |  | pendiente |
+| 026 | 2026-12-10 | Mira el color de tu orina: te dice cuánta agua te falta (prometido por 019 y por el del buñuelo) | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |
+| 027 | 2026-12-11 | ¿Aguantas la rutina de los Navy SEAL? El reto "Murph" (prometido por 020) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
+| 028 | 2026-12-12 | 5 alimentos que te ayudan a dormir mejor (prometido por 021; ÚLTIMO Top 5: el cierre anuncia "el próximo sábado: polémicas de artistas") | 🌱 Sábado: Top 5 (cierre de la serie) |  | pendiente |
+| 029 | 2026-12-13 | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas cada noche? (prometido por 022; ÚLTIMO de la serie: el cierre anuncia "el próximo domingo: ¿por qué Venezuela se llama así?") | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? (cierre) |  | pendiente |
+| 030 | 2026-12-14 | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía (prometido por 023; sin Don Tito) | 🫀 Lunes del cuerpo |  | pendiente |
+| 031 | 2026-12-15 | ¿Por qué Medellín se llama Medellín? Viene de un pueblo de España. Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
+| 032 | 2026-12-16 | Shakira y la canción de despecho que rompió récords Guinness (Music Session 53, 2023) | 🎤 Miércoles de artistas virales |  | pendiente |
+| 033 | 2026-12-17 | ¿Subes 4 pisos de escaleras sin parar? Mira cuánto tardas y qué dice de tu corazón | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |
+| 034 | 2026-12-18 | ¿Aguantas la rutina de Cristiano Ronaldo? (verificar fuentes; si no hay 2, otro deportista con rutina documentada) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
+| 035 | 2026-12-19 | Bad Bunny lanzó el celular de una fan: qué pasó y qué dijo él (2022). ¿Tuvo razón? A o B | 🎤 Sábado: polémicas de artistas |  | pendiente |
+| 036 | 2026-12-20 | ¿Por qué Venezuela se llama Venezuela? La "pequeña Venecia". Reto A/B | 🌎 Domingo: ¿Por qué se llama así? |  | pendiente |
+| 037 | 2026-12-21 | ¿Qué le pasa a tu cuerpo cuando gritas un gol? | 🫀 Lunes del cuerpo |  | pendiente |
+| 038 | 2026-12-22 | ¿Por qué Barranquilla se llama Barranquilla? (las barrancas del río) | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
 | 039 | 2026-12-23 | La canción de Navidad que vuelve cada diciembre: All I Want for Christmas Is You | 🎤 Miércoles de artistas virales |  | pendiente |
-| 040 | 2026-12-24 | ¿Cuánta sal te comes sin saberlo? La que esconden tu pan, tu salchichón y tu caldo de cubito | 🧪 Prueba en casa (Don Tito) |  | pendiente |
+| 040 | 2026-12-24 | ¿Cuánta sal te comes sin saberlo? La que esconden tu pan, tu salchichón y tu caldo de cubito | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |
 | 041 | 2026-12-25 | ¿Sabes por qué celebras la Navidad el 25 de diciembre? | 🎄 Especial |  | pendiente |
-| 042 | 2026-12-26 | 5 cosas que le pasan a tu cuerpo cuando dejas el azúcar | 🌱 Sábado: Top 5 de autocuidado |  | pendiente |
-| 043 | 2026-12-27 | ¿Qué le pasaría a tu cuerpo si no durmieras en 7 días? (lunes a domingo) | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | pendiente |
-| 044 | 2026-12-28 | ¿Por qué lloras cuando cortas cebolla? | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
-| 045 | 2026-12-29 | Lechona, tamal o natilla: ¿bueno o malo? (sin buñuelos: ya salió "Buñuelo o aguardiente" el 6-dic). Pregunta A/B en el título | 🍫 Martes: ¿Bueno o malo? (alimentación) |  | pendiente |
+| 042 | 2026-12-26 | Karol G y la portada de revista que la "cambió": qué pasó y cómo respondió (2023) | 🎤 Sábado: polémicas de artistas |  | pendiente |
+| 043 | 2026-12-27 | ¿Por qué Argentina se llama Argentina? El nombre viene de un metal que casi no tenía | 🌎 Domingo: ¿Por qué se llama así? |  | pendiente |
+| 044 | 2026-12-28 | ¿Por qué lloras cuando cortas cebolla? | 🫀 Lunes del cuerpo |  | pendiente |
+| 045 | 2026-12-29 | ¿Por qué Buenos Aires se llama Buenos Aires? (la Virgen de los marineros) | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
 | 046 | 2026-12-30 | "El año viejo": la canción colombiana que suena en todo el continente cada 31 | 🎤 Miércoles de artistas virales |  | pendiente |
 | 047 | 2026-12-31 | ¿Vas a comerte las 12 uvas esta noche? De dónde viene la tradición | 🎆 Especial |  | pendiente |
+
+## Banco de salud (series que salen de la parrilla el 2026-12-08; para Instagram o enero)
+- Panes: los buenos y los malos para tu salud (🍫 ¿Bueno o malo?)
+- Bebidas: ¿cuál tiene más azúcar? Gaseosa, jugo de caja, té frío o agua de panela (🍫)
+- Desayunos colombianos: ¿bueno o malo? Arepa, calentado, changua y pan (🍫)
+- Comida de fin de año: natilla, lechona y tamal (🍫; sin buñuelos, ya salió el 6-dic)
+- 5 señales de que a tu cuerpo le falta agua (🌱 Top 5)
+- 5 cosas que le pasan a tu cuerpo cuando dejas el azúcar (🌱)
+- ¿Qué le pasa a tu cuerpo si dejas el café (el tinto) una semana? (🤯)
+- ¿Qué le pasaría a tu cuerpo si no durmieras en 7 días? (🤯)
+## Banco de artistas y lugares (2026-12-07)
+- Residente y J Balvin: la pelea del "carrito de helado" (2021) (🎤 polémicas; verificar declaraciones de ambos)
+- Despacito: el video que rompió los récords de YouTube (🎤)
+- ¿Por qué Montevideo se llama así? La teoría del "Monte VI de Este a Oeste" y por qué es dudosa (🌎)
+- ¿Por qué Cartagena es "de Indias"? (🏙️) · ¿Por qué Quito se llama Quito? (🏙️) · ¿Por qué Cali se llama Cali? (🏙️, origen en disputa)
 
 ## Banco de temas desplazados por "Prueba en casa" (usar en enero 2027, misma serie)
 - Brasil, el único país que ha jugado todos los Mundiales (🌎 Jueves de países; estaba el 2026-11-26)

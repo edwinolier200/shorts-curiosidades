@@ -72,3 +72,7 @@
 - Lenguaje: Piper dice "hormigio/hormidio" por "hormigueo" incluso más despacio (Whisper medium) → frase cambiada a "como hormigas en el pie". "La respuesta: el nervio" se oía "en medio" → "La respuesta correcta es el nervio".
 - Primera hoja: la pierna transparente parecía un tubo y no se veía el pie → piel, pantalón corto y pie con dedos.
 - Tiempo de render: 8,3 min (3 workers) + versión de Instagram.
+
+## 2026-12-07 (tarde) · cambio de parrilla y primer paso de calidad
+- Pedido del usuario: menos Don Tito, más ciudades y artistas (también polémicas), mejores dibujos. Parrilla v8 en PLAYBOOK y CALENDARIO (8-31 dic), respetando los enlaces ya prometidos (025 Maluma, 026 orina, 027 Murph, 028 y 029 como cierre de sus series, 030 cerebro).
+- Mejora: engine/style2d.js (luz única arriba-izquierda: lit, radialLit, contact, grade con viñeta y grano). Aplicado a Don Tito (cara, orejas, pelo, bata, sombra de la barbilla, brillo de las gafas) y a organs2d.legNerve. El 023 ya entregado no se volvió a renderizar; su film.js ya llama ST.grade para la próxima vez.

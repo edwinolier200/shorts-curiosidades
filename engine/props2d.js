@@ -8,6 +8,7 @@
 //   K.spotlightRow(ctx, items, t)               K.check(ctx, x, y, r, k)    K.texturedBg(ctx, W, H, tint)
 import { hash01 } from './motion.js';
 
+import { lit, radialLit } from './style2d.js';
 export function texturedBg(ctx, W, H, [c0, c1] = ['#22406E', '#0C1A33']) {
   const g = ctx.createRadialGradient(W / 2, H * 0.42, 50, W / 2, H * 0.42, H * 0.8); g.addColorStop(0, c0); g.addColorStop(1, c1);
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -20,16 +21,17 @@ export function tito(ctx, x, y, size, { mouth = 0, blink = 0, look = [0, 0], moo
   const ink = '#2A1A14', skin = '#F2C29B', skinS = '#D99C74';
   const stroke = (w = 7) => { ctx.strokeStyle = ink; ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.lineCap = 'round'; ctx.stroke(); };
   // coat + shoulders
-  ctx.fillStyle = '#F5F7FA'; ctx.beginPath(); ctx.moveTo(-250, 300); ctx.bezierCurveTo(-240, 150, -150, 110, 0, 105); ctx.bezierCurveTo(150, 110, 240, 150, 250, 300); ctx.closePath(); ctx.fill(); stroke();
+  ctx.fillStyle = lit(ctx, '#F5F7FA', -250, 110, 250, 300, { k: 0.9 }); ctx.beginPath(); ctx.moveTo(-250, 300); ctx.bezierCurveTo(-240, 150, -150, 110, 0, 105); ctx.bezierCurveTo(150, 110, 240, 150, 250, 300); ctx.closePath(); ctx.fill(); stroke();
   ctx.fillStyle = '#7FB2E5'; ctx.beginPath(); ctx.moveTo(-60, 110); ctx.lineTo(0, 210); ctx.lineTo(60, 110); ctx.closePath(); ctx.fill(); stroke(5);           // shirt
   ctx.fillStyle = '#D9434F'; ctx.beginPath(); ctx.moveTo(0, 140); ctx.lineTo(-38, 120); ctx.lineTo(-38, 162); ctx.closePath(); ctx.moveTo(0, 140); ctx.lineTo(38, 120); ctx.lineTo(38, 162); ctx.closePath(); ctx.fill(); stroke(5);  // bow tie
   ctx.strokeStyle = '#9AA6B2'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(-120, 130); ctx.quadraticCurveTo(-150, 220, -95, 250); ctx.stroke();                    // stethoscope
   ctx.fillStyle = '#C9D2DC'; ctx.beginPath(); ctx.arc(-95, 255, 18, 0, 6.283); ctx.fill(); stroke(4);
   // neck + head
   ctx.fillStyle = skinS; ctx.fillRect(-45, 60, 90, 60);
-  ctx.fillStyle = skin; ctx.beginPath(); ctx.ellipse(0, -40, 150, 165, 0, 0, 6.283); ctx.fill(); stroke();
-  ctx.beginPath(); ctx.ellipse(-150, -20, 28, 40, 0, 0, 6.283); ctx.ellipse(150, -20, 28, 40, 0, 0, 6.283); ctx.fillStyle = skin; ctx.fill(); stroke(6);     // ears
-  ctx.fillStyle = '#EDEDED'; [[-1], [1]].forEach(([sd]) => { ctx.beginPath(); ctx.ellipse(sd * 128, -95, 50, 62, sd * 0.3, 0, 6.283); ctx.fill(); stroke(5); });   // white side hair
+  ctx.fillStyle = 'rgba(40,20,10,0.18)'; ctx.beginPath(); ctx.ellipse(0, 118, 120, 26, 0, 0, 6.283); ctx.fill();                                            // chin shadow on the coat
+  ctx.fillStyle = radialLit(ctx, skin, 0, -40, 165); ctx.beginPath(); ctx.ellipse(0, -40, 150, 165, 0, 0, 6.283); ctx.fill(); stroke();
+  ctx.beginPath(); ctx.ellipse(-150, -20, 28, 40, 0, 0, 6.283); ctx.ellipse(150, -20, 28, 40, 0, 0, 6.283); ctx.fillStyle = radialLit(ctx, skin, 0, -20, 170); ctx.fill(); stroke(6);     // ears
+  [[-1], [1]].forEach(([sd]) => { ctx.fillStyle = radialLit(ctx, '#E8E8E8', sd * 128, -95, 62); ctx.beginPath(); ctx.ellipse(sd * 128, -95, 50, 62, sd * 0.3, 0, 6.283); ctx.fill(); stroke(5); });   // white side hair
   ctx.fillStyle = 'rgba(255,255,255,0.25)'; ctx.beginPath(); ctx.ellipse(-50, -150, 60, 30, -0.3, 0, 6.283); ctx.fill();                                           // bald shine
   ctx.fillStyle = 'rgba(217,120,100,0.35)'; ctx.beginPath(); ctx.ellipse(-85, 15, 30, 18, 0, 0, 6.283); ctx.ellipse(85, 15, 30, 18, 0, 0, 6.283); ctx.fill();   // cheeks
   // eyes behind round glasses
@@ -38,6 +40,7 @@ export function tito(ctx, x, y, size, { mouth = 0, blink = 0, look = [0, 0], moo
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.ellipse(ex, ey, 26, 26 * (1 - blink * 0.9), 0, 0, 6.283); ctx.fill();
     if (blink < 0.6) { ctx.fillStyle = '#3B2A20'; ctx.beginPath(); ctx.arc(ex + look[0] * 8, ey + look[1] * 6 + 2, mood === 'wow' ? 9 : 12, 0, 6.283); ctx.fill(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(ex + look[0] * 8 + 4, ey + look[1] * 6 - 3, 4, 0, 6.283); ctx.fill(); }
     ctx.beginPath(); ctx.arc(ex, ey, 46, 0, 6.283); ctx.strokeStyle = '#5A4636'; ctx.lineWidth = 8; ctx.stroke();
+    ctx.strokeStyle = 'rgba(255,255,255,0.55)'; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(ex, ey, 36, 3.6, 4.4); ctx.stroke();                                // lens shine
     ctx.strokeStyle = '#EDEDED'; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(ex - 30, ey - (mood === 'wow' ? 72 : mood === 'serious' ? 56 : 64) + (sd > 0 && mood === 'serious' ? 6 : 0)); ctx.lineTo(ex + 30, ey - (mood === 'wow' ? 76 : 62)); ctx.stroke();   // eyebrows
   });
   ctx.strokeStyle = '#5A4636'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(-16, -48); ctx.lineTo(16, -48); ctx.stroke();

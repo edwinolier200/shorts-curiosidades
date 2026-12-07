@@ -258,7 +258,7 @@ Y en todo el video:
 - El **cierre** anuncia lo próximo como un reto o pregunta ("En la próxima: ¿aguantas…?").
 Prohibido: arrancar con fechas, nombres propios o "¿Sabías que…?" sin más; promesas que el video no cumple; preguntas que asusten sobre salud ("¿Te vas a morir…?").
 
-## Lunes del cuerpo PRESENTADOS por Don Tito (desde 2026-11-30)
+## Lunes del cuerpo PRESENTADOS por Don Tito (2026-11-30 a 2026-12-07; desde el 2026-12-08 los lunes van SIN Don Tito, ver Parrilla v8)
 El usuario pidió que Don Tito presente los lunes. Se mantiene el estilo infografía de la serie (fondo azul noche con estrellas y glóbulos, órganos dibujados con organs2d.js, subtítulos grandes centrados) y se suma Don Tito (props2d.js, K.tito, boca con tools/mouth.py):
 - **Apertura (0-3 s):** Don Tito en primer plano o en la esquina lanza el gancho (Fórmulas de gancho Don Tito) y aparece un rótulo pequeño "LUNES DEL CUERPO".
 - **Durante el video:** el órgano dibujado es el protagonista en el centro; Don Tito queda en la esquina inferior izquierda (≈ 560 px), mirando al órgano, y reacciona (mood 'wow' en el dato más sorprendente, 'serious' en las advertencias). No debe tapar el órgano, los datos ni los subtítulos.
@@ -270,7 +270,24 @@ El usuario pidió que Don Tito presente los lunes. Se mantiene el estilo infogra
 ## Regla de comentarios (2026-11-29, a probar con datos)
 Cada video incluye UNA interacción con respuesta retrasada o con 2 bandos: "escribe tu respuesta ANTES de que se revele", "¿Colombia o Perú?", "¿siesta o vuelta a la cuadra?". En el estudio de la semana, el único reto así dio 5 de 9 comentarios. Evitar el "te leo en los comentarios" sin pregunta concreta.
 
-## Parrilla v7 (desde 2026-12-02): temas virales de salud, fitness, alimentación, autocuidado y artistas
+## Parrilla v8 (desde 2026-12-08, pedido del usuario el 2026-12-07) — REEMPLAZA la v7
+El usuario: "No podemos publicar videos de Don Tito todos los días… el video que más vistas tuvo es el de Shakira… seguir con curiosidades de ciudades, como por qué tienen esos nombres… curiosidades de artistas, así sean un tanto polémicas… mejorar la calidad de las imágenes".
+Datos: Shakira 1.564 vistas (la más vista del canal), Bad Bunny 1.229 y 14 likes; ciudades/lugares 907-1.286.
+| Día | Serie |
+|---|---|
+| Lunes | 🫀 Lunes del cuerpo (infografía, SIN Don Tito) |
+| Martes | 🏙️ ¿Por qué se llama así? (ciudades de Colombia y Latinoamérica) |
+| Miércoles | 🎤 Artistas virales (antes de la fama, nombres, récords) |
+| Jueves | 🧪 Prueba en casa con Don Tito (el ÚNICO día de Don Tito) |
+| Viernes | 🥊 ¿Aguantas la rutina de…? |
+| Sábado | 🎤 Artistas: polémicas y escándalos que sí pasaron |
+| Domingo | 🌎 ¿Por qué se llama así? (países) / curiosidades de lugares |
+- **Don Tito solo los jueves.** En las demás series no aparece, ni su "regla" ni un cameo. Las frases memorables las dice el narrador ("La regla es fácil: …").
+- **🏙️/🌎 ¿Por qué se llama así? (40-55 s):** gancho con el espectador ("¿Sabes por qué tu ciudad se llama así?" / "Bogotá no se iba a llamar Bogotá"). Escalera: el nombre de hoy → el origen (pueblo indígena, ciudad de España, un santo, una palabra) → el giro (un nombre anterior, una teoría falsa muy repetida) → pregunta A/B ("¿Medellín se llama así por A) una persona o B) un pueblo de España?") con UI.quiz. Mapa y lugares dibujados (maps.js + kit de ciudades). Etimologías con 2 fuentes (historia oficial de la ciudad, enciclopedia, academia de historia); si hay teorías en disputa, decirlo ("la teoría más aceptada…").
+- **🎤 Sábado · Polémicas (40-55 s):** solo hechos documentados por 2 medios serios (sentencias, comunicados, declaraciones públicas, récords). Nunca rumores, vida privada no pública, insultos, acusaciones sin fallo ni burlas sobre el físico. Contar los dos lados ("ella dijo… él respondió…") y el desenlace. Gancho de 2 bandos para comentarios ("¿Tuvo razón? A o B"). Nunca su cara ni un dibujo parecido: escenario, micrófono, titulares genéricos, contadores, siluetas sin rasgos.
+- Las series 🍫 ¿Bueno o malo?, 🌱 Top 5 y 🤯 ¿Qué le pasa a tu cuerpo si…? pasan al banco (Instagram / enero). El sábado 12 y el domingo 13 salen los dos episodios que ya prometieron 021 y 022 y anuncian la serie nueva del día.
+
+## Parrilla v7 (desde 2026-12-02; reemplazada por la v8 el 2026-12-08): temas virales de salud, fitness, alimentación, autocuidado y artistas
 Investigación del 2026-12-01 (vidIQ, Shorts en español de las 2 últimas semanas, crecimiento por hora): "El ejercicio que chupa el azúcar en la sangre después de comer" 763 mil vistas en 2 días · "Chocolates buenos y malos para la salud" 1,6 M (14 s) · "5 raíces poderosas… ¡la número 1 te sorprenderá!" 644 mil (canal de 1.700 subs) · "11 hábitos para envejecer sano" 174 mil · "¿Entrenar diario destruye tus ganancias?" 271 mil · "El músculo que más cambia tu silueta" 92 mil (canal de 117 subs) · Artistas: "La cantante de los 90 que murió mientras dormía" 454 mil · "Artistas que solo tuvieron 1 canción viral" 233 mil (292 comentarios) · "3 cantantes que hicieron doblaje" 210 mil. Referente de estrategia del usuario: Reel "La rutina de Tom Holland para Spider-Man" (@curiosotactico): 48,8 mil me gusta, 32,5 mil GUARDADOS, 9,6 mil compartidos.
 **Voz (elegida por el usuario el 2026-12-02, muestra D):** Piper es_ES davefx (hombre, España) con tools/tts_piper.py, por defecto en tools/build_audio.sh. No pronuncia bien palabras en inglés ("Navy SEAL" → "Navisel"): en la voz, dilo en español y deja el nombre en inglés solo en pantalla. Muestras en aprendizaje/voces_espana/.
 ### 🍫 Martes · ¿Bueno o malo? (15-35 s)

@@ -5,6 +5,7 @@
 // Styles (genre references, never copies): 'flat' = rounded vector infographic with soft shading (science-explainer look);
 // 'face' = the same organ as a friendly character (organ-personification shorts); 'kids' = thick outline, few colours
 // (children's health cartoons); 'sticker' = bold outline + white border (meme/sticker look).
+import { lit, radialLit, contact } from './style2d.js';
 const P = {
   flat:    { body: '#E8434F', shade: '#B8263A', light: '#FF8A8F', aorta: '#F0656E', aortaS: '#C23A4A', pulm: '#5A6CF0', pulmS: '#3D4BC0', vena: '#4256D6', cor: '#FFC94A', line: null, lw: 0 },
   face:    { body: '#F0505A', shade: '#C2304A', light: '#FF9AA0', aorta: '#F56F78', aortaS: '#CC4454', pulm: '#6676F5', pulmS: '#4655C8', vena: '#4A5EDC', cor: '#FFD25A', line: '#3A0F1C', lw: 7 },
@@ -149,12 +150,13 @@ export function legNerve(ctx, x, y, size, { t = 0, press = 0, block = 0, wake = 
   const ink = '#2A1A14', skin = '#F2C29B', shade = '#D99C74', shorts = '#2F6FE0';
   const footPath = () => { ctx.beginPath(); ctx.moveTo(48, 215); ctx.quadraticCurveTo(44, 300, 110, 306); ctx.lineTo(268, 306); ctx.quadraticCurveTo(296, 300, 288, 276); ctx.quadraticCurveTo(250, 250, 160, 232); ctx.lineTo(140, 205); ctx.closePath(); };
   // the leg: skin with an ink outline, shorts on the thigh, a foot with toes
-  limb([[60, -30], [98, 225]], 96, skin, ink);
-  footPath(); ctx.fillStyle = skin; ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = 7; ctx.stroke();
+  contact(ctx, 170, 312, 330, { a: 0.45 });
+  limb([[60, -30], [98, 225]], 96, lit(ctx, skin, 20, 0, 150, 0), ink);
+  footPath(); ctx.fillStyle = lit(ctx, skin, 0, 215, 0, 306); ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = 7; ctx.stroke();
   [[226, 262, 13], [248, 268, 12], [268, 275, 11], [283, 285, 10]].forEach(([cx, cy, r]) => { ctx.beginPath(); ctx.arc(cx, cy, r, 0, 6.283); ctx.fillStyle = skin; ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = 5; ctx.stroke(); });
-  limb([[-120, -45], [40, -45]], 128, skin, ink);
-  ctx.fillStyle = shade; ctx.beginPath(); ctx.arc(52, -38, 40, 0, 6.283); ctx.fill();                                   // knee
-  ctx.fillStyle = shorts; ctx.strokeStyle = ink; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(-300, -114, 230, 138, 30); ctx.fill(); ctx.stroke();
+  limb([[-120, -45], [40, -45]], 128, lit(ctx, skin, 0, -110, 0, 20), ink);
+  ctx.fillStyle = radialLit(ctx, shade, 52, -38, 40); ctx.beginPath(); ctx.arc(52, -38, 40, 0, 6.283); ctx.fill();                                   // knee
+  ctx.fillStyle = lit(ctx, shorts, 0, -114, 0, 24); ctx.strokeStyle = ink; ctx.lineWidth = 7; ctx.beginPath(); ctx.roundRect(-300, -114, 230, 138, 30); ctx.fill(); ctx.stroke();
   // numb foot
   if (numb > 0) { ctx.save(); ctx.globalAlpha = numb * 0.7; footPath(); ctx.fillStyle = '#8A93A8'; ctx.fill(); ctx.restore(); }
   // nerve

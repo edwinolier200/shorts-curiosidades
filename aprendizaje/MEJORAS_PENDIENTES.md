@@ -2,6 +2,11 @@
 
 | prioridad | mejora | cómo medirla | estado |
 |---|---|---|---|
+| 0 | CALIDAD DE DIBUJO (pedido del usuario 7-dic) · paso 1: engine/style2d.js — una sola luz arriba-izquierda para todo: degradados (lit, radialLit), sombra de contacto, viñeta y grano (grade) | antes/después en la hoja de contacto | hecho 2026-12-07 (Don Tito, pierna; ST.grade en 023). Falta: aplicarlo a athlete2d, organs2d (corazón, hígado, cerebro), top5, timeline2d |
+| 0 | CALIDAD · paso 2: kit de ciudades (cities2d.js) para la serie ¿Por qué se llama así?: cielos por hora del día, montañas/cerros en capas con bruma, casas coloniales, río, mar, iglesia y plaza genéricas, parallax al mover la cámara | usado en 024 Bogotá; cada martes y domingo | siguiente (024) |
+| 0 | CALIDAD · paso 3: escenario de artistas (stage2d.js): tarima con luces que barren, público en siluetas, micrófono, disco de oro, titulares de prensa genéricos, celular con comentarios — sin caras ni parecidos | usado en 025/032/035 | pendiente |
+| 0 | CALIDAD · paso 4: animación secundaria en todos los personajes: respirar, parpadeo, rebote (squash & stretch) al aparecer, ojos que siguen la acción; transiciones con barrido y desenfoque | hoja de contacto + QA "cambios por 10 s" | pendiente |
+| 0 | CALIDAD · paso 5: personajes genéricos mejores (proporciones, manos, ropa con pliegues, 3 expresiones) sobre el esqueleto de athlete2d.floorTest | reutilizados en ciudades y artistas | pendiente |
 | 1 | tools/check_script.py: antes de generar la voz, calcula la duración estimada del guion y avisa si pasa de 55 s o si una frase tiene más de 8 palabras (se llama desde build_audio.sh) | duración final 40-55 s en todos los videos de la semana | nuevo 6-dic (estudio semanal: 68-69 s → 311-687 vistas) |
 | 1 | Reto A/B en pantalla: componente UI.quiz (dos opciones cortas, "escribe A o B", cuenta atrás de 2 s antes de revelar) + la pregunta en el título | comentarios por video (esta semana: 1 en 4 videos; la marina dio 5) | hecho 2026-12-07 (023); medir sus comentarios en el estudio del 13-dic |
 | 1 | Contar cada dato a través de una persona o del espectador (historias al límite / superación) | likes por 1000 vistas (personas: 17-21; lugar técnico: 7,5) | nuevo 29-nov |

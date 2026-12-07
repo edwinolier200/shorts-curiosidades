@@ -6,6 +6,7 @@ import * as M from './lib/motion.js';
 import * as K from './lib/props2d.js';
 import * as O from './lib/organs2d.js';
 import * as UI from './lib/ui.js';
+import * as ST from './lib/style2d.js';
 const { W, H, E, prog, lerp, clamp, spring, SPRING, font, rrect } = M;
 
 const S = [], T = {};
@@ -228,6 +229,7 @@ M.film({
       pop(ctx, kEnd, 540, 900, () => { K.tito(ctx, 0, 120, 560, { mouth: 0, blink: bl, mood: 'smile' }); ctx.font = font(96, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = GOLD; ctx.fillText(UI.HANDLE, 0, -330);
         ctx.font = font(48, 900, 'Heavy'); ctx.fillStyle = '#fff'; ctx.fillText('LUNES DEL CUERPO CON DON TITO', 0, -250); });
       ctx.save(); ctx.globalAlpha = kEnd * 0.9; ctx.font = font(32, 800, 'UI'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText('Esto no reemplaza la consulta con tu médico.', W / 2, 1420); ctx.restore(); }
+    ST.grade(ctx, W, H, t);                                  // light pass: vignette + fine grain (2026-12-07)
     if (t < T.end - 1.4) karaoke(ctx, t);
     if (t < T.end - 1.4) UI.watermark(ctx, undefined, { y: 470 });
   },
