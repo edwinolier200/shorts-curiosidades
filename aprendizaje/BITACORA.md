@@ -63,3 +63,12 @@
 - Métricas de 4 Shorts nuevos (TubeAlfred, 6 llamadas en total; quedan 6 créditos) y 1 competidor (vidIQ, outliers + transcripción). Aprendizajes en APRENDIZAJES.md ("Semana 2026-12-06"); regla de duración del PLAYBOOK unificada en 40-55 s.
 - Recuperación: esta semana no hubo sesiones diarias separadas (desde el 2-dic el video se hace en la conversación principal), así que no hay bitácoras perdidas. El Short "Buñuelo o aguardiente" (publicado el 6-dic) no está en el repo: no se sabe qué sesión lo hizo.
 - Enlace roto: el video de Panamá promete "el próximo domingo: ¿qué pasaría si el Amazonas se secara?", pero los domingos ahora son "¿Qué le pasa a tu cuerpo si…?". No se puede corregir lo publicado; si el usuario quiere, el Amazonas puede ir como especial.
+
+## 2026-12-07 · 023-pie-dormido · 🫀 Lunes del cuerpo (con Don Tito)
+- Mejora de hoy: UI.quiz en engine/ui.js, el reto A/B reutilizable (dos tarjetas con su icono, cuenta atrás 3-2-1 con anillo, cartel "ESCRIBE A O B EN LOS COMENTARIOS", y al revelar: la correcta en verde con ✓, la otra apagada con ✗). Sale del estudio semanal: 1 comentario en 4 videos con retos solo dichos en la voz. Cómo medirla: comentarios de este video frente a los de 015-018 (0-1). La pregunta también va en el título 1 y en el comentario fijado.
+- Además, para el kit del cuerpo: organs2d.legNerve (pierna sentada con el nervio que pasa por fuera de la rodilla, pulsos pie → cadera, pierna cruzada que aprieta, pie dormido gris, fibras que despiertan) y organs2d.brain (sirve para el 030 del próximo lunes).
+- Resultado: QA 12/12 al primer render (antes 022: 10/12 → 12/12), 43 s (dentro de la nueva regla de 40-55 s), frases de 8 palabras o menos salvo la regla de Don Tito (11).
+- Datos con 2+ fuentes: KidsHealth y Manual MSD (lo que se duerme es el nervio por la presión; llega menos sangre al nervio), MedlinePlus y Healthline (cruzar las piernas aprieta el nervio peroneo, por fuera de la rodilla). Sin cifras en este video.
+- Lenguaje: Piper dice "hormigio/hormidio" por "hormigueo" incluso más despacio (Whisper medium) → frase cambiada a "como hormigas en el pie". "La respuesta: el nervio" se oía "en medio" → "La respuesta correcta es el nervio".
+- Primera hoja: la pierna transparente parecía un tubo y no se veía el pie → piel, pantalón corto y pie con dedos.
+- Tiempo de render: 8,3 min (3 workers) + versión de Instagram.

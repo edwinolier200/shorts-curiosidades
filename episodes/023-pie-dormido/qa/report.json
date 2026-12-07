@@ -1,0 +1,18 @@
+{
+ "slug": "023-pie-dormido",
+ "date": "2026-12-07",
+ "duration": 43.0,
+ "mean_light": 69.1,
+ "worst_blown_pct": 2.6,
+ "worst_crushed_pct": 0.4,
+ "visual_changes_per_10s": 16.3,
+ "longest_still_s": 2.0,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 1.0,
+ "misheard_words": [],
+ "voice_end_s": 41.18,
+ "tail_mean_db": -31.0,
+ "passed": 12,
+ "total": 12
+}

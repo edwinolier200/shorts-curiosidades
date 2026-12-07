@@ -45,7 +45,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 021 | 2026-12-05 | 5 hábitos que frenan el envejecimiento (y el número 1 te va a sorprender) | 🌱 Sábado: Top 5 de autocuidado |  | hecho (2026-12-05, QA 12/12) |
 | 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | hecho (2026-12-06, QA 12/12) |
 | 022b | 2026-12-06 | Buñuelo o aguardiente: ¿qué tiene más calorías? (no estaba en el calendario; lo hizo otra sesión o el usuario) | 🍫 ¿Bueno o malo? (especial de diciembre) |  | hecho (publicado el 2026-12-06) |
-| 023 | 2026-12-07 | ¿Te ha pasado que te levantas y no sientes el pie? Esto es lo que pasa cuando se te duerme | 🫀 Lunes del cuerpo (con Don Tito) |  | pendiente |
+| 023 | 2026-12-07 | ¿Te ha pasado que te levantas y no sientes el pie? Esto es lo que pasa cuando se te duerme | 🫀 Lunes del cuerpo (con Don Tito) |  | hecho (2026-12-07, QA 12/12; reto A/B) |
 | 024 | 2026-12-08 | Panes: los buenos y los malos para tu salud (¿el tuyo cuál es?) | 🍫 Martes: ¿Bueno o malo? (alimentación) |  | pendiente |
 | 025 | 2026-12-09 | ¿Por qué Maluma se llama Maluma? El secreto de su nombre artístico | 🎤 Miércoles de artistas virales |  | pendiente |
 | 026 | 2026-12-10 | Mira el color de tu orina: te dice cuánta agua te falta | 🧪 Prueba en casa (Don Tito) |  | pendiente |

@@ -3,7 +3,7 @@
 | prioridad | mejora | cómo medirla | estado |
 |---|---|---|---|
 | 1 | tools/check_script.py: antes de generar la voz, calcula la duración estimada del guion y avisa si pasa de 55 s o si una frase tiene más de 8 palabras (se llama desde build_audio.sh) | duración final 40-55 s en todos los videos de la semana | nuevo 6-dic (estudio semanal: 68-69 s → 311-687 vistas) |
-| 1 | Reto A/B en pantalla: componente UI.quiz (dos opciones cortas, "escribe A o B", cuenta atrás de 2 s antes de revelar) + la pregunta en el título | comentarios por video (esta semana: 1 en 4 videos; la marina dio 5) | nuevo 6-dic |
+| 1 | Reto A/B en pantalla: componente UI.quiz (dos opciones cortas, "escribe A o B", cuenta atrás de 2 s antes de revelar) + la pregunta en el título | comentarios por video (esta semana: 1 en 4 videos; la marina dio 5) | hecho 2026-12-07 (023); medir sus comentarios en el estudio del 13-dic |
 | 1 | Contar cada dato a través de una persona o del espectador (historias al límite / superación) | likes por 1000 vistas (personas: 17-21; lugar técnico: 7,5) | nuevo 29-nov |
 | 1 | Primer fotograma con gancho visual + texto grande (los primeros 2 s deciden si se quedan) | % de vistas que siguen viendo (Analytics del usuario) / revisión de la hoja | pendiente |
 | 2 | organs2d.js: dibujar cerebro, pulmones, estómago, riñones, ojo e intestinos en estilo infografía | cada video de "cuerpo" usa sus órganos dibujados | pendiente |
@@ -23,4 +23,6 @@
 | 1 | athlete2d.js: esqueleto con articulaciones y poses clave (A.floorTest: de pie → sentado en el piso → de pie, apoyos de mano/rodilla, tambaleo) + más volumen (piernas y brazos más gruesos, pierna/brazo de atrás en tono oscuro) | usado en 019; reutilizable para plancha, zancada, burpee | hecho 2026-12-03 |
 | 1 | engine/top5.js: kit de la serie de los sábados (insignia Nº con estallido, riel de progreso 5→1 que se llena con los iconos, lista resumen final) + objetos de autocuidado (protector solar sin marca, cama con Z, zapatilla, mancuerna, grupo de amigos, sol) | usado en 021; se reutiliza cada sábado | hecho 2026-12-05 |
 | 1 | engine/timeline2d.js: kit de los domingos (camino con hitos DÍA 1 → SEMANA 1 → MES 1 → MESES y punto que avanza, calendario con hoja que pasa, celular genérico con anillo de pasos, contador de pasos antiguo, curva de beneficio que se aplana con zonas) | usado en 022; se reutiliza cada domingo | hecho 2026-12-06 |
+| 2 | organs2d: pulmones, estómago, riñones, ojo e intestinos (cerebro y pierna con nervio ya hechos el 7-dic) | cada video de "cuerpo" usa sus órganos dibujados | en marcha |
+| 3 | Voz: lista de palabras que Piper dice mal (hormigueo, Don Tito al inicio, empiezas) que tools/tts_piper.py avise ANTES de generar | ningún reintento por pronunciación | nuevo 7-dic |
 
