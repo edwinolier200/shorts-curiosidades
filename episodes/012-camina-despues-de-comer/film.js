@@ -184,7 +184,7 @@ M.film({
     }
     const kEnd = show(t, T.end - 1.4);
     if (kEnd > 0) { ctx.save(); ctx.globalAlpha = kEnd; ctx.fillStyle = 'rgba(8,14,32,0.9)'; ctx.fillRect(0, 0, W, H); ctx.restore();
-      pop(ctx, kEnd, 540, 900, () => { K.tito(ctx, 0, 120, 560, { mouth: 0, blink: bl, mood: 'smile' }); ctx.font = font(96, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = GOLD; ctx.fillText('@EdinTops16', 0, -330);
+      pop(ctx, kEnd, 540, 900, () => { K.tito(ctx, 0, 120, 560, { mouth: 0, blink: bl, mood: 'smile' }); ctx.font = font(96, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = GOLD; ctx.fillText(UI.HANDLE, 0, -330);
         ctx.font = font(48, 900, 'Heavy'); ctx.fillStyle = '#fff'; ctx.fillText('PRUEBA EN CASA CON DON TITO', 0, -250); });
       ctx.save(); ctx.globalAlpha = kEnd * 0.9; ctx.font = font(32, 800, 'UI'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText('Esto no reemplaza la consulta con tu médico.', W / 2, 1420); ctx.restore(); }
     if (t < T.end - 1.4) karaoke(ctx, t);

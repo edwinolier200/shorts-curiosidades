@@ -307,3 +307,17 @@ Fórmulas de gancho Don Tito, Regla de comentarios, Reglas de LENGUAJE y FINAL, 
 - Cada video sale en 2 versiones: YouTube (@EdinTops16) y Instagram. La tarjeta final y la marca de agua usan `UI.HANDLE`; nunca escribir el @ a mano en film.js.
 - `bash tools/instagram.sh episodes/<slug>` → `publicar/video_instagram.mp4` (renderiza con `--handle @saludcondontito`, la voz no cambia) + escribir `publicar/instagram.txt` (texto del Reel, comentario fijado, historia; modelo: 022).
 - Guía y foto de perfil: `instagram/`.
+
+### Instagram = SOLO SALUD, con consejos que llamen la atención (pedido del usuario el 2026-12-07)
+- A @saludcondontito solo van videos de salud: lunes del cuerpo, jueves de prueba en casa, viernes de rutina y los especiales de salud (028, 029, 040, 044…). Ciudades, países y artistas NO van a Instagram (solo YouTube).
+- Plan de publicación con fechas: `instagram/PLAN_INSTAGRAM.md` (la sesión diaria lo actualiza).
+- Cada texto de Instagram sigue esta receta (en este orden):
+  1. **Gancho que choca con una creencia** o con algo que la persona hace hoy ("¿Siesta después de almorzar?", "No es la sangre: es el nervio"). Nada de "Hoy te voy a hablar de…".
+  2. **Beneficio para TI en la primera línea** (qué ganas o qué notas en tu cuerpo).
+  3. **Un dato sorprendente CON su contexto** (quién, cuántas personas, año, fuente). Nunca un número suelto ni inventado; 2 fuentes.
+  4. **Un consejo práctico para hoy** (✅ Prueba de hoy: …), que se pueda hacer en casa, gratis y sin riesgo.
+  5. Reto **A o B** en el comentario fijado + encuesta en la historia.
+  6. 🔖 Guárdalo · 📤 Mándaselo a [persona concreta].
+  7. Seguridad: "Esto no reemplaza la consulta con tu médico" + cuándo ir al médico si aplica.
+- PROHIBIDO en Instagram: miedo ("esto te está matando"), milagros, "cura", "quema grasa", "desintoxica", productos, suplementos o marcas, y promesas de resultados. Meta e Instagram castigan las afirmaciones de salud engañosas.
+- Portada: el texto grande en el centro (la cuadrícula del perfil corta a 3:4). Publicar a las 7:00 p. m. hora de Colombia.
