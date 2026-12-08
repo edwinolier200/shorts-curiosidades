@@ -1,0 +1,22 @@
+{
+ "slug": "024-por-que-bogota",
+ "date": "2026-12-08",
+ "duration": 43.0,
+ "mean_light": 119.7,
+ "worst_blown_pct": 2.8,
+ "worst_crushed_pct": 0.5,
+ "visual_changes_per_10s": 19.1,
+ "longest_still_s": 1.5,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 0.957,
+ "misheard_words": [
+  "guarda",
+  "labranza",
+  "zipa"
+ ],
+ "voice_end_s": 41.26,
+ "tail_mean_db": -29.2,
+ "passed": 11,
+ "total": 12
+}

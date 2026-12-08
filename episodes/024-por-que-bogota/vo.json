@@ -1,5 +1,5 @@
 {
- "duration": 42.099,
+ "duration": 43.005,
  "segments": [
   {
    "i": 1,
@@ -220,108 +220,108 @@
   {
    "i": 7,
    "start": 12.626,
-   "end": 14.206,
-   "text": "Así se llamaba la ciudad del zipa.",
+   "end": 14.744,
+   "text": "Allí vivía el gran jefe de los muiscas.",
    "words": [
     {
-     "w": "Así",
+     "w": "Allí",
      "t": 12.626
     },
     {
-     "w": "se",
-     "t": 12.786
+     "w": "vivía",
+     "t": 12.846
     },
     {
-     "w": "llamaba",
-     "t": 12.906
+     "w": "el",
+     "t": 13.126
     },
     {
-     "w": "la",
+     "w": "gran",
      "t": 13.226
     },
     {
-     "w": "ciudad",
-     "t": 13.326
+     "w": "jefe",
+     "t": 13.386
     },
     {
-     "w": "del",
-     "t": 13.566
+     "w": "de",
+     "t": 13.786
     },
     {
-     "w": "zipa.",
-     "t": 13.766
+     "w": "los",
+     "t": 13.906
+    },
+    {
+     "w": "muiscas.",
+     "t": 14.006
     }
    ],
-   "heard": " Así  se  llamaba  la  ciudad  del  Zipa.",
+   "heard": " Allí  vivía  el  gran  jefe  de  los  muiscas.",
    "match": 1.0
   },
   {
    "i": 8,
-   "start": 14.326,
-   "end": 16.83,
-   "text": "Muchos la traducen: cercado fuera de la labranza.",
+   "start": 14.864,
+   "end": 17.881,
+   "text": "Significaría: el cercado fuera de los cultivos.",
    "words": [
     {
-     "w": "Muchos",
-     "t": 14.326
+     "w": "Significaría:",
+     "t": 14.864
     },
     {
-     "w": "la",
-     "t": 14.606
-    },
-    {
-     "w": "traducen:",
-     "t": 14.706
+     "w": "el",
+     "t": 15.684
     },
     {
      "w": "cercado",
-     "t": 15.426
+     "t": 16.164
     },
     {
      "w": "fuera",
-     "t": 15.886
+     "t": 16.604
     },
     {
      "w": "de",
-     "t": 16.026
+     "t": 16.784
     },
     {
-     "w": "la",
-     "t": 16.206
+     "w": "los",
+     "t": 17.024
     },
     {
-     "w": "labranza.",
-     "t": 16.286
+     "w": "cultivos.",
+     "t": 17.124
     }
    ],
-   "heard": " Muchos  la  traducen,  cercado  fuera  de  la  labranza.",
+   "heard": " significaría  el  cercado  fuera  de  los  cultivos.",
    "match": 1.0
   },
   {
    "i": 9,
-   "start": 16.95,
-   "end": 19.369,
+   "start": 18.001,
+   "end": 20.42,
    "text": "En 1538 llegaron los españoles.",
    "words": [
     {
      "w": "En",
-     "t": 16.95
+     "t": 18.001
     },
     {
      "w": "1538",
-     "t": 17.05
+     "t": 18.101
     },
     {
      "w": "llegaron",
-     "t": 18.09
+     "t": 19.141
     },
     {
      "w": "los",
-     "t": 18.53
+     "t": 19.581
     },
     {
      "w": "españoles.",
-     "t": 18.67
+     "t": 19.721
     }
    ],
    "heard": " En  1538  llegaron  los  españoles.",
@@ -329,41 +329,41 @@
   },
   {
    "i": 10,
-   "start": 19.489,
-   "end": 21.395,
+   "start": 20.54,
+   "end": 22.446,
    "text": "Y la fundaron con otro nombre: Santa Fe.",
    "words": [
     {
      "w": "Y",
-     "t": 19.489
+     "t": 20.54
     },
     {
      "w": "la",
-     "t": 19.569
+     "t": 20.62
     },
     {
      "w": "fundaron",
-     "t": 19.629
+     "t": 20.68
     },
     {
      "w": "con",
-     "t": 20.009
+     "t": 21.06
     },
     {
      "w": "otro",
-     "t": 20.129
+     "t": 21.18
     },
     {
      "w": "nombre:",
-     "t": 20.329
+     "t": 21.38
     },
     {
      "w": "Santa",
-     "t": 20.749
+     "t": 21.8
     },
     {
      "w": "Fe.",
-     "t": 20.969
+     "t": 22.02
     }
    ],
    "heard": " y  la  fundaron  con  otro  nombre,  Santa  Fe.",
@@ -371,37 +371,37 @@
   },
   {
    "i": 11,
-   "start": 21.515,
-   "end": 23.32,
+   "start": 22.566,
+   "end": 24.37,
    "text": "Como un pueblo de Granada, en España.",
    "words": [
     {
      "w": "Como",
-     "t": 21.515
+     "t": 22.566
     },
     {
      "w": "un",
-     "t": 21.635
+     "t": 22.686
     },
     {
      "w": "pueblo",
-     "t": 21.755
+     "t": 22.806
     },
     {
      "w": "de",
-     "t": 21.915
+     "t": 22.966
     },
     {
      "w": "Granada,",
-     "t": 22.095
+     "t": 23.146
     },
     {
      "w": "en",
-     "t": 22.515
+     "t": 23.566
     },
     {
      "w": "España.",
-     "t": 22.735
+     "t": 23.786
     }
    ],
    "heard": " como  un  pueblo  de  Granada  en  España.",
@@ -409,45 +409,45 @@
   },
   {
    "i": 12,
-   "start": 23.44,
-   "end": 26.262,
+   "start": 24.49,
+   "end": 27.313,
    "text": "Pero ojo: la vieja Bacatá quedaba en otro lugar.",
    "words": [
     {
      "w": "Pero",
-     "t": 23.44
+     "t": 24.49
     },
     {
      "w": "ojo:",
-     "t": 23.6
+     "t": 24.65
     },
     {
      "w": "la",
-     "t": 24.2
+     "t": 25.25
     },
     {
      "w": "vieja",
-     "t": 24.28
+     "t": 25.33
     },
     {
      "w": "Bacatá",
-     "t": 24.62
+     "t": 25.67
     },
     {
      "w": "quedaba",
-     "t": 25.02
+     "t": 26.07
     },
     {
      "w": "en",
-     "t": 25.44
+     "t": 26.49
     },
     {
      "w": "otro",
-     "t": 25.58
+     "t": 26.63
     },
     {
      "w": "lugar.",
-     "t": 25.76
+     "t": 26.81
     }
    ],
    "heard": " Pero  ojo,  la  vieja  vaca  ta  quedaba  en  otro  lugar.",
@@ -455,37 +455,37 @@
   },
   {
    "i": 13,
-   "start": 26.382,
-   "end": 28.145,
+   "start": 27.433,
+   "end": 29.196,
    "text": "Al otro lado del río, en Funza.",
    "words": [
     {
      "w": "Al",
-     "t": 26.382
+     "t": 27.433
     },
     {
      "w": "otro",
-     "t": 26.502
+     "t": 27.553
     },
     {
      "w": "lado",
-     "t": 26.682
+     "t": 27.733
     },
     {
      "w": "del",
-     "t": 26.902
+     "t": 27.953
     },
     {
      "w": "río,",
-     "t": 27.142
+     "t": 28.193
     },
     {
      "w": "en",
-     "t": 27.542
+     "t": 28.593
     },
     {
      "w": "Funza.",
-     "t": 27.642
+     "t": 28.693
     }
    ],
    "heard": " al  otro  lado  del  río,  en  Funza.",
@@ -493,37 +493,37 @@
   },
   {
    "i": 14,
-   "start": 28.265,
-   "end": 31.304,
+   "start": 29.316,
+   "end": 32.355,
    "text": "En 1819, tras la independencia, todo cambió.",
    "words": [
     {
      "w": "En",
-     "t": 28.265
+     "t": 29.316
     },
     {
      "w": "1819,",
-     "t": 28.325
+     "t": 29.376
     },
     {
      "w": "tras",
-     "t": 29.625
+     "t": 30.676
     },
     {
      "w": "la",
-     "t": 29.685
+     "t": 30.736
     },
     {
      "w": "independencia,",
-     "t": 29.825
+     "t": 30.876
     },
     {
      "w": "todo",
-     "t": 30.725
+     "t": 31.776
     },
     {
      "w": "cambió.",
-     "t": 30.825
+     "t": 31.876
     }
    ],
    "heard": " En  1819,  tras  la  independencia,  todo  cambió.",
@@ -531,33 +531,33 @@
   },
   {
    "i": 15,
-   "start": 31.424,
-   "end": 33.247,
+   "start": 32.475,
+   "end": 34.297,
    "text": "Santa Fe pasó a llamarse Bogotá.",
    "words": [
     {
      "w": "Santa",
-     "t": 31.424
+     "t": 32.475
     },
     {
      "w": "Fe",
-     "t": 31.644
+     "t": 32.695
     },
     {
      "w": "pasó",
-     "t": 31.864
+     "t": 32.915
     },
     {
      "w": "a",
-     "t": 32.104
+     "t": 33.155
     },
     {
      "w": "llamarse",
-     "t": 32.304
+     "t": 33.355
     },
     {
      "w": "Bogotá.",
-     "t": 32.724
+     "t": 33.775
     }
    ],
    "heard": " Santa  Fe  pasó  a  llamarse  Bota.",
@@ -565,41 +565,41 @@
   },
   {
    "i": 16,
-   "start": 33.367,
-   "end": 35.377,
+   "start": 34.417,
+   "end": 36.428,
    "text": "Y la vieja Bogotá pasó a llamarse Funza.",
    "words": [
     {
      "w": "Y",
-     "t": 33.367
+     "t": 34.417
     },
     {
      "w": "la",
-     "t": 33.427
+     "t": 34.477
     },
     {
      "w": "vieja",
-     "t": 33.527
+     "t": 34.577
     },
     {
      "w": "Bogotá",
-     "t": 33.767
+     "t": 34.817
     },
     {
      "w": "pasó",
-     "t": 34.167
+     "t": 35.217
     },
     {
      "w": "a",
-     "t": 34.347
+     "t": 35.397
     },
     {
      "w": "llamarse",
-     "t": 34.527
+     "t": 35.577
     },
     {
      "w": "Funza.",
-     "t": 34.867
+     "t": 35.917
     }
    ],
    "heard": " Y  la  vieja  Bogotá  pasó  a  llamarse  Funza.",
@@ -607,67 +607,59 @@
   },
   {
    "i": 17,
-   "start": 35.497,
-   "end": 37.134,
-   "text": "Guarda este video para ganar una apuesta.",
+   "start": 36.548,
+   "end": 38.04,
+   "text": "Guárdalo para ganar una apuesta.",
    "words": [
     {
-     "w": "Guarda",
-     "t": 35.497
-    },
-    {
-     "w": "este",
-     "t": 35.717
-    },
-    {
-     "w": "video",
-     "t": 35.817
+     "w": "Guárdalo",
+     "t": 36.548
     },
     {
      "w": "para",
-     "t": 36.017
+     "t": 36.848
     },
     {
      "w": "ganar",
-     "t": 36.237
+     "t": 37.028
     },
     {
      "w": "una",
-     "t": 36.537
+     "t": 37.388
     },
     {
      "w": "apuesta.",
-     "t": 36.657
+     "t": 37.508
     }
    ],
-   "heard": " Guarda  este  vídeo  para  ganar  una  apuesta.",
-   "match": 0.86
+   "heard": " Guárdalo  para  ganar  una  apuesta.",
+   "match": 1.0
   },
   {
    "i": 18,
-   "start": 37.254,
-   "end": 38.719,
+   "start": 38.16,
+   "end": 39.625,
    "text": "Mándaselo a tu amigo rolo.",
    "words": [
     {
      "w": "Mándaselo",
-     "t": 37.254
+     "t": 38.16
     },
     {
      "w": "a",
-     "t": 37.774
+     "t": 38.68
     },
     {
      "w": "tu",
-     "t": 37.894
+     "t": 38.8
     },
     {
      "w": "amigo",
-     "t": 37.994
+     "t": 38.9
     },
     {
      "w": "rolo.",
-     "t": 38.214
+     "t": 39.12
     }
    ],
    "heard": " ¡Mándaselo  a  tu  amigo  Rolo!",
@@ -675,45 +667,45 @@
   },
   {
    "i": 19,
-   "start": 38.839,
-   "end": 41.279,
+   "start": 39.745,
+   "end": 42.185,
    "text": "El próximo martes: ¿por qué Medellín se llama Medellín?",
    "words": [
     {
      "w": "El",
-     "t": 38.839
+     "t": 39.745
     },
     {
      "w": "próximo",
-     "t": 38.999
+     "t": 39.905
     },
     {
      "w": "martes:",
-     "t": 39.199
+     "t": 40.105
     },
     {
      "w": "¿por",
-     "t": 39.899
+     "t": 40.805
     },
     {
      "w": "qué",
-     "t": 39.939
+     "t": 40.845
     },
     {
      "w": "Medellín",
-     "t": 40.059
+     "t": 40.965
     },
     {
      "w": "se",
-     "t": 40.399
+     "t": 41.305
     },
     {
      "w": "llama",
-     "t": 40.539
+     "t": 41.445
     },
     {
      "w": "Medellín?",
-     "t": 40.699
+     "t": 41.605
     }
    ],
    "heard": " el  próximo  martes.  ¿Por  qué  Medellín  se  llama  Medellín?",

@@ -170,10 +170,10 @@ M.film({
       ctx.restore();
       CT.sign(ctx, 540, 900, 'BACATÁ', { k: show(t, T.bacata - 0.15, S[8], SPRING.bouncy), size: 120, color: '#F2D9A6' });
       card(ctx, 'PALABRA MUISCA', 540, 630, 70, show(t, T.muisca - 0.1, S[6]), GOLD);
-      card(ctx, 'LA CIUDAD DEL ZIPA', 540, 630, 66, show(t, T.ciudad - 0.1, S[7]), '#FFFFFF');
+      card(ctx, 'AQUÍ VIVÍA EL ZIPA', 540, 630, 66, show(t, T.ciudad - 0.1, S[7]), '#FFFFFF');
       pop(ctx, show(t, T.zipa - 0.1, S[7], SPRING.bouncy), 540, 760, () => { ctx.font = font(40, 800, 'UI'); ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 12; ctx.fillText('ZIPA = GRAN JEFE MUISCA', 0, 0); });
-      card(ctx, '"CERCADO FUERA DE', 540, 610, 58, show(t, T.cercado - 0.15, S[8]), '#FFFFFF', INK, -0.02);
-      card(ctx, 'LA LABRANZA"', 540, 735, 58, show(t, T.labranza - 0.2, S[8]), GOLD, INK, 0.02);
+      card(ctx, '"CERCADO FUERA', 540, 610, 62, show(t, T.cercado - 0.15, S[8]), '#FFFFFF', INK, -0.02);
+      card(ctx, 'DE LOS CULTIVOS"', 540, 735, 58, show(t, T.labranza - 0.2, S[8]), GOLD, INK, 0.02);
     }
 
     // 9-11 · 1538: llegaron los españoles · la fundaron como Santa Fe · como un pueblo de Granada, España

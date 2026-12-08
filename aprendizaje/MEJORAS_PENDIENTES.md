@@ -29,5 +29,5 @@
 | 1 | engine/top5.js: kit de la serie de los sábados (insignia Nº con estallido, riel de progreso 5→1 que se llena con los iconos, lista resumen final) + objetos de autocuidado (protector solar sin marca, cama con Z, zapatilla, mancuerna, grupo de amigos, sol) | usado en 021; se reutiliza cada sábado | hecho 2026-12-05 |
 | 1 | engine/timeline2d.js: kit de los domingos (camino con hitos DÍA 1 → SEMANA 1 → MES 1 → MESES y punto que avanza, calendario con hoja que pasa, celular genérico con anillo de pasos, contador de pasos antiguo, curva de beneficio que se aplana con zonas) | usado en 022; se reutiliza cada domingo | hecho 2026-12-06 |
 | 2 | organs2d: pulmones, estómago, riñones, ojo e intestinos (cerebro y pierna con nervio ya hechos el 7-dic) | cada video de "cuerpo" usa sus órganos dibujados | en marcha |
-| 3 | Voz: lista de palabras que Piper dice mal (hormigueo, Don Tito al inicio, empiezas) que tools/tts_piper.py avise ANTES de generar | ningún reintento por pronunciación | nuevo 7-dic |
+| 3 | Voz: lista de palabras que Piper dice mal (hormigueo, Don Tito al inicio, empiezas; 8-dic: "Bacatá no" → "Bacatán", "la labranza" → "Alarranza", "cercado" tras dos puntos → "cerca o", "del zipa" → "de El Cipa" con música, "Guarda" → "Guarde": usar "Guárdalo") que tools/tts_piper.py avise ANTES de generar | ningún reintento por pronunciación | nuevo 7-dic |
 
