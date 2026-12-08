@@ -83,3 +83,4 @@
 - Datos con 2+ fuentes: Alcaldía de Bogotá y El Tiempo/Portafolio (Bacatá, palabra muisca; "cercado fuera de labranza", hay otras versiones → en la voz "Significaría…"; Bacatá al occidente del río, en Funza; Santa Fe en 1538; en 1819 Santa Fe → Bogotá y el pueblo vecino → Funza). Extra en la descripción: Constitución de 1991 ("Santafé de Bogotá") y Acto Legislativo 01 de 2000.
 - Sin Don Tito (martes). Sin versión de Instagram (no es salud). Enlace: el próximo martes Medellín (031).
 - Tiempo de render: ~13 min por pasada (2 pasadas) — cities2d es más pesado que los fondos planos (1,6 fps).
+- (tarde) Rehecho con la voz premium Antonio (pedido del usuario: "una voz más llamativa y animada"): 19 líneas con vidIQ (14 créditos), aceleradas ×1,12 → 53,7 s; QA 12/12 al primer render. Etiquetas [excited]/[curious] en gancho, reto, respuesta, giro y cierre.
