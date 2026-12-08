@@ -1,7 +1,7 @@
 import json,re
 d=json.load(open('vo.json'))
 REP=[("Tres,","3,"),("dos,","2,"),("uno.","1.")]
-KEY={"Bogotá?","siempre","Reto:","España","indígena?","A","B.","3,","2,","1.","B.","Bacatá,","muisca.","jefe","muiscas.","cercado","cultivos.","1538","españoles.","Santa","Fe.","Granada,","España.","Bacatá","lugar.","río,","Funza.","1819,","independencia,","cambió.","Bogotá.","vieja","Guárdalo","apuesta.","rolo.","martes:","Medellín?"}
+KEY={"Bogotá?","siempre","Reto:","España","indígena?","A","B!","3,","2,","1.","B.","Bacatá,","muisca.","jefe","muiscas.","cercado","cultivos.","1538","españoles.","Santa","Fe.","Granada,","España.","Bacatá","lugar.","río,","Funza.","1819,","independencia,","cambió!","Bogotá.","Bogotá!","vieja","Guárdalo","apuesta.","rolo.","martes:","Medellín?"}
 out=[]
 for s in d['segments']:
     toks=[(w['w'],w['t']) for w in s['words']]

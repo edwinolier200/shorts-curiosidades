@@ -35,3 +35,13 @@ Medidos: Buñuelo o aguardiente 1.325 vistas · 6,0 likes/1000 · 55 s (subido h
 5. **Las listas de 6-21 s ("16 hábitos que dañan tus órganos ⚠️") rinden 11-31× la media de su canal, pero con solo 0,2-0,6 % de interacción:** dan alcance por repetición, no fidelidad. No las copiamos; es una idea a probar como formato extra (lista de 15 s dibujada).
 No se pudo medir la retención (TubeAlfred solo ve datos públicos) → se le pide al usuario la captura de YouTube Studio.
 - 2026-12-07 (usuario): "No podemos publicar videos de Don Tito todos los días; el que más vistas tuvo es el de Shakira; seguir con curiosidades de ciudades (por qué se llaman así) y de artistas, aunque sean un poco polémicas; mejorar la calidad de las imágenes y de los dibujos animados". → Parrilla v8 (PLAYBOOK): Don Tito solo los jueves; martes ciudades y domingo países ("¿Por qué se llama así?"); miércoles artistas y sábado polémicas de artistas (solo hechos documentados, los dos lados, sin caras); la calidad del dibujo es la prioridad 0 de MEJORAS (un paso por día).
+
+## Referencia enviada por el usuario (2026-12-08): Reel de un creador de fitness (30 s, dibujo animado)
+Datos visibles en la grabación: 4.658 me gusta, 91 comentarios, 2.423 guardados, 488 compartidos → guardados = la mitad de los me gusta (muy alto). Qué hace (para aprender la técnica, nunca copiar sus personajes, textos ni marca):
+- **Personajes tipo "sticker":** contorno negro grueso + borde blanco, sombreado plano en 2 tonos, caras muy expresivas (cansado, enfadado, seguro). Se leen en un celular a primera vista.
+- **Texto enorme y condensado** (tipo Anton) en amarillo-lima sobre fondo oscuro; a veces una sola palabra a pantalla completa sobre color plano ("CUÁNTO") como golpe.
+- **Cortes cada ~1,5-2 s**, cada frase tiene su imagen.
+- **Comparación partida en dos** (3 años / físico normal vs 1 año / estético) y tarjetas A / B.
+- **Gancho de serie:** "NUEVA SERIE GRATIS · EP. 1 HOY" con los episodios 2-4 con candado → motivo para seguir la cuenta.
+- **Voz en primera persona, rápida y con energía** (confirma el cambio a la voz Antonio).
+→ Aplicar: kit "sticker" (contorno grueso + borde blanco) para personajes y objetos, palabras-golpe a pantalla completa, tarjeta final de serie con episodios con candado.
