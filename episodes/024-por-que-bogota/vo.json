@@ -1,0 +1,723 @@
+{
+ "duration": 42.099,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.09,
+   "text": "¿Sabes por qué Bogotá se llama Bogotá?",
+   "words": [
+    {
+     "w": "¿Sabes",
+     "t": 0.25
+    },
+    {
+     "w": "por",
+     "t": 0.55
+    },
+    {
+     "w": "qué",
+     "t": 0.71
+    },
+    {
+     "w": "Bogotá",
+     "t": 0.85
+    },
+    {
+     "w": "se",
+     "t": 1.21
+    },
+    {
+     "w": "llama",
+     "t": 1.31
+    },
+    {
+     "w": "Bogotá?",
+     "t": 1.49
+    }
+   ],
+   "heard": " ¿Sabes  por  qué  Bogotá  se  llama  Bogotá?",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 2.21,
+   "end": 3.913,
+   "text": "Bogotá no siempre se llamó Bogotá.",
+   "words": [
+    {
+     "w": "Bogotá",
+     "t": 2.21
+    },
+    {
+     "w": "no",
+     "t": 2.57
+    },
+    {
+     "w": "siempre",
+     "t": 2.65
+    },
+    {
+     "w": "se",
+     "t": 2.99
+    },
+    {
+     "w": "llamó",
+     "t": 3.21
+    },
+    {
+     "w": "Bogotá.",
+     "t": 3.45
+    }
+   ],
+   "heard": " Bogotá  no  siempre  se  llamo  Bogotá.",
+   "match": 0.83
+  },
+  {
+   "i": 3,
+   "start": 4.033,
+   "end": 6.085,
+   "text": "Reto: ¿viene de España o es indígena?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 4.033
+    },
+    {
+     "w": "¿viene",
+     "t": 4.373
+    },
+    {
+     "w": "de",
+     "t": 4.653
+    },
+    {
+     "w": "España",
+     "t": 4.813
+    },
+    {
+     "w": "o",
+     "t": 5.093
+    },
+    {
+     "w": "es",
+     "t": 5.413
+    },
+    {
+     "w": "indígena?",
+     "t": 5.513
+    }
+   ],
+   "heard": " reto  viene  de  España  o  es  indígena.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 6.205,
+   "end": 8.824,
+   "text": "Escribe A o B. Tres, dos, uno.",
+   "words": [
+    {
+     "w": "Escribe",
+     "t": 6.205
+    },
+    {
+     "w": "A",
+     "t": 6.605
+    },
+    {
+     "w": "o",
+     "t": 6.905
+    },
+    {
+     "w": "B.",
+     "t": 7.105
+    },
+    {
+     "w": "Tres,",
+     "t": 7.305
+    },
+    {
+     "w": "dos,",
+     "t": 8.025
+    },
+    {
+     "w": "uno.",
+     "t": 8.305
+    }
+   ],
+   "heard": " escribe  a  o  b  3  2  1",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 8.944,
+   "end": 10.5,
+   "text": "La respuesta correcta es la B.",
+   "words": [
+    {
+     "w": "La",
+     "t": 8.944
+    },
+    {
+     "w": "respuesta",
+     "t": 9.044
+    },
+    {
+     "w": "correcta",
+     "t": 9.304
+    },
+    {
+     "w": "es",
+     "t": 9.944
+    },
+    {
+     "w": "la",
+     "t": 10.084
+    },
+    {
+     "w": "B.",
+     "t": 10.224
+    }
+   ],
+   "heard": " La  respuesta  correcta  es  la  B.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 10.62,
+   "end": 12.506,
+   "text": "Viene de Bacatá, una palabra muisca.",
+   "words": [
+    {
+     "w": "Viene",
+     "t": 10.62
+    },
+    {
+     "w": "de",
+     "t": 10.82
+    },
+    {
+     "w": "Bacatá,",
+     "t": 10.94
+    },
+    {
+     "w": "una",
+     "t": 11.34
+    },
+    {
+     "w": "palabra",
+     "t": 11.62
+    },
+    {
+     "w": "muisca.",
+     "t": 11.92
+    }
+   ],
+   "heard": " Viene  de  vacatar  una  palabra  muisca.",
+   "match": 0.83
+  },
+  {
+   "i": 7,
+   "start": 12.626,
+   "end": 14.206,
+   "text": "Así se llamaba la ciudad del zipa.",
+   "words": [
+    {
+     "w": "Así",
+     "t": 12.626
+    },
+    {
+     "w": "se",
+     "t": 12.786
+    },
+    {
+     "w": "llamaba",
+     "t": 12.906
+    },
+    {
+     "w": "la",
+     "t": 13.226
+    },
+    {
+     "w": "ciudad",
+     "t": 13.326
+    },
+    {
+     "w": "del",
+     "t": 13.566
+    },
+    {
+     "w": "zipa.",
+     "t": 13.766
+    }
+   ],
+   "heard": " Así  se  llamaba  la  ciudad  del  Zipa.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 14.326,
+   "end": 16.83,
+   "text": "Muchos la traducen: cercado fuera de la labranza.",
+   "words": [
+    {
+     "w": "Muchos",
+     "t": 14.326
+    },
+    {
+     "w": "la",
+     "t": 14.606
+    },
+    {
+     "w": "traducen:",
+     "t": 14.706
+    },
+    {
+     "w": "cercado",
+     "t": 15.426
+    },
+    {
+     "w": "fuera",
+     "t": 15.886
+    },
+    {
+     "w": "de",
+     "t": 16.026
+    },
+    {
+     "w": "la",
+     "t": 16.206
+    },
+    {
+     "w": "labranza.",
+     "t": 16.286
+    }
+   ],
+   "heard": " Muchos  la  traducen,  cercado  fuera  de  la  labranza.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 16.95,
+   "end": 19.369,
+   "text": "En 1538 llegaron los españoles.",
+   "words": [
+    {
+     "w": "En",
+     "t": 16.95
+    },
+    {
+     "w": "1538",
+     "t": 17.05
+    },
+    {
+     "w": "llegaron",
+     "t": 18.09
+    },
+    {
+     "w": "los",
+     "t": 18.53
+    },
+    {
+     "w": "españoles.",
+     "t": 18.67
+    }
+   ],
+   "heard": " En  1538  llegaron  los  españoles.",
+   "match": 0.8
+  },
+  {
+   "i": 10,
+   "start": 19.489,
+   "end": 21.395,
+   "text": "Y la fundaron con otro nombre: Santa Fe.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 19.489
+    },
+    {
+     "w": "la",
+     "t": 19.569
+    },
+    {
+     "w": "fundaron",
+     "t": 19.629
+    },
+    {
+     "w": "con",
+     "t": 20.009
+    },
+    {
+     "w": "otro",
+     "t": 20.129
+    },
+    {
+     "w": "nombre:",
+     "t": 20.329
+    },
+    {
+     "w": "Santa",
+     "t": 20.749
+    },
+    {
+     "w": "Fe.",
+     "t": 20.969
+    }
+   ],
+   "heard": " y  la  fundaron  con  otro  nombre,  Santa  Fe.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 21.515,
+   "end": 23.32,
+   "text": "Como un pueblo de Granada, en España.",
+   "words": [
+    {
+     "w": "Como",
+     "t": 21.515
+    },
+    {
+     "w": "un",
+     "t": 21.635
+    },
+    {
+     "w": "pueblo",
+     "t": 21.755
+    },
+    {
+     "w": "de",
+     "t": 21.915
+    },
+    {
+     "w": "Granada,",
+     "t": 22.095
+    },
+    {
+     "w": "en",
+     "t": 22.515
+    },
+    {
+     "w": "España.",
+     "t": 22.735
+    }
+   ],
+   "heard": " como  un  pueblo  de  Granada  en  España.",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 23.44,
+   "end": 26.262,
+   "text": "Pero ojo: la vieja Bacatá quedaba en otro lugar.",
+   "words": [
+    {
+     "w": "Pero",
+     "t": 23.44
+    },
+    {
+     "w": "ojo:",
+     "t": 23.6
+    },
+    {
+     "w": "la",
+     "t": 24.2
+    },
+    {
+     "w": "vieja",
+     "t": 24.28
+    },
+    {
+     "w": "Bacatá",
+     "t": 24.62
+    },
+    {
+     "w": "quedaba",
+     "t": 25.02
+    },
+    {
+     "w": "en",
+     "t": 25.44
+    },
+    {
+     "w": "otro",
+     "t": 25.58
+    },
+    {
+     "w": "lugar.",
+     "t": 25.76
+    }
+   ],
+   "heard": " Pero  ojo,  la  vieja  vaca  ta  quedaba  en  otro  lugar.",
+   "match": 0.89
+  },
+  {
+   "i": 13,
+   "start": 26.382,
+   "end": 28.145,
+   "text": "Al otro lado del río, en Funza.",
+   "words": [
+    {
+     "w": "Al",
+     "t": 26.382
+    },
+    {
+     "w": "otro",
+     "t": 26.502
+    },
+    {
+     "w": "lado",
+     "t": 26.682
+    },
+    {
+     "w": "del",
+     "t": 26.902
+    },
+    {
+     "w": "río,",
+     "t": 27.142
+    },
+    {
+     "w": "en",
+     "t": 27.542
+    },
+    {
+     "w": "Funza.",
+     "t": 27.642
+    }
+   ],
+   "heard": " al  otro  lado  del  río,  en  Funza.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 28.265,
+   "end": 31.304,
+   "text": "En 1819, tras la independencia, todo cambió.",
+   "words": [
+    {
+     "w": "En",
+     "t": 28.265
+    },
+    {
+     "w": "1819,",
+     "t": 28.325
+    },
+    {
+     "w": "tras",
+     "t": 29.625
+    },
+    {
+     "w": "la",
+     "t": 29.685
+    },
+    {
+     "w": "independencia,",
+     "t": 29.825
+    },
+    {
+     "w": "todo",
+     "t": 30.725
+    },
+    {
+     "w": "cambió.",
+     "t": 30.825
+    }
+   ],
+   "heard": " En  1819,  tras  la  independencia,  todo  cambió.",
+   "match": 0.86
+  },
+  {
+   "i": 15,
+   "start": 31.424,
+   "end": 33.247,
+   "text": "Santa Fe pasó a llamarse Bogotá.",
+   "words": [
+    {
+     "w": "Santa",
+     "t": 31.424
+    },
+    {
+     "w": "Fe",
+     "t": 31.644
+    },
+    {
+     "w": "pasó",
+     "t": 31.864
+    },
+    {
+     "w": "a",
+     "t": 32.104
+    },
+    {
+     "w": "llamarse",
+     "t": 32.304
+    },
+    {
+     "w": "Bogotá.",
+     "t": 32.724
+    }
+   ],
+   "heard": " Santa  Fe  pasó  a  llamarse  Bota.",
+   "match": 0.83
+  },
+  {
+   "i": 16,
+   "start": 33.367,
+   "end": 35.377,
+   "text": "Y la vieja Bogotá pasó a llamarse Funza.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 33.367
+    },
+    {
+     "w": "la",
+     "t": 33.427
+    },
+    {
+     "w": "vieja",
+     "t": 33.527
+    },
+    {
+     "w": "Bogotá",
+     "t": 33.767
+    },
+    {
+     "w": "pasó",
+     "t": 34.167
+    },
+    {
+     "w": "a",
+     "t": 34.347
+    },
+    {
+     "w": "llamarse",
+     "t": 34.527
+    },
+    {
+     "w": "Funza.",
+     "t": 34.867
+    }
+   ],
+   "heard": " Y  la  vieja  Bogotá  pasó  a  llamarse  Funza.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 35.497,
+   "end": 37.134,
+   "text": "Guarda este video para ganar una apuesta.",
+   "words": [
+    {
+     "w": "Guarda",
+     "t": 35.497
+    },
+    {
+     "w": "este",
+     "t": 35.717
+    },
+    {
+     "w": "video",
+     "t": 35.817
+    },
+    {
+     "w": "para",
+     "t": 36.017
+    },
+    {
+     "w": "ganar",
+     "t": 36.237
+    },
+    {
+     "w": "una",
+     "t": 36.537
+    },
+    {
+     "w": "apuesta.",
+     "t": 36.657
+    }
+   ],
+   "heard": " Guarda  este  vídeo  para  ganar  una  apuesta.",
+   "match": 0.86
+  },
+  {
+   "i": 18,
+   "start": 37.254,
+   "end": 38.719,
+   "text": "Mándaselo a tu amigo rolo.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 37.254
+    },
+    {
+     "w": "a",
+     "t": 37.774
+    },
+    {
+     "w": "tu",
+     "t": 37.894
+    },
+    {
+     "w": "amigo",
+     "t": 37.994
+    },
+    {
+     "w": "rolo.",
+     "t": 38.214
+    }
+   ],
+   "heard": " ¡Mándaselo  a  tu  amigo  Rolo!",
+   "match": 1.0
+  },
+  {
+   "i": 19,
+   "start": 38.839,
+   "end": 41.279,
+   "text": "El próximo martes: ¿por qué Medellín se llama Medellín?",
+   "words": [
+    {
+     "w": "El",
+     "t": 38.839
+    },
+    {
+     "w": "próximo",
+     "t": 38.999
+    },
+    {
+     "w": "martes:",
+     "t": 39.199
+    },
+    {
+     "w": "¿por",
+     "t": 39.899
+    },
+    {
+     "w": "qué",
+     "t": 39.939
+    },
+    {
+     "w": "Medellín",
+     "t": 40.059
+    },
+    {
+     "w": "se",
+     "t": 40.399
+    },
+    {
+     "w": "llama",
+     "t": 40.539
+    },
+    {
+     "w": "Medellín?",
+     "t": 40.699
+    }
+   ],
+   "heard": " el  próximo  martes.  ¿Por  qué  Medellín  se  llama  Medellín?",
+   "match": 1.0
+  }
+ ]
+}

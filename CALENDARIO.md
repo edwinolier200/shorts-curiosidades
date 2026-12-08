@@ -46,7 +46,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 022 | 2026-12-06 | ¿Qué le pasa a tu cuerpo si caminas 10.000 pasos al día durante un mes? | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? |  | hecho (2026-12-06, QA 12/12) |
 | 022b | 2026-12-06 | Buñuelo o aguardiente: ¿qué tiene más calorías? (no estaba en el calendario; lo hizo otra sesión o el usuario) | 🍫 ¿Bueno o malo? (especial de diciembre) |  | hecho (publicado el 2026-12-06) |
 | 023 | 2026-12-07 | ¿Te ha pasado que te levantas y no sientes el pie? Esto es lo que pasa cuando se te duerme | 🫀 Lunes del cuerpo (con Don Tito) |  | hecho (2026-12-07, QA 12/12; reto A/B) |
-| 024 | 2026-12-08 | ¿Sabes por qué Bogotá se llama Bogotá? No es una palabra española (Bacatá). Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
+| 024 | 2026-12-08 | ¿Sabes por qué Bogotá se llama Bogotá? No es una palabra española (Bacatá). Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | hecho (2026-12-08) |
 | 025 | 2026-12-09 | ¿Por qué Maluma se llama Maluma? El secreto de su nombre artístico (prometido por el video de Bad Bunny) | 🎤 Miércoles de artistas virales |  | pendiente |
 | 026 | 2026-12-10 | Mira el color de tu orina: te dice cuánta agua te falta (prometido por 019 y por el del buñuelo) | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |
 | 027 | 2026-12-11 | ¿Aguantas la rutina de los Navy SEAL? El reto "Murph" (prometido por 020) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
