@@ -1,7 +1,6 @@
 // 025 · ¿Por qué Maluma se llama Maluma? — "🎤 Miércoles de artistas virales".
-// Sources (2): Wikipedia (es/en, "Maluma": Juan Luis Londoño Arias, Medellín 1994; el nombre artístico une las primeras sílabas de
-// MArlli (madre), LUis (padre) y MAnuela (hermana); jugó en las inferiores de Atlético Nacional / La Equidad antes de la música) and
-// Billboard / El Tiempo entrevistas ("Maluma = Marlli + Luis + Manuela"; soñaba con ser futbolista profesional de niño).
+// Sources: El Tiempo (perfil, Revista Bocas), El Colombiano and El Espectador (Juan Luis Londoño Arias; "Maluma" = MArlli, mamá +
+// LUis, papá + MAnuela, hermana) and Las2orillas, El Heraldo, La República (years in the youth teams of Atlético Nacional and La Equidad).
 // New today (CALIDAD paso 2b, the user's reference Reel): ST.sticker (die-cut look: thick outline + white paper border on any drawing),
 // UI.punch (one huge condensed word slams in over a flat colour, Anton font) and UI.seriesCard (today ✓ + next episodes with a padlock).
 // No real faces, no lookalikes: the artist is only a name on a marquee, a mic and a grey silhouette on a generic ID card.

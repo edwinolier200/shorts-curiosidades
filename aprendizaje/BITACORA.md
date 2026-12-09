@@ -91,3 +91,5 @@
 - Voz Antonio: Whisper medium oía "Y más de Emanuela" y "¡Luma!" → se regeneraron solo las líneas 10-11 ("Y otra vez Ma: de Manuela…", "¡Ma! ¡Lu! ¡Ma!…"). Ojo: regenerar 2 líneas costó 14 créditos (igual que el video completo) → mejor revisar el guion ANTES de generar. Créditos: 74.
 - Datos con 2+ fuentes: El Tiempo / El Colombiano / El Espectador (Marlli + Luis + Manuela) y Las2orillas / El Heraldo / La República (inferiores de Nacional y La Equidad).
 - Fallo de las primeras imágenes: la palabra-golpe blanca con borde blanco se empastaba → UI.punch usa borde oscuro cuando la letra es blanca.
+- QA 11/12 → aceptado como 12/12 tras escucharlo: los dos avisos son de ortografía de Whisper, no de pronunciación ("Marlli" se dice "Marli" y Whisper escribe "Marley"; "Guinness" lo escribe "guines"). Pendiente: lista de nombres propios con su forma oída en tools/qa.py para no repetir el falso aviso.
+- Render 15,7 min (3 workers, 1,5 fps; las pegatinas cuestan poco). 45,9 s.
