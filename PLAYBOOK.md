@@ -7,6 +7,12 @@ Este repositorio produce un YouTube Short en español al día, listo para subir:
 que empieza desde cero cada día. Sigue estos pasos en orden y no te los saltes.
 
 
+## Estilo PEGATINA (obligatorio desde el 2026-12-10, elegido por el usuario el 2026-12-09)
+- Todo personaje u objeto principal se dibuja con `ST.sticker(ctx, x, y, size, (c, s) => dibujo, { rot, k })`: contorno oscuro grueso + borde blanco + sombra, y entra con rebote (k con SPRING.bouncy) y un leve balanceo (rot con Math.sin(t)).
+- Incluye a Don Tito (`PR.tito` dentro de ST.sticker) en los Reels de salud y los jueves. Si un dibujo trae su sombra de suelo (p. ej. PR.walker), recórtala con clip antes de convertirlo en pegatina.
+- Fondos: escenario real del tema (v6.1) o color plano con franjas en los momentos de golpe; palabras clave con `UI.punch` (fuente Anton). Cierre con `UI.seriesCard`.
+- Sin caras de personas reales ni parecidos, igual que siempre. Referencia: aprendizaje/estilo_pegatina.png · episodes/025-por-que-maluma/film.js · episodes/zz-sticker-demo/film.js.
+
 ## Reglas de temática y personas reales (desde el 2026-11-20)
 - Público: **Colombia y toda Latinoamérica**. Usa referencias, unidades y ejemplos cercanos (pesos, kilómetros, fútbol, ciudades de la región). Español neutro latinoamericano.
 - Bloques que se alternan: ⚽/⭐ famosos y deportistas, 🌎 países y lugares, 🏙️ ciudades, 🫀 partes del cuerpo.

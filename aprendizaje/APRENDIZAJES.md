@@ -45,3 +45,6 @@ Datos visibles en la grabación: 4.658 me gusta, 91 comentarios, 2.423 guardados
 - **Gancho de serie:** "NUEVA SERIE GRATIS · EP. 1 HOY" con los episodios 2-4 con candado → motivo para seguir la cuenta.
 - **Voz en primera persona, rápida y con energía** (confirma el cambio a la voz Antonio).
 → Aplicar: kit "sticker" (contorno grueso + borde blanco) para personajes y objetos, palabras-golpe a pantalla completa, tarjeta final de serie con episodios con candado.
+
+## 2026-12-09 · El usuario eligió el estilo PEGATINA
+- Comparación "como ahora" vs "pegatina" (aprendizaje/estilo_pegatina.png) → "Dejémoslo así". Desde el 10-dic todos los videos y Reels usan ST.sticker para personajes y objetos (también Don Tito), UI.punch para palabras clave y UI.seriesCard al cierre. Ver PLAYBOOK, "Estilo PEGATINA".
