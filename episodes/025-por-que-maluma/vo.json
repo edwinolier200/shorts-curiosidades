@@ -1,0 +1,627 @@
+{
+ "duration": 45.04,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.643,
+   "text": "¿Sabes por qué Maluma se llama Maluma?",
+   "words": [
+    {
+     "w": "¿Sabes",
+     "t": 0.25
+    },
+    {
+     "w": "por",
+     "t": 0.67
+    },
+    {
+     "w": "qué",
+     "t": 0.83
+    },
+    {
+     "w": "Maluma",
+     "t": 0.97
+    },
+    {
+     "w": "se",
+     "t": 1.41
+    },
+    {
+     "w": "llama",
+     "t": 1.65
+    },
+    {
+     "w": "Maluma?",
+     "t": 1.97
+    }
+   ],
+   "heard": " ¿Sabes  por  qué  Maluma  se  llaman  Maluma?",
+   "match": 0.86
+  },
+  {
+   "i": 2,
+   "start": 2.763,
+   "end": 4.272,
+   "text": "No es su nombre real.",
+   "words": [
+    {
+     "w": "No",
+     "t": 2.763
+    },
+    {
+     "w": "es",
+     "t": 3.003
+    },
+    {
+     "w": "su",
+     "t": 3.243
+    },
+    {
+     "w": "nombre",
+     "t": 3.383
+    },
+    {
+     "w": "real.",
+     "t": 3.603
+    }
+   ],
+   "heard": " No  es  su  nombre  real.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 4.392,
+   "end": 6.878,
+   "text": "Se llama Juan Luis Londoño Arias.",
+   "words": [
+    {
+     "w": "Se",
+     "t": 4.392
+    },
+    {
+     "w": "llama",
+     "t": 4.552
+    },
+    {
+     "w": "Juan",
+     "t": 4.792
+    },
+    {
+     "w": "Luis",
+     "t": 5.172
+    },
+    {
+     "w": "Londoño",
+     "t": 5.532
+    },
+    {
+     "w": "Arias.",
+     "t": 6.132
+    }
+   ],
+   "heard": " Se  llama  Juan  Luis  Londoño  Arias.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 6.998,
+   "end": 9.901,
+   "text": "Reto: ¿es un apodo o es su familia?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 6.998
+    },
+    {
+     "w": "¿es",
+     "t": 7.838
+    },
+    {
+     "w": "un",
+     "t": 7.978
+    },
+    {
+     "w": "apodo",
+     "t": 8.178
+    },
+    {
+     "w": "o",
+     "t": 8.578
+    },
+    {
+     "w": "es",
+     "t": 8.958
+    },
+    {
+     "w": "su",
+     "t": 9.158
+    },
+    {
+     "w": "familia?",
+     "t": 9.298
+    }
+   ],
+   "heard": " reto.  ¿Es  un  apodo  o  es  su  familia?",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 10.021,
+   "end": 14.072,
+   "text": "Escribe A o B. Tres, dos, uno.",
+   "words": [
+    {
+     "w": "Escribe",
+     "t": 10.021
+    },
+    {
+     "w": "A",
+     "t": 10.461
+    },
+    {
+     "w": "o",
+     "t": 10.861
+    },
+    {
+     "w": "B.",
+     "t": 11.241
+    },
+    {
+     "w": "Tres,",
+     "t": 11.561
+    },
+    {
+     "w": "dos,",
+     "t": 12.481
+    },
+    {
+     "w": "uno.",
+     "t": 13.481
+    }
+   ],
+   "heard": " Escribe  A  o  B,  3,  2,  1...",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 14.192,
+   "end": 16.32,
+   "text": "¡La respuesta correcta es la B!",
+   "words": [
+    {
+     "w": "¡La",
+     "t": 14.192
+    },
+    {
+     "w": "respuesta",
+     "t": 14.392
+    },
+    {
+     "w": "correcta",
+     "t": 14.672
+    },
+    {
+     "w": "es",
+     "t": 15.332
+    },
+    {
+     "w": "la",
+     "t": 15.552
+    },
+    {
+     "w": "B!",
+     "t": 15.792
+    }
+   ],
+   "heard": " La  respuesta  correcta  es  la  B",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 16.44,
+   "end": 18.291,
+   "text": "Junta tres nombres de su casa.",
+   "words": [
+    {
+     "w": "Junta",
+     "t": 16.44
+    },
+    {
+     "w": "tres",
+     "t": 16.82
+    },
+    {
+     "w": "nombres",
+     "t": 17.1
+    },
+    {
+     "w": "de",
+     "t": 17.5
+    },
+    {
+     "w": "su",
+     "t": 17.66
+    },
+    {
+     "w": "casa.",
+     "t": 17.76
+    }
+   ],
+   "heard": " Junta  tres  nombres  de  su  casa.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 18.411,
+   "end": 20.477,
+   "text": "Ma, de Marlli, su mamá.",
+   "words": [
+    {
+     "w": "Ma,",
+     "t": 18.411
+    },
+    {
+     "w": "de",
+     "t": 18.671
+    },
+    {
+     "w": "Marlli,",
+     "t": 19.191
+    },
+    {
+     "w": "su",
+     "t": 19.811
+    },
+    {
+     "w": "mamá.",
+     "t": 20.031
+    }
+   ],
+   "heard": " Ma  de  Marli,  su  mamá.",
+   "match": 0.8
+  },
+  {
+   "i": 9,
+   "start": 20.597,
+   "end": 22.52,
+   "text": "Lu, de Luis, su papá.",
+   "words": [
+    {
+     "w": "Lu,",
+     "t": 20.597
+    },
+    {
+     "w": "de",
+     "t": 21.097
+    },
+    {
+     "w": "Luis,",
+     "t": 21.337
+    },
+    {
+     "w": "su",
+     "t": 21.957
+    },
+    {
+     "w": "papá.",
+     "t": 22.057
+    }
+   ],
+   "heard": " Lu,  de  Luis,  su  papá.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 22.64,
+   "end": 25.375,
+   "text": "Y otra vez Ma: de Manuela, su hermana.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 22.64
+    },
+    {
+     "w": "otra",
+     "t": 22.8
+    },
+    {
+     "w": "vez",
+     "t": 23.04
+    },
+    {
+     "w": "Ma:",
+     "t": 23.3
+    },
+    {
+     "w": "de",
+     "t": 23.86
+    },
+    {
+     "w": "Manuela,",
+     "t": 24.08
+    },
+    {
+     "w": "su",
+     "t": 24.76
+    },
+    {
+     "w": "hermana.",
+     "t": 24.86
+    }
+   ],
+   "heard": " Y  otra  vez  más,  de  Manuela,  su  hermana.",
+   "match": 0.88
+  },
+  {
+   "i": 11,
+   "start": 25.495,
+   "end": 29.047,
+   "text": "¡Ma! ¡Lu! ¡Ma! Su familia en una palabra.",
+   "words": [
+    {
+     "w": "¡Ma!",
+     "t": 25.495
+    },
+    {
+     "w": "¡Lu!",
+     "t": 25.935
+    },
+    {
+     "w": "¡Ma!",
+     "t": 26.535
+    },
+    {
+     "w": "Su",
+     "t": 26.775
+    },
+    {
+     "w": "familia",
+     "t": 27.415
+    },
+    {
+     "w": "en",
+     "t": 27.835
+    },
+    {
+     "w": "una",
+     "t": 28.235
+    },
+    {
+     "w": "palabra.",
+     "t": 28.415
+    }
+   ],
+   "heard": " Ma,  Lu,  Ma  Su  familia  en  una  palabra",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 29.167,
+   "end": 31.859,
+   "text": "Pero antes de cantar, quería ser futbolista.",
+   "words": [
+    {
+     "w": "Pero",
+     "t": 29.167
+    },
+    {
+     "w": "antes",
+     "t": 29.287
+    },
+    {
+     "w": "de",
+     "t": 29.527
+    },
+    {
+     "w": "cantar,",
+     "t": 29.727
+    },
+    {
+     "w": "quería",
+     "t": 30.527
+    },
+    {
+     "w": "ser",
+     "t": 30.707
+    },
+    {
+     "w": "futbolista.",
+     "t": 30.987
+    }
+   ],
+   "heard": " Pero  antes  de  cantar,  quería  ser  futbolista.",
+   "match": 1.0
+  },
+  {
+   "i": 13,
+   "start": 31.979,
+   "end": 34.54,
+   "text": "De niño jugó fútbol durante años.",
+   "words": [
+    {
+     "w": "De",
+     "t": 31.979
+    },
+    {
+     "w": "niño",
+     "t": 32.139
+    },
+    {
+     "w": "jugó",
+     "t": 32.379
+    },
+    {
+     "w": "fútbol",
+     "t": 32.859
+    },
+    {
+     "w": "durante",
+     "t": 33.339
+    },
+    {
+     "w": "años.",
+     "t": 33.559
+    }
+   ],
+   "heard": " De  niño  jugó  fútbol  durante  años.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 34.66,
+   "end": 36.924,
+   "text": "Hoy ese nombre suena en todo el mundo.",
+   "words": [
+    {
+     "w": "Hoy",
+     "t": 34.66
+    },
+    {
+     "w": "ese",
+     "t": 34.88
+    },
+    {
+     "w": "nombre",
+     "t": 35.08
+    },
+    {
+     "w": "suena",
+     "t": 35.34
+    },
+    {
+     "w": "en",
+     "t": 35.72
+    },
+    {
+     "w": "todo",
+     "t": 35.84
+    },
+    {
+     "w": "el",
+     "t": 36.08
+    },
+    {
+     "w": "mundo.",
+     "t": 36.32
+    }
+   ],
+   "heard": " ¡Hoy  ese  nombre  suena  en  todo  el  mundo!",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 37.044,
+   "end": 38.981,
+   "text": "Guárdalo para retar a tus amigos.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 37.044
+    },
+    {
+     "w": "para",
+     "t": 37.504
+    },
+    {
+     "w": "retar",
+     "t": 37.744
+    },
+    {
+     "w": "a",
+     "t": 38.164
+    },
+    {
+     "w": "tus",
+     "t": 38.244
+    },
+    {
+     "w": "amigos.",
+     "t": 38.324
+    }
+   ],
+   "heard": " ¡Guárdalo  para  retar  a  tus  amigos!",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 39.101,
+   "end": 40.959,
+   "text": "Mándaselo a quien no se lo sabía.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 39.101
+    },
+    {
+     "w": "a",
+     "t": 39.621
+    },
+    {
+     "w": "quien",
+     "t": 39.821
+    },
+    {
+     "w": "no",
+     "t": 39.961
+    },
+    {
+     "w": "se",
+     "t": 40.201
+    },
+    {
+     "w": "lo",
+     "t": 40.361
+    },
+    {
+     "w": "sabía.",
+     "t": 40.441
+    }
+   ],
+   "heard": " ¡Mándaselo  a  quien  no  se  lo  sabía!",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 41.079,
+   "end": 44.22,
+   "text": "El próximo miércoles: Shakira y sus récords Guinness.",
+   "words": [
+    {
+     "w": "El",
+     "t": 41.079
+    },
+    {
+     "w": "próximo",
+     "t": 41.239
+    },
+    {
+     "w": "miércoles:",
+     "t": 41.559
+    },
+    {
+     "w": "Shakira",
+     "t": 42.459
+    },
+    {
+     "w": "y",
+     "t": 42.919
+    },
+    {
+     "w": "sus",
+     "t": 43.059
+    },
+    {
+     "w": "récords",
+     "t": 43.199
+    },
+    {
+     "w": "Guinness.",
+     "t": 43.519
+    }
+   ],
+   "heard": " El  próximo  miércoles,  Shakira  y  sus  records  guines.",
+   "match": 0.75
+  }
+ ]
+}

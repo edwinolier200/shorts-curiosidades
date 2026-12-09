@@ -40,3 +40,31 @@ export function grade(ctx, W, H, t = 0, { vignette = 0.38, grain = 0.045 } = {})
     ctx.translate(-ox, -oy); ctx.fillStyle = ctx.createPattern(tile, 'repeat'); ctx.fillRect(0, 0, W + 256, H + 256); }
   ctx.restore();
 }
+
+// ---------------------------------------------------------------- sticker look (2026-12-09, user's reference Reel)
+// ST.sticker(ctx, x, y, size, (c, s) => { ...draw centred at 0,0 in a box of size s... }, { outline, border, rot, k, shadow })
+//   draws ANY drawing as a die-cut sticker: thick dark outline hugging its silhouette + white paper border + drop shadow.
+//   Works by drawing once to an offscreen canvas, then stamping tinted copies of the silhouette in a ring (dilation).
+const _cv = (w, h) => (typeof OffscreenCanvas !== 'undefined' ? new OffscreenCanvas(w, h) : Object.assign(document.createElement('canvas'), { width: w, height: h }));
+let ART = null, TINT = null;
+function _tinted(src, color) {
+  if (!TINT || TINT.width !== src.width || TINT.height !== src.height) TINT = _cv(src.width, src.height);
+  const x = TINT.getContext('2d'); x.globalCompositeOperation = 'copy'; x.drawImage(src, 0, 0);
+  x.globalCompositeOperation = 'source-in'; x.fillStyle = color; x.fillRect(0, 0, TINT.width, TINT.height); x.globalCompositeOperation = 'source-over';
+  return TINT;
+}
+export function sticker(ctx, x, y, size, draw, { outline = 9, border = 16, ink = '#14121C', paper = '#FFFFFF', shadow = 0.35, rot = 0, k = 1 } = {}) {
+  if (k <= 0.001) return;
+  const pad = outline + border + 12, S = Math.ceil(size * 1.3 + pad * 2);
+  if (!ART || ART.width < S) ART = _cv(S, S);
+  const a = ART.getContext('2d'); a.setTransform(1, 0, 0, 1, 0, 0); a.clearRect(0, 0, ART.width, ART.height);
+  a.save(); a.translate(ART.width / 2, ART.width / 2); draw(a, size); a.restore();
+  const o = -ART.width / 2;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k); ctx.globalAlpha *= Math.min(1, k * 1.4);
+  const ring = (img, r, n = 20) => { for (let i = 0; i < n; i++) { const an = (i / n) * 6.283; ctx.drawImage(img, o + Math.cos(an) * r, o + Math.sin(an) * r); } };
+  if (shadow > 0) { ctx.save(); ctx.globalAlpha *= shadow; ring(_tinted(ART, '#000'), outline + border, 12); ctx.restore(); ctx.save(); ctx.translate(10, 16); ctx.globalAlpha *= shadow; ring(_tinted(ART, '#000'), outline + border, 12); ctx.restore(); }
+  ring(_tinted(ART, paper), outline + border);
+  ring(_tinted(ART, ink), outline, 16);
+  ctx.drawImage(ART, o, o);
+  ctx.restore();
+}

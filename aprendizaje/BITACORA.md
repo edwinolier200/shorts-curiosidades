@@ -84,3 +84,10 @@
 - Sin Don Tito (martes). Sin versión de Instagram (no es salud). Enlace: el próximo martes Medellín (031).
 - Tiempo de render: ~13 min por pasada (2 pasadas) — cities2d es más pesado que los fondos planos (1,6 fps).
 - (tarde) Rehecho con la voz premium Antonio (pedido del usuario: "una voz más llamativa y animada"): 19 líneas con vidIQ (14 créditos), aceleradas ×1,12 → 53,7 s; QA 12/12 al primer render. Etiquetas [excited]/[curious] en gancho, reto, respuesta, giro y cierre.
+
+## 2026-12-09 · 025-por-que-maluma · 🎤 Miércoles de artistas virales
+- Mejora de hoy (CALIDAD paso 2b, a partir del Reel de referencia del usuario): ST.sticker (cualquier dibujo con contorno oscuro grueso + borde blanco de pegatina + sombra), UI.punch (una palabra gigante en fuente condensada Anton que entra de golpe sobre un color plano, con franjas de velocidad) y UI.seriesCard (HOY ✓ + próximos episodios con candado). fonts/anton.woff2 queda en el kit.
+- Sin caras ni parecidos: el artista es solo un nombre en un letrero de luces, un micrófono y una silueta gris en un documento genérico.
+- Voz Antonio: Whisper medium oía "Y más de Emanuela" y "¡Luma!" → se regeneraron solo las líneas 10-11 ("Y otra vez Ma: de Manuela…", "¡Ma! ¡Lu! ¡Ma!…"). Ojo: regenerar 2 líneas costó 14 créditos (igual que el video completo) → mejor revisar el guion ANTES de generar. Créditos: 74.
+- Datos con 2+ fuentes: El Tiempo / El Colombiano / El Espectador (Marlli + Luis + Manuela) y Las2orillas / El Heraldo / La República (inferiores de Nacional y La Equidad).
+- Fallo de las primeras imágenes: la palabra-golpe blanca con borde blanco se empastaba → UI.punch usa borde oscuro cuando la letra es blanca.

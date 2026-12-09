@@ -155,3 +155,58 @@ export function quiz(ctx, t, { a, b, t0, tA = t0, tB = t0, count = [], tReveal =
   if (kb > 0.01 && banner) { ctx.save(); ctx.globalAlpha = Math.min(1, kb); ctx.font = font(44, 900, 'Heavy'); const w = ctx.measureText(banner).width + 60;
     ctx.fillStyle = C.yellow; rrect(ctx, W / 2 - w / 2, y + 560, w, 80, 20); ctx.fill(); ctx.fillStyle = '#14121C'; ctx.textAlign = 'center'; ctx.fillText(banner, W / 2, y + 615); ctx.restore(); }
 }
+
+// ---------------------------------------------------------------- punch word (2026-12-09): one huge condensed word slams in over a flat colour
+// UI.punch(ctx, 'FÚTBOL', t, t0, { tEnd, bg, fg, sub, icon }) → returns its strength 0..1 (use it to hide what is behind).
+//   Needs the Anton font: @font-face { font-family: Anton; src: url(fonts/anton.woff2) } in index.html.
+export function punch(ctx, word, t, t0, { tEnd = t0 + 1.0, bg = C.yellow, fg = '#14121C', sub = '', icon = null, rot = -0.05 } = {}) {
+  if (t < t0 - 0.02 || t > tEnd + 0.25) return 0;
+  const kin = clamp((t - t0 + 0.02) / 0.12), kout = 1 - E.inCubic(prog(t, tEnd, tEnd + 0.22)), k = kin * kout;
+  ctx.save(); ctx.globalAlpha = k;
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = 'rgba(0,0,0,0.08)'; ctx.lineWidth = 60;                                  // speed stripes
+  for (let i = -4; i < 10; i++) { const x = i * 220 + ((t - t0) * 900) % 220; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x - 700, H); ctx.stroke(); }
+  const s = 1 + 0.7 * Math.max(0, 1 - spring(t - t0, SPRING.bouncy)) + 0.02 * Math.sin((t - t0) * 6);
+  const sh = Math.max(0, 1 - (t - t0) / 0.3) * 18;
+  ctx.translate(W / 2 + Math.sin(t * 90) * sh, H * 0.5 + Math.cos(t * 77) * sh); ctx.rotate(rot); ctx.scale(s, s);
+  let sz = 330; ctx.font = font(sz, 400, 'Anton'); while (ctx.measureText(word).width > W - 110 && sz > 120) { sz -= 10; ctx.font = font(sz, 400, 'Anton'); }
+  ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+  ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillText(word, 14, sz * 0.36 + 18);
+  ctx.strokeStyle = /^#f{3,6}$/i.test(fg) ? '#14121C' : '#fff'; ctx.lineWidth = 26; ctx.strokeText(word, 0, sz * 0.36);
+  ctx.fillStyle = fg; ctx.fillText(word, 0, sz * 0.36);
+  if (icon) { ctx.save(); ctx.translate(0, -sz * 0.75); icon(ctx, 260); ctx.restore(); }
+  if (sub) { ctx.font = font(56, 900, 'Heavy'); const w = ctx.measureText(sub).width + 60; ctx.fillStyle = '#14121C'; rrect(ctx, -w / 2, sz * 0.55, w, 92, 20); ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillText(sub, 0, sz * 0.55 + 66); }
+  ctx.restore();
+  return k;
+}
+
+// ---------------------------------------------------------------- series card (2026-12-09): today's episode ✓ + the next ones with a padlock
+// UI.seriesCard(ctx, t, t0, { series: 'MIÉRCOLES DE ARTISTAS', eps: [{ tag: 'HOY', title: '...', done: true }, { tag: '16 DIC', title: '...' }], tEnd })
+export function seriesCard(ctx, t, t0, { series = '', eps = [], tEnd = Infinity, y = 700 } = {}) {
+  if (t < t0 - 0.05 || t > tEnd + 0.3) return;
+  const out = 1 - E.inCubic(prog(t, tEnd - 0.05, tEnd + 0.25));
+  const kh = Math.min(1, sp(t, t0, SPRING.bouncy)) * out;
+  ctx.save(); ctx.globalAlpha = Math.min(1, kh * 1.4); ctx.translate(W / 2, y); ctx.scale(kh, kh);
+  ctx.font = font(58, 900, 'Heavy'); const w = ctx.measureText(series).width + 70;
+  ctx.fillStyle = C.red; rrect(ctx, -w / 2, -60, w, 100, 24); ctx.fill(); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(series, 0, 10); ctx.restore();
+  eps.forEach((ep, i) => {
+    const k = Math.min(1, sp(t, t0 + 0.25 + i * 0.22, SPRING.bouncy)) * out; if (k <= 0.001) return;
+    const yy = y + 150 + i * 210, nxt = !ep.done && i === eps.findIndex((e) => !e.done);
+    ctx.save(); ctx.translate(W / 2 + (1 - k) * 300, yy); ctx.globalAlpha = Math.min(1, k * 1.4) * (ep.done || nxt ? 1 : 0.7);
+    const bw = 900, bh = 170;
+    ctx.fillStyle = 'rgba(0,0,0,0.4)'; rrect(ctx, -bw / 2 + 8, -bh / 2 + 12, bw, bh, 30); ctx.fill();
+    ctx.fillStyle = ep.done ? '#1E9E58' : nxt ? C.navy : '#2A2F45'; rrect(ctx, -bw / 2, -bh / 2, bw, bh, 30); ctx.fill();
+    if (nxt) { ctx.strokeStyle = C.yellow; ctx.lineWidth = 8 + 3 * Math.sin(t * 7); ctx.stroke(); }
+    ctx.fillStyle = ep.done ? '#3BE37A' : C.yellow; rrect(ctx, -bw / 2 + 24, -42, 190, 84, 18); ctx.fill();
+    ctx.fillStyle = '#14121C'; ctx.font = font(44, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillText(ep.tag, -bw / 2 + 119, 16);
+    ctx.textAlign = 'left'; ctx.fillStyle = '#fff'; let fs = 50; ctx.font = font(fs, 900, 'Heavy');
+    while (ctx.measureText(ep.title).width > bw - 380 && fs > 30) { fs -= 2; ctx.font = font(fs, 900, 'Heavy'); }
+    ctx.fillText(ep.title, -bw / 2 + 240, fs * 0.35);
+    ctx.translate(bw / 2 - 70, 0);
+    if (ep.done) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 14; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-26, 2); ctx.lineTo(-8, 22); ctx.lineTo(28, -20); ctx.stroke(); }
+    else { const wob = nxt ? Math.sin(t * 9) * 0.12 : 0; ctx.rotate(wob);                        // padlock
+      ctx.strokeStyle = C.yellow; ctx.lineWidth = 11; ctx.beginPath(); ctx.arc(0, -14, 22, Math.PI, 0); ctx.stroke();
+      ctx.fillStyle = C.yellow; rrect(ctx, -34, -14, 68, 54, 10); ctx.fill(); ctx.fillStyle = '#14121C'; ctx.beginPath(); ctx.arc(0, 8, 8, 0, 6.283); ctx.fill(); ctx.fillRect(-3, 8, 6, 18); }
+    ctx.restore();
+  });
+}
