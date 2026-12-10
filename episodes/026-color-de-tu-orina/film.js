@@ -188,10 +188,10 @@ M.film({
     if (t > S[13] - 0.1 && t < S[14] + 0.3) {
       const k = show(t, S[13], S[14]);
       ctx.save(); ctx.globalAlpha = k; bg(ctx, t, '#2E7BE8'); ctx.restore();
-      pop(ctx, show(t, S[13], S[14], SPRING.bouncy), 540, 780, () => { ctx.fillStyle = '#fff'; rrect(ctx, -440, -150, 880, 300, 40); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.stroke();
+      pop(ctx, show(t, S[13], S[14], SPRING.bouncy), 540, 780, () => { ctx.fillStyle = '#FFE9A8'; rrect(ctx, -440, -150, 880, 300, 40); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 8; ctx.stroke();
         ctx.fillStyle = INK; ctx.font = font(56, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillText('ESTO NO REEMPLAZA', 0, -30); ctx.fillText('LA CONSULTA MÉDICA', 0, 50);
         ST.sticker(ctx, 400, -140, 120, crossArt, { rot: 0.2, outline: 6, border: 9 }); });
-      tito(ctx, t, 540, 1350, 640, show(t, S[13] + 0.1, S[14], SPRING.bouncy), { mood: 'smile' });
+      tito(ctx, t, 540, 1350, 520, show(t, S[13] + 0.1, S[14], SPRING.bouncy), { mood: 'smile' });
     }
 
     // 15 · guárdalo y revisa tu color hoy

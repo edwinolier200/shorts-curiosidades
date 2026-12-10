@@ -100,3 +100,5 @@
 - Datos con 2 fuentes: Cleveland Clinic (escala de color, transparente = líquido de más, neón = vitaminas B, rojo/café = médico) y Mayo Clinic (normal = claro a amarillo pálido; rojo o café sin explicación = médico). Aviso médico en voz y en pantalla.
 - Voz Antonio: la frase 1 ("¿Tu orina sale transparente?") se oía "sabe" con Whisper medium → regenerada como "¿Orinas transparente? ¡Ojo con esto!". 2 generaciones = 28 créditos → quedan 46 (se renuevan el 24-dic). Lección: frases de gancho con palabras que no se confundan (sale/sabe).
 - Quiz: "TRANSPARENTE" y "AMARILLO CLARITO" no caben en las tarjetas de UI.quiz → "COMO AGUA" / "AMARILLITO" (máx. ~10 letras por opción).
+- QA 11/12 en el primer render: 10 % de píxeles blancos en el aviso médico (tarjeta blanca + bata de Don Tito grande) → tarjeta crema y Don Tito más pequeño (0,7 %) → segundo render. Regla: nada de tarjetas blancas grandes junto a Don Tito.
+- Disco lleno al copiar el video: se borraron los .mp4 intermedios de out/episodes/ de videos ya entregados (los finales siguen en publicar/) y un entorno de pruebas de voz viejo del scratchpad.
