@@ -27,3 +27,20 @@
 ## Lo que se necesita del usuario
 - La curva de retención del video de Maluma (YouTube Studio → Contenido → el video → Analytics → "Retención de público") para saber en qué segundo se van.
 - El CTR de las impresiones del mismo video, si aparece.
+
+## Actualización 10-dic, 2:30 p. m. (2.ª captura de YouTube Studio)
+- **1.725 vistas en 48 h. YouTube: "un 44 % más que tus otros Shorts" y la gente lo vio durante más tiempo. +2 suscriptores.**
+- **Fuentes: Feed de Shorts 1,6 K (93 %), Búsqueda de YouTube 35, Canales 3.** Casi todo viene del feed.
+- **Tiempo real: un pico grande en las primeras horas y luego una cola muy plana.** YouTube lo probó con un grupo grande y no siguió empujando. El empuje de la segunda ronda depende de cuántos deslizan en los primeros 1-2 s y de cuánto lo terminan.
+- La retención aún no está (YouTube tarda hasta 2 días).
+
+### Acciones nuevas
+| # | Acción | Cómo se mide |
+|---|---|---|
+| 7 | **Primer segundo**: abrir ya con el nombre del artista en grande + la pregunta, sin entrada lenta. Primer fotograma = miniatura (el feed de Shorts no muestra miniatura, muestra el primer fotograma). | "Se eligió ver" vs "deslizó" (pestaña Alcance) ≥ 70 % |
+| 8 | **Búsqueda (35 vistas de búsqueda sin promoción)**: título y descripción con lo que la gente escribe ("nombre real de Maluma", "por qué se llama Maluma"); las 2 primeras líneas de la descripción repiten la pregunta. Videos de artistas = vistas que siguen llegando meses después. | vistas de búsqueda por video |
+| 9 | **Publicar siempre a la misma hora (7:00 p. m. Colombia)**: el pico inicial es la prueba de YouTube; si cae a la hora en que tu público está activo, empieza mejor. | vistas en las primeras 2 h |
+
+### Lo que falta pedir al usuario
+- Pestaña **Alcance** del video: "Se eligió ver / deslizó para pasar" (el dato más importante en Shorts).
+- **Retención** cuando aparezca (en 1-2 días).
