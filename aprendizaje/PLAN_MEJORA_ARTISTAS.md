@@ -38,9 +38,16 @@
 | # | Acción | Cómo se mide |
 |---|---|---|
 | 7 | **Primer segundo**: abrir ya con el nombre del artista en grande + la pregunta, sin entrada lenta. Primer fotograma = miniatura (el feed de Shorts no muestra miniatura, muestra el primer fotograma). | "Se eligió ver" vs "deslizó" (pestaña Alcance) ≥ 70 % |
-| 8 | **Búsqueda (35 vistas de búsqueda sin promoción)**: título y descripción con lo que la gente escribe ("nombre real de Maluma", "por qué se llama Maluma"); las 2 primeras líneas de la descripción repiten la pregunta. Videos de artistas = vistas que siguen llegando meses después. | vistas de búsqueda por video |
+| 8 | ~~Búsqueda~~ (CORREGIDO 10-dic 2:38 p. m.: los términos de búsqueda fueron "moschino", "power rangers dino charge" y "dant": YouTube lo mostró en búsquedas que no tienen nada que ver; no hay demanda de búsqueda real. Prioridad baja) **Búsqueda (35 vistas de búsqueda sin promoción)**: título y descripción con lo que la gente escribe ("nombre real de Maluma", "por qué se llama Maluma"); las 2 primeras líneas de la descripción repiten la pregunta. Videos de artistas = vistas que siguen llegando meses después. | vistas de búsqueda por video |
 | 9 | **Publicar siempre a la misma hora (7:00 p. m. Colombia)**: el pico inicial es la prueba de YouTube; si cae a la hora en que tu público está activo, empieza mejor. | vistas en las primeras 2 h |
 
 ### Lo que falta pedir al usuario
 - Pestaña **Alcance** del video: "Se eligió ver / deslizó para pasar" (el dato más importante en Shorts).
 - **Retención** cuando aparezca (en 1-2 días).
+
+## Actualización 10-dic, 2:38 p. m. (pestaña Alcance)
+- Curva de vistas: ~150 en las primeras ~2 h (prueba pequeña) → salto a ~1,1 K hacia la hora 3-4 (pasó la prueba y YouTube lo mostró a un grupo grande) → sube despacio hasta ~1,65 K hacia la hora 12 → plano. "525 más de lo habitual": queda por encima de la banda normal del canal (gris, hasta ~1,1 K).
+- Es decir: pasó 2 rondas de prueba, pero no la 3.ª. Para pasarla hacen falta más señales en la 2.ª ronda: que lo vean entero, likes, comentarios y compartidos (acciones 3, 4, 5 y 6).
+- Feed de Shorts 97,8 %, búsqueda 2 %, canal 0,2 %.
+- La métrica "se eligió ver / deslizó" no sale en la app del usuario: no pedirla más. Usar retención + likes y comentarios por 1.000 vistas.
+- Lección: cada video vive ~12 h. El crecimiento viene de publicar seguido y de que cada video pase la 3.ª ronda; un video de artista al día bueno vale más que 3 regulares.
