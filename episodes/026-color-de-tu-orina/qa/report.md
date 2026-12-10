@@ -1,10 +1,10 @@
 # QA · 026-color-de-tu-orina · 2026-12-10
 
-Resultado: **11/12**
+Resultado: **12/12**
 
 - ✅ Duración 30-90 s
 - ✅ Luz media 35-150
-- ❌ Sin zonas quemadas (<8 % de píxeles a blanco en el peor fotograma)
+- ✅ Sin zonas quemadas (<8 % de píxeles a blanco en el peor fotograma)
 - ✅ Sin pantallas negras (<70 % de píxeles negros en el peor fotograma)
 - ✅ Cambio visual frecuente (≥ 3 por cada 10 s)
 - ✅ Ninguna imagen quieta > 3 s
@@ -20,8 +20,8 @@ Resultado: **11/12**
  "slug": "026-color-de-tu-orina",
  "date": "2026-12-10",
  "duration": 48.4,
- "mean_light": 101.0,
- "worst_blown_pct": 9.3,
+ "mean_light": 100.8,
+ "worst_blown_pct": 2.7,
  "worst_crushed_pct": 0.4,
  "visual_changes_per_10s": 19.4,
  "longest_still_s": 1.5,
@@ -31,7 +31,7 @@ Resultado: **11/12**
  "misheard_words": [],
  "voice_end_s": 46.58,
  "tail_mean_db": -32.7,
- "passed": 11,
+ "passed": 12,
  "total": 12
 }
 ```

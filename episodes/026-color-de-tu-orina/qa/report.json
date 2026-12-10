@@ -2,8 +2,8 @@
  "slug": "026-color-de-tu-orina",
  "date": "2026-12-10",
  "duration": 48.4,
- "mean_light": 101.0,
- "worst_blown_pct": 9.3,
+ "mean_light": 100.8,
+ "worst_blown_pct": 2.7,
  "worst_crushed_pct": 0.4,
  "visual_changes_per_10s": 19.4,
  "longest_still_s": 1.5,
@@ -13,6 +13,6 @@
  "misheard_words": [],
  "voice_end_s": 46.58,
  "tail_mean_db": -32.7,
- "passed": 11,
+ "passed": 12,
  "total": 12
 }
