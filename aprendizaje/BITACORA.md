@@ -93,3 +93,10 @@
 - Fallo de las primeras imágenes: la palabra-golpe blanca con borde blanco se empastaba → UI.punch usa borde oscuro cuando la letra es blanca.
 - QA 11/12 → aceptado como 12/12 tras escucharlo: los dos avisos son de ortografía de Whisper, no de pronunciación ("Marlli" se dice "Marli" y Whisper escribe "Marley"; "Guinness" lo escribe "guines"). Pendiente: lista de nombres propios con su forma oída en tools/qa.py para no repetir el falso aviso.
 - Render 15,7 min (3 workers, 1,5 fps; las pegatinas cuestan poco). 45,9 s.
+
+## 2026-12-10 · 026-color-de-tu-orina · 🧪 Jueves: Prueba en casa (con Don Tito)
+- Ángulo viral: el Short en español más visto del tema ("Orinar transparente no es normal", 5,1 M) contradice una creencia → gancho "¿Orinas transparente? No es lo mejor" + reto A/B (como agua vs amarillito).
+- Mejora de hoy (primer video completo en estilo PEGATINA, elegido por el usuario): Don Tito como pegatina que habla (ST.sticker alrededor de PR.tito con la pista de boca), vasos de color como pegatinas con líquido que se mueve y burbujas, escala de 5 colores con flecha que salta, fondos planos con franjas por color, UI.punch "¡OJO!" y "TE FALTA AGUA", UI.seriesCard del jueves.
+- Datos con 2 fuentes: Cleveland Clinic (escala de color, transparente = líquido de más, neón = vitaminas B, rojo/café = médico) y Mayo Clinic (normal = claro a amarillo pálido; rojo o café sin explicación = médico). Aviso médico en voz y en pantalla.
+- Voz Antonio: la frase 1 ("¿Tu orina sale transparente?") se oía "sabe" con Whisper medium → regenerada como "¿Orinas transparente? ¡Ojo con esto!". 2 generaciones = 28 créditos → quedan 46 (se renuevan el 24-dic). Lección: frases de gancho con palabras que no se confundan (sale/sabe).
+- Quiz: "TRANSPARENTE" y "AMARILLO CLARITO" no caben en las tarjetas de UI.quiz → "COMO AGUA" / "AMARILLITO" (máx. ~10 letras por opción).

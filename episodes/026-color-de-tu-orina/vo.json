@@ -1,0 +1,611 @@
+{
+ "duration": 47.54,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.722,
+   "text": "¿Orinas transparente? ¡Ojo con esto!",
+   "words": [
+    {
+     "w": "¿Orinas",
+     "t": 0.25
+    },
+    {
+     "w": "transparente?",
+     "t": 0.59
+    },
+    {
+     "w": "¡Ojo",
+     "t": 1.63
+    },
+    {
+     "w": "con",
+     "t": 2.03
+    },
+    {
+     "w": "esto!",
+     "t": 2.23
+    }
+   ],
+   "heard": " ¿Orinas  transparente?  ¡Ojo  con  esto!",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 2.842,
+   "end": 4.919,
+   "text": "Mucha gente cree que es lo ideal.",
+   "words": [
+    {
+     "w": "Mucha",
+     "t": 2.842
+    },
+    {
+     "w": "gente",
+     "t": 3.082
+    },
+    {
+     "w": "cree",
+     "t": 3.462
+    },
+    {
+     "w": "que",
+     "t": 3.822
+    },
+    {
+     "w": "es",
+     "t": 4.022
+    },
+    {
+     "w": "lo",
+     "t": 4.222
+    },
+    {
+     "w": "ideal.",
+     "t": 4.322
+    }
+   ],
+   "heard": " mucha  gente  cree  que  es  lo  ideal.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 5.039,
+   "end": 7.264,
+   "text": "Reto: ¿cuál es el mejor color?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 5.039
+    },
+    {
+     "w": "¿cuál",
+     "t": 5.919
+    },
+    {
+     "w": "es",
+     "t": 6.159
+    },
+    {
+     "w": "el",
+     "t": 6.259
+    },
+    {
+     "w": "mejor",
+     "t": 6.379
+    },
+    {
+     "w": "color?",
+     "t": 6.639
+    }
+   ],
+   "heard": " RETO!  ¿Cuál  es  el  mejor  color?",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 7.384,
+   "end": 10.781,
+   "text": "A: transparente. B: amarillo clarito.",
+   "words": [
+    {
+     "w": "A:",
+     "t": 7.384
+    },
+    {
+     "w": "transparente.",
+     "t": 8.064
+    },
+    {
+     "w": "B:",
+     "t": 8.864
+    },
+    {
+     "w": "amarillo",
+     "t": 9.604
+    },
+    {
+     "w": "clarito.",
+     "t": 10.024
+    }
+   ],
+   "heard": " A.  Transparente  B.  Amarillo  clarito",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 10.901,
+   "end": 14.74,
+   "text": "Escribe A o B. Tres, dos, uno.",
+   "words": [
+    {
+     "w": "Escribe",
+     "t": 10.901
+    },
+    {
+     "w": "A",
+     "t": 11.321
+    },
+    {
+     "w": "o",
+     "t": 11.721
+    },
+    {
+     "w": "B.",
+     "t": 12.101
+    },
+    {
+     "w": "Tres,",
+     "t": 12.521
+    },
+    {
+     "w": "dos,",
+     "t": 13.321
+    },
+    {
+     "w": "uno.",
+     "t": 14.201
+    }
+   ],
+   "heard": " Escribe  A  o  B.  3,  2,  1...",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 14.86,
+   "end": 17.103,
+   "text": "¡La respuesta correcta es la B!",
+   "words": [
+    {
+     "w": "¡La",
+     "t": 14.86
+    },
+    {
+     "w": "respuesta",
+     "t": 15.06
+    },
+    {
+     "w": "correcta",
+     "t": 15.36
+    },
+    {
+     "w": "es",
+     "t": 16.02
+    },
+    {
+     "w": "la",
+     "t": 16.26
+    },
+    {
+     "w": "B!",
+     "t": 16.52
+    }
+   ],
+   "heard": " La  respuesta  correcta  es  la  B",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 17.223,
+   "end": 19.956,
+   "text": "Amarillo clarito, como limonada: vas bien.",
+   "words": [
+    {
+     "w": "Amarillo",
+     "t": 17.223
+    },
+    {
+     "w": "clarito,",
+     "t": 17.603
+    },
+    {
+     "w": "como",
+     "t": 18.323
+    },
+    {
+     "w": "limonada:",
+     "t": 18.523
+    },
+    {
+     "w": "vas",
+     "t": 19.263
+    },
+    {
+     "w": "bien.",
+     "t": 19.523
+    }
+   ],
+   "heard": " Amarillo  clarito.  Como  limonada.  Vas  bien.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 20.076,
+   "end": 22.264,
+   "text": "Transparente puede ser agua de más.",
+   "words": [
+    {
+     "w": "Transparente",
+     "t": 20.076
+    },
+    {
+     "w": "puede",
+     "t": 20.736
+    },
+    {
+     "w": "ser",
+     "t": 21.036
+    },
+    {
+     "w": "agua",
+     "t": 21.396
+    },
+    {
+     "w": "de",
+     "t": 21.616
+    },
+    {
+     "w": "más.",
+     "t": 21.776
+    }
+   ],
+   "heard": " transparente  puede  ser  agua  de  más.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 22.384,
+   "end": 25.554,
+   "text": "Amarillo oscuro, como miel: te falta agua.",
+   "words": [
+    {
+     "w": "Amarillo",
+     "t": 22.384
+    },
+    {
+     "w": "oscuro,",
+     "t": 22.804
+    },
+    {
+     "w": "como",
+     "t": 23.644
+    },
+    {
+     "w": "miel:",
+     "t": 23.784
+    },
+    {
+     "w": "te",
+     "t": 24.424
+    },
+    {
+     "w": "falta",
+     "t": 24.664
+    },
+    {
+     "w": "agua.",
+     "t": 24.924
+    }
+   ],
+   "heard": " Amarillo  oscuro,  como  miel,  te  falta  agua.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 25.674,
+   "end": 27.655,
+   "text": "Tómate un vaso y vuelve a mirar.",
+   "words": [
+    {
+     "w": "Tómate",
+     "t": 25.674
+    },
+    {
+     "w": "un",
+     "t": 25.934
+    },
+    {
+     "w": "vaso",
+     "t": 26.074
+    },
+    {
+     "w": "y",
+     "t": 26.494
+    },
+    {
+     "w": "vuelve",
+     "t": 26.714
+    },
+    {
+     "w": "a",
+     "t": 27.114
+    },
+    {
+     "w": "mirar.",
+     "t": 27.174
+    }
+   ],
+   "heard": " Tómate  un  vaso  y  vuelve  a  mirar.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 27.775,
+   "end": 30.545,
+   "text": "Amarillo neón: suele ser por vitaminas.",
+   "words": [
+    {
+     "w": "Amarillo",
+     "t": 27.775
+    },
+    {
+     "w": "neón:",
+     "t": 28.195
+    },
+    {
+     "w": "suele",
+     "t": 28.895
+    },
+    {
+     "w": "ser",
+     "t": 29.275
+    },
+    {
+     "w": "por",
+     "t": 29.495
+    },
+    {
+     "w": "vitaminas.",
+     "t": 29.735
+    }
+   ],
+   "heard": " Amarillo  Neon,  suele  ser  por  vitaminas.",
+   "match": 0.83
+  },
+  {
+   "i": 12,
+   "start": 30.665,
+   "end": 34.264,
+   "text": "¿Rojo o café? Si comiste remolacha, tranquilo.",
+   "words": [
+    {
+     "w": "¿Rojo",
+     "t": 30.665
+    },
+    {
+     "w": "o",
+     "t": 31.185
+    },
+    {
+     "w": "café?",
+     "t": 31.465
+    },
+    {
+     "w": "Si",
+     "t": 32.185
+    },
+    {
+     "w": "comiste",
+     "t": 32.385
+    },
+    {
+     "w": "remolacha,",
+     "t": 32.705
+    },
+    {
+     "w": "tranquilo.",
+     "t": 33.565
+    }
+   ],
+   "heard": " rojo  o  café.  Si  comiste  remolacha,  tranquilo.",
+   "match": 1.0
+  },
+  {
+   "i": 13,
+   "start": 34.384,
+   "end": 36.528,
+   "text": "Si no, consulta pronto al médico.",
+   "words": [
+    {
+     "w": "Si",
+     "t": 34.384
+    },
+    {
+     "w": "no,",
+     "t": 34.564
+    },
+    {
+     "w": "consulta",
+     "t": 34.984
+    },
+    {
+     "w": "pronto",
+     "t": 35.504
+    },
+    {
+     "w": "al",
+     "t": 35.764
+    },
+    {
+     "w": "médico.",
+     "t": 35.984
+    }
+   ],
+   "heard": " Si  no,  consulta  pronto  al  médico.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 36.648,
+   "end": 39.226,
+   "text": "Esto no reemplaza la consulta con tu médico.",
+   "words": [
+    {
+     "w": "Esto",
+     "t": 36.648
+    },
+    {
+     "w": "no",
+     "t": 36.948
+    },
+    {
+     "w": "reemplaza",
+     "t": 37.248
+    },
+    {
+     "w": "la",
+     "t": 37.828
+    },
+    {
+     "w": "consulta",
+     "t": 37.928
+    },
+    {
+     "w": "con",
+     "t": 38.408
+    },
+    {
+     "w": "tu",
+     "t": 38.548
+    },
+    {
+     "w": "médico.",
+     "t": 38.648
+    }
+   ],
+   "heard": " Esto  no  reemplaza  la  consulta  con  tu  médico.",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 39.346,
+   "end": 41.328,
+   "text": "Guárdalo y revisa tu color hoy.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 39.346
+    },
+    {
+     "w": "y",
+     "t": 39.786
+    },
+    {
+     "w": "revisa",
+     "t": 40.086
+    },
+    {
+     "w": "tu",
+     "t": 40.486
+    },
+    {
+     "w": "color",
+     "t": 40.626
+    },
+    {
+     "w": "hoy.",
+     "t": 40.866
+    }
+   ],
+   "heard": " Guárdalo  y  revisa  tu  color  hoy.",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 41.448,
+   "end": 43.58,
+   "text": "Mándaselo a quien nunca toma agua.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 41.448
+    },
+    {
+     "w": "a",
+     "t": 41.948
+    },
+    {
+     "w": "quien",
+     "t": 42.168
+    },
+    {
+     "w": "nunca",
+     "t": 42.288
+    },
+    {
+     "w": "toma",
+     "t": 42.708
+    },
+    {
+     "w": "agua.",
+     "t": 42.988
+    }
+   ],
+   "heard": " Mándaselo  a  quien  nunca  toma  agua.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 43.7,
+   "end": 46.72,
+   "text": "El próximo jueves: ¿subes cuatro pisos sin parar?",
+   "words": [
+    {
+     "w": "El",
+     "t": 43.7
+    },
+    {
+     "w": "próximo",
+     "t": 43.86
+    },
+    {
+     "w": "jueves:",
+     "t": 44.18
+    },
+    {
+     "w": "¿subes",
+     "t": 44.96
+    },
+    {
+     "w": "cuatro",
+     "t": 45.34
+    },
+    {
+     "w": "pisos",
+     "t": 45.58
+    },
+    {
+     "w": "sin",
+     "t": 46.06
+    },
+    {
+     "w": "parar?",
+     "t": 46.2
+    }
+   ],
+   "heard": " ¡El  próximo  jueves!  ¿Subes  cuatro  pisos  sin  parar?",
+   "match": 1.0
+  }
+ ]
+}

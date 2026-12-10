@@ -12,7 +12,7 @@ Pedido del usuario (2026-12-07): en Instagram van **consejos de salud que llamen
 | lun 7-dic | 023 Pie dormido | ¿Qué se te duerme cuando se te duerme el pie? A) la sangre o B) el nervio | listo |
 | mar 8-dic | 012 Camina después de comer | ¿Siesta después de almorzar? Mira lo que le pasa a tu azúcar si caminas 10 min | listo |
 | mié 9-dic | 022 Diez mil pasos | Los 10.000 pasos no salieron de un estudio… salieron de esto | listo |
-| jue 10-dic | 026 Color de la orina | Mira el color de tu orina: te dice cuánta agua te falta | sale ese día |
+| jue 10-dic | 026 Color de la orina | ¿Orinas transparente? No es lo mejor (A o B) | listo (publicar hoy 10-dic) |
 | vie 11-dic | 027 Reto Murph | ¿Aguantas la rutina de los Navy SEAL? | sale ese día |
 | sáb 12-dic | 028 5 alimentos para dormir | 5 alimentos que te ayudan a dormir (el 1 lo tienes en la cocina) | sale ese día |
 | dom 13-dic | 029 Dormir 5 horas | ¿Duermes 5 horas? Esto le pasa a tu cuerpo | sale ese día |
