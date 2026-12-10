@@ -23,3 +23,4 @@ Canal real: "Edin Tops", handle **@EdinTops16** (UCDuubcxo3t9V8HOnclNWZVw), 15 s
 
 
 2026-12-06: el canal tiene 16 Shorts publicados. Aún NO están publicados: 017 (pulso), 019 (prueba del piso), 020 (Mike Tyson, tocaba el viernes 4), 021 (Top 5) y 022 (10.000 pasos). Los 12 videos de la semana pasada no se volvieron a medir (para ahorrar créditos de TubeAlfred: quedan 6).
+| 2026-12-10 | ¿Sabes de dónde sacó Maluma su nombre? (025) | 2026-12-09 | 1700 | 20 | 1 | 11.8 | 46 s | captura de YouTube Studio del usuario a las 21 h 43 min: nº 1 de 10, retención media 61,6 % |

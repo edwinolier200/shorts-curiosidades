@@ -7,6 +7,14 @@ Este repositorio produce un YouTube Short en español al día, listo para subir:
 que empieza desde cero cada día. Sigue estos pasos en orden y no te los saltes.
 
 
+## Videos de ARTISTAS (desde el 2026-12-10, por el éxito del 025 Maluma: 1,7 K en 22 h, retención 61,6 %)
+- 3 por semana: martes (nombres de artistas), miércoles (artistas virales), sábado (polémicas). Plan completo: aprendizaje/PLAN_MEJORA_ARTISTAS.md.
+- Título: "¿Sabes de dónde sacó [ARTISTA] su nombre?" / "¿Sabes por qué [ARTISTA]…?": el nombre en las primeras 4 palabras, máx. ~55 caracteres.
+- Una sola pregunta en todo el video, sin desvíos; la revelación grande en el último tercio.
+- A mitad de video, en voz: "Dale like si no lo sabías".
+- Cierre: "¿De qué artista quieres el siguiente? Escríbelo" + UI.seriesCard con el próximo con candado. El siguiente se elige entre los comentarios más pedidos.
+- Siempre: sin caras ni parecidos, sin logos; solo hechos con 2 fuentes serias.
+
 ## Estilo PEGATINA (obligatorio desde el 2026-12-10, elegido por el usuario el 2026-12-09)
 - Todo personaje u objeto principal se dibuja con `ST.sticker(ctx, x, y, size, (c, s) => dibujo, { rot, k })`: contorno oscuro grueso + borde blanco + sombra, y entra con rebote (k con SPRING.bouncy) y un leve balanceo (rot con Math.sin(t)).
 - Incluye a Don Tito (`PR.tito` dentro de ST.sticker) en los Reels de salud y los jueves. Si un dibujo trae su sombra de suelo (p. ej. PR.walker), recórtala con clip antes de convertirlo en pegatina.

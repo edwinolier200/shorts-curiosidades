@@ -60,14 +60,14 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 035 | 2026-12-19 | Bad Bunny lanzó el celular de una fan: qué pasó y qué dijo él (2022). ¿Tuvo razón? A o B | 🎤 Sábado: polémicas de artistas |  | pendiente |
 | 036 | 2026-12-20 | ¿Por qué Venezuela se llama Venezuela? La "pequeña Venecia". Reto A/B | 🌎 Domingo: ¿Por qué se llama así? |  | pendiente |
 | 037 | 2026-12-21 | ¿Qué le pasa a tu cuerpo cuando gritas un gol? | 🫀 Lunes del cuerpo |  | pendiente |
-| 038 | 2026-12-22 | ¿Por qué Barranquilla se llama Barranquilla? (las barrancas del río) | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
+| 038 | 2026-12-22 | ¿Sabes de dónde sacó Bad Bunny su nombre? (verificar con 2 fuentes; antes: Barranquilla, pasa al banco) | 🎤 Martes: ¿Por qué se llama así? (artistas) |  | pendiente |
 | 039 | 2026-12-23 | La canción de Navidad que vuelve cada diciembre: All I Want for Christmas Is You | 🎤 Miércoles de artistas virales |  | pendiente |
 | 040 | 2026-12-24 | ¿Cuánta sal te comes sin saberlo? La que esconden tu pan, tu salchichón y tu caldo de cubito | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |
 | 041 | 2026-12-25 | ¿Sabes por qué celebras la Navidad el 25 de diciembre? | 🎄 Especial |  | pendiente |
 | 042 | 2026-12-26 | Karol G y la portada de revista que la "cambió": qué pasó y cómo respondió (2023) | 🎤 Sábado: polémicas de artistas |  | pendiente |
 | 043 | 2026-12-27 | ¿Por qué Argentina se llama Argentina? El nombre viene de un metal que casi no tenía | 🌎 Domingo: ¿Por qué se llama así? |  | pendiente |
 | 044 | 2026-12-28 | ¿Por qué lloras cuando cortas cebolla? | 🫀 Lunes del cuerpo |  | pendiente |
-| 045 | 2026-12-29 | ¿Por qué Buenos Aires se llama Buenos Aires? (la Virgen de los marineros) | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
+| 045 | 2026-12-29 | ¿Sabes de dónde sacó J Balvin su nombre? (verificar con 2 fuentes; antes: Buenos Aires, pasa al banco) | 🎤 Martes: ¿Por qué se llama así? (artistas) |  | pendiente |
 | 046 | 2026-12-30 | "El año viejo": la canción colombiana que suena en todo el continente cada 31 | 🎤 Miércoles de artistas virales |  | pendiente |
 | 047 | 2026-12-31 | ¿Vas a comerte las 12 uvas esta noche? De dónde viene la tradición | 🎆 Especial |  | pendiente |
 
