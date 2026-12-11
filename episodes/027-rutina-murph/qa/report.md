@@ -1,10 +1,10 @@
 # QA · 027-rutina-murph · 2026-12-11
 
-Resultado: **10/12**
+Resultado: **11/12**
 
 - ✅ Duración 30-90 s
 - ✅ Luz media 35-150
-- ❌ Sin zonas quemadas (<8 % de píxeles a blanco en el peor fotograma)
+- ✅ Sin zonas quemadas (<8 % de píxeles a blanco en el peor fotograma)
 - ✅ Sin pantallas negras (<70 % de píxeles negros en el peor fotograma)
 - ✅ Cambio visual frecuente (≥ 3 por cada 10 s)
 - ✅ Ninguna imagen quieta > 3 s
@@ -20,8 +20,8 @@ Resultado: **10/12**
  "slug": "027-rutina-murph",
  "date": "2026-12-11",
  "duration": 54.6,
- "mean_light": 97.2,
- "worst_blown_pct": 14.1,
+ "mean_light": 96.6,
+ "worst_blown_pct": 3.6,
  "worst_crushed_pct": 0.4,
  "visual_changes_per_10s": 19.6,
  "longest_still_s": 1.0,
@@ -34,7 +34,7 @@ Resultado: **10/12**
  ],
  "voice_end_s": 52.86,
  "tail_mean_db": -32.9,
- "passed": 10,
+ "passed": 11,
  "total": 12
 }
 ```

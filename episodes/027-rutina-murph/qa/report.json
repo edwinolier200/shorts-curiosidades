@@ -2,8 +2,8 @@
  "slug": "027-rutina-murph",
  "date": "2026-12-11",
  "duration": 54.6,
- "mean_light": 97.2,
- "worst_blown_pct": 14.1,
+ "mean_light": 96.6,
+ "worst_blown_pct": 3.6,
  "worst_crushed_pct": 0.4,
  "visual_changes_per_10s": 19.6,
  "longest_still_s": 1.0,
@@ -16,6 +16,6 @@
  ],
  "voice_end_s": 52.86,
  "tail_mean_db": -32.9,
- "passed": 10,
+ "passed": 11,
  "total": 12
 }
