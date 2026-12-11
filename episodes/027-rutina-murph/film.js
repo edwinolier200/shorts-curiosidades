@@ -76,7 +76,7 @@ function row(ctx, t, y, k, big, label, art, active) {
   pop(ctx, k, 540, y, () => {
     const w = 860, h = 150; ctx.rotate(active ? -0.015 : 0);
     ctx.fillStyle = 'rgba(0,0,0,0.3)'; rrect(ctx, -w / 2 + 8, -h / 2 + 10, w, h, 30); ctx.fill();
-    ctx.fillStyle = active ? '#FFF4C9' : '#FFFFFF'; rrect(ctx, -w / 2, -h / 2, w, h, 30); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = active ? 9 : 6; ctx.stroke();
+    ctx.fillStyle = active ? '#FFE9A8' : '#EFE8D6'; rrect(ctx, -w / 2, -h / 2, w, h, 30); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = active ? 9 : 6; ctx.stroke();
     ST.sticker(ctx, -w / 2 + 90, 0, 140, art, { outline: 5, border: 9, shadow: 0.2, rot: active ? Math.sin(t * 6) * 0.06 : 0 });
     ctx.textAlign = 'left'; ctx.fillStyle = RED; ctx.font = font(92, 400, 'Anton'); ctx.fillText(big, -w / 2 + 185, 34);
     const bw = ctx.measureText(big).width; ctx.fillStyle = INK; ctx.font = font(56, 900, 'Heavy'); ctx.fillText(label, -w / 2 + 205 + bw, 22);
@@ -117,7 +117,7 @@ M.film({
     if (t > S[2] - 0.1 && t < S[7] + 0.3) {
       const k = show(t, S[2], S[7]);
       ctx.save(); ctx.globalAlpha = k; bg(ctx, t, '#2E7BE8'); ctx.restore();
-      card(ctx, 'EL RETO MURPH', 540, 540, 64, k, '#FFFFFF');
+      card(ctx, 'EL RETO MURPH', 540, 540, 64, k, GOLD);
       const rows = [[T.milla, '1', 'MILLA (1,6 KM)', SK.shoe, 'run'], [T.cien, '100', 'DOMINADAS', SK.bar, 'pullup'], [T.doscientas, '200', 'FLEXIONES', mini('pushup', t), 'pushup'],
         [T.trescientas, '300', 'SENTADILLAS', mini('squat', t), 'squat'], [T.milla2, '1', 'MILLA MÁS', SK.flag, 'run']];
       const act = rows.reduce((a, r, i) => (t >= r[0] - 0.1 ? i : a), 0);
