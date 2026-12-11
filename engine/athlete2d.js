@@ -1,7 +1,7 @@
 // athlete2d.js — the "TÚ" character of the series "¿Aguantas la rutina de…?": a generic cartoon athlete (never a lookalike of
 // any real person) drawn side-on with thick rounded limbs, so every exercise reads at a glance on a phone.
 //   import * as A from './lib/athlete2d.js';
-//   A.athlete(ctx, x, y, size, { pose: 'pushup'|'situp'|'dip'|'shrug'|'stand'|'squat'|'pullup', p: 0..1 (rep phase), effort: 0..1, face: 'ok'|'strain'|'dead' })
+//   A.athlete(ctx, x, y, size, { pose: 'pushup'|'situp'|'dip'|'shrug'|'stand'|'squat'|'pullup'|'run', p: 0..1 (rep phase), effort: 0..1, face: 'ok'|'strain'|'dead', vest: bool })
 //   A.floorTest(ctx, x, y, size, { p: 0..1 (stand → sit cross-legged → stand), support: null|'hand'|'knee', wobble: 0..1, face, effort })
 //   A.skyline(ctx, W, H, t)   sunset city backdrop      A.card(...)  A.scoreboard(...)  A.repPill(...)  A.mark(ctx,x,y,r,'ok'|'x',k)
 const SK = '#E9A77E', SKD = '#C98660', SHIRT = '#3B7BEA', SHIRTD = '#2A5FC0', SHORTS = '#262A3A', SHOE = '#F4F4F4', HAIR = '#2B1D16';
@@ -26,18 +26,23 @@ function head(ctx, x, y, r, ang, face, effort) {
   if (effort > 0.3) { ctx.fillStyle = 'rgba(120,200,255,0.9)'; [[-0.2, -1.15, 0.16], [0.4, -1.2, 0.12]].forEach(([dx, dy, s]) => { ctx.beginPath(); ctx.ellipse(r * dx, r * dy, r * s * 0.7, r * s, 0, 0, 6.283); ctx.fill(); }); }   // sweat
   ctx.restore();
 }
+let VEST = false;                                          // weighted vest over the shirt (Murph, 2026-12-11)
 function torso(ctx, hx, hy, sx, sy, w) {                    // hip -> shoulder capsule (shirt) with shorts at the hip
   ctx.lineCap = 'round'; ctx.strokeStyle = SHIRTD; ctx.lineWidth = w + 6; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(sx, sy); ctx.stroke();
   ctx.strokeStyle = SHIRT; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(sx, sy); ctx.stroke();
   ctx.fillStyle = SHORTS; ctx.beginPath(); ctx.arc(hx, hy, w * 0.55, 0, 6.283); ctx.fill();
+  if (VEST) { const vx = hx + (sx - hx) * 0.2, vy = hy + (sy - hy) * 0.2, ux = hx + (sx - hx) * 0.9, uy = hy + (sy - hy) * 0.9;
+    ctx.strokeStyle = '#26301C'; ctx.lineWidth = w * 1.12 + 6; ctx.beginPath(); ctx.moveTo(vx, vy); ctx.lineTo(ux, uy); ctx.stroke();
+    ctx.strokeStyle = '#46562F'; ctx.lineWidth = w * 1.12; ctx.beginPath(); ctx.moveTo(vx, vy); ctx.lineTo(ux, uy); ctx.stroke();
+    ctx.fillStyle = '#FFC94A'; const mx = (vx + ux) / 2, my = (vy + uy) / 2; ctx.beginPath(); ctx.arc(mx, my, w * 0.16, 0, 6.283); ctx.fill(); }
 }
 const shoe = (ctx, x, y, ang = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rad(ang)); ctx.fillStyle = SHOE; ctx.strokeStyle = '#B9C0CC'; ctx.lineWidth = 4; ctx.beginPath(); ctx.ellipse(14, 0, 30, 15, 0, 0, 6.283); ctx.fill(); ctx.stroke(); ctx.restore(); };
 const ease = (p) => 0.5 - 0.5 * Math.cos(p * Math.PI * 2);                // 0 → 1 → 0 over one rep
 
-export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, face = 'ok' } = {}) {
-  const s = size / 600; ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, face = 'ok', vest = false, shadow = true } = {}) {
+  const s = size / 600; ctx.save(); ctx.translate(x, y); ctx.scale(s, s); VEST = vest;
   const e = ease(p), L = 120, W = 54;                                     // limb segment length / width (units ≈ px at size 600)
-  ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.ellipse(0, 8, 260, 22, 0, 0, 6.283); ctx.fill();   // floor shadow (y = 0 is the floor)
+  if (shadow) { ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.beginPath(); ctx.ellipse(0, 8, 260, 22, 0, 0, 6.283); ctx.fill(); }   // floor shadow (off inside a sticker) (y = 0 is the floor)
   if (pose === 'pushup') {                                                 // side plank on toes; e: 0 up → 1 down
     const fx = -230, ang = -(14 - 10 * e), hipX = fx + Math.cos(rad(ang)) * 250, hipY = -30 + Math.sin(rad(ang)) * 250;
     const shX = hipX + Math.cos(rad(ang)) * 200, shY = hipY + Math.sin(rad(ang)) * 200;
@@ -65,6 +70,14 @@ export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, fa
     if (pose === 'dip') limb(ctx, shX, shY + 10, 120 - 50 * up, 110, 60 + 25 * up, 120 - 20 * up, W * 0.8, SK, SKD);
     else limb(ctx, shX, shY + 10, -60 - 25 * up, 120, -100 + 20 * up, 120, W * 0.8, SK, SKD);
     head(ctx, shX + 10, shY - 62, 52, 0, face, effort);
+  } else if (pose === 'run') {                                             // side-on run cycle; p = stride phase (0..1, two steps)
+    const ph = p * 6.283, bob = 14 * Math.abs(Math.sin(ph)), hipX = 0, hipY = -262 - bob, lean = 12;
+    const leg = (q, col, colD) => { const th = 90 - 38 * Math.sin(q), kn = th + 18 + 62 * Math.max(0, Math.cos(q)); const [fx, fy] = limb(ctx, hipX, hipY, th, 128, kn, 128, W, col, colD); shoe(ctx, fx, fy, kn - 95); };
+    const arm = (q, col, colD, shX, shY) => { const a = 90 + 46 * Math.sin(q); limb(ctx, shX, shY + 10, a, 105, a - 85, 95, W * 0.8, col, colD); };
+    const shX = hipX + Math.sin(rad(lean)) * 200, shY = hipY - Math.cos(rad(lean)) * 200;
+    leg(ph + Math.PI, SKD, '#A66E4E'); arm(ph, SKD, '#A66E4E', shX, shY);           // far side, darker
+    leg(ph, SK, SKD); torso(ctx, hipX, hipY, shX, shY, 100); arm(ph + Math.PI, SK, SKD, shX, shY);
+    head(ctx, shX + 18, shY - 64, 52, lean * 0.5, face, effort);
   } else if (pose === 'shrug' || pose === 'stand' || pose === 'squat') {
     const sq = pose === 'squat' ? e : 0, lift = pose === 'shrug' ? 26 * e : 0;
     const hipY = -250 + 110 * sq, kneeA = 90 - 60 * sq;
@@ -75,7 +88,7 @@ export function athlete(ctx, x, y, size, { pose = 'stand', p = 0, effort = 0, fa
     if (pose === 'shrug') { const by = shY + 235; ctx.strokeStyle = '#8A94A6'; ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(-170, by); ctx.lineTo(170, by); ctx.stroke(); [-150, 150].forEach((px) => { ctx.fillStyle = '#3A4256'; ctx.beginPath(); ctx.roundRect(px - 16, by - 60, 32, 120, 10); ctx.fill(); }); }
     head(ctx, 0 + 20 * sq, shY - 66 + lift * 0.4, 52, 0, face, effort);
   }
-  ctx.restore();
+  VEST = false; ctx.restore();
 }
 
 // ---- the sitting-rising test (2026-12-03): a joint skeleton with keyframes, so the athlete can sit on the floor and get up.

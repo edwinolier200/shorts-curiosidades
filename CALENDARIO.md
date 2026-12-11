@@ -49,7 +49,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 024 | 2026-12-08 | ¿Sabes por qué Bogotá se llama Bogotá? No es una palabra española (Bacatá). Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | hecho (2026-12-08) |
 | 025 | 2026-12-09 | ¿Por qué Maluma se llama Maluma? El secreto de su nombre artístico (prometido por el video de Bad Bunny) | 🎤 Miércoles de artistas virales |  | hecho (2026-12-09) |
 | 026 | 2026-12-10 | ¿Orinas transparente? No es lo mejor: el color de tu orina te dice cuánta agua te falta (prometido por 019 y por el del buñuelo; GUION LISTO en episodes/026-color-de-tu-orina/GUION.md) | 🧪 Jueves: Prueba en casa (Don Tito) |  | hecho (2026-12-10) |
-| 027 | 2026-12-11 | ¿Aguantas la rutina de los Navy SEAL? El reto "Murph" (prometido por 020) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
+| 027 | 2026-12-11 | ¿Aguantas la rutina de un Navy SEAL? El reto "Murph" (prometido por 020; promete "el próximo viernes: otra rutina imposible") | 🥊 Viernes: ¿Aguantas la rutina de…? |  | hecho (2026-12-11) |
 | 028 | 2026-12-12 | 5 alimentos que te ayudan a dormir mejor (prometido por 021; ÚLTIMO Top 5: el cierre anuncia "el próximo sábado: polémicas de artistas") | 🌱 Sábado: Top 5 (cierre de la serie) |  | pendiente |
 | 029 | 2026-12-13 | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas cada noche? (prometido por 022; ÚLTIMO de la serie: el cierre anuncia "el próximo domingo: ¿por qué Venezuela se llama así?") | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? (cierre) |  | pendiente |
 | 030 | 2026-12-14 | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía (prometido por 023; sin Don Tito) | 🫀 Lunes del cuerpo |  | pendiente |

@@ -1,0 +1,705 @@
+{
+ "duration": 53.733,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.241,
+   "text": "¿Aguantas la rutina de un Navy SEAL?",
+   "words": [
+    {
+     "w": "¿Aguantas",
+     "t": 0.25
+    },
+    {
+     "w": "la",
+     "t": 0.67
+    },
+    {
+     "w": "rutina",
+     "t": 0.83
+    },
+    {
+     "w": "de",
+     "t": 1.21
+    },
+    {
+     "w": "un",
+     "t": 1.33
+    },
+    {
+     "w": "Navy",
+     "t": 1.43
+    },
+    {
+     "w": "SEAL?",
+     "t": 1.67
+    }
+   ],
+   "heard": " ¿Aguantas  la  rutina  de  un  Navy  Seal?",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 2.361,
+   "end": 4.879,
+   "text": "Casi todos revientan por un solo error.",
+   "words": [
+    {
+     "w": "Casi",
+     "t": 2.361
+    },
+    {
+     "w": "todos",
+     "t": 2.541
+    },
+    {
+     "w": "revientan",
+     "t": 2.861
+    },
+    {
+     "w": "por",
+     "t": 3.521
+    },
+    {
+     "w": "un",
+     "t": 3.801
+    },
+    {
+     "w": "solo",
+     "t": 3.941
+    },
+    {
+     "w": "error.",
+     "t": 4.281
+    }
+   ],
+   "heard": " casi  todos  revientan  por  un  solo  error.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 4.999,
+   "end": 8.247,
+   "text": "Primero, corres una milla: uno coma seis kilómetros.",
+   "words": [
+    {
+     "w": "Primero,",
+     "t": 4.999
+    },
+    {
+     "w": "corres",
+     "t": 5.559
+    },
+    {
+     "w": "una",
+     "t": 5.899
+    },
+    {
+     "w": "milla:",
+     "t": 6.059
+    },
+    {
+     "w": "uno",
+     "t": 6.699
+    },
+    {
+     "w": "coma",
+     "t": 6.819
+    },
+    {
+     "w": "seis",
+     "t": 6.939
+    },
+    {
+     "w": "kilómetros.",
+     "t": 7.399
+    }
+   ],
+   "heard": " Primero,  corres  una  milla,  1 ,6  kilómetros.",
+   "match": 0.88
+  },
+  {
+   "i": 4,
+   "start": 8.367,
+   "end": 10.028,
+   "text": "Luego, cien dominadas.",
+   "words": [
+    {
+     "w": "Luego,",
+     "t": 8.367
+    },
+    {
+     "w": "cien",
+     "t": 8.707
+    },
+    {
+     "w": "dominadas.",
+     "t": 9.167
+    }
+   ],
+   "heard": " Luego  100  dominadas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 10.148,
+   "end": 11.715,
+   "text": "Doscientas flexiones.",
+   "words": [
+    {
+     "w": "Doscientas",
+     "t": 10.148
+    },
+    {
+     "w": "flexiones.",
+     "t": 10.608
+    }
+   ],
+   "heard": " 200  flexiones.",
+   "match": 0.5
+  },
+  {
+   "i": 6,
+   "start": 11.835,
+   "end": 13.417,
+   "text": "Trescientas sentadillas.",
+   "words": [
+    {
+     "w": "Trescientas",
+     "t": 11.835
+    },
+    {
+     "w": "sentadillas.",
+     "t": 12.535
+    }
+   ],
+   "heard": " Trescientas  sentadillas.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 13.537,
+   "end": 15.82,
+   "text": "Y para cerrar, otra milla corriendo.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 13.537
+    },
+    {
+     "w": "para",
+     "t": 13.637
+    },
+    {
+     "w": "cerrar,",
+     "t": 13.797
+    },
+    {
+     "w": "otra",
+     "t": 14.197
+    },
+    {
+     "w": "milla",
+     "t": 14.677
+    },
+    {
+     "w": "corriendo.",
+     "t": 15.157
+    }
+   ],
+   "heard": " Y  para  cerrar  otra  milla  corriendo",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 15.94,
+   "end": 18.574,
+   "text": "Los duros llevan chaleco de nueve kilos.",
+   "words": [
+    {
+     "w": "Los",
+     "t": 15.94
+    },
+    {
+     "w": "duros",
+     "t": 16.12
+    },
+    {
+     "w": "llevan",
+     "t": 16.54
+    },
+    {
+     "w": "chaleco",
+     "t": 16.82
+    },
+    {
+     "w": "de",
+     "t": 17.28
+    },
+    {
+     "w": "nueve",
+     "t": 17.42
+    },
+    {
+     "w": "kilos.",
+     "t": 17.78
+    }
+   ],
+   "heard": " Los  duros  llevan  chaleco  de  9  kilos.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 18.694,
+   "end": 21.531,
+   "text": "Se llama Murph, por el teniente Michael Murphy.",
+   "words": [
+    {
+     "w": "Se",
+     "t": 18.694
+    },
+    {
+     "w": "llama",
+     "t": 18.854
+    },
+    {
+     "w": "Murph,",
+     "t": 19.054
+    },
+    {
+     "w": "por",
+     "t": 19.734
+    },
+    {
+     "w": "el",
+     "t": 20.014
+    },
+    {
+     "w": "teniente",
+     "t": 20.114
+    },
+    {
+     "w": "Michael",
+     "t": 20.454
+    },
+    {
+     "w": "Murphy.",
+     "t": 20.894
+    }
+   ],
+   "heard": " Se  llama  Murph,  por  el  teniente  Michael  Murphy.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 21.651,
+   "end": 23.926,
+   "text": "Murió en Afganistán, en dos mil cinco.",
+   "words": [
+    {
+     "w": "Murió",
+     "t": 21.651
+    },
+    {
+     "w": "en",
+     "t": 21.971
+    },
+    {
+     "w": "Afganistán,",
+     "t": 22.091
+    },
+    {
+     "w": "en",
+     "t": 22.731
+    },
+    {
+     "w": "dos",
+     "t": 23.111
+    },
+    {
+     "w": "mil",
+     "t": 23.151
+    },
+    {
+     "w": "cinco.",
+     "t": 23.191
+    }
+   ],
+   "heard": " murió  en  Afganistán  en  2005.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 24.046,
+   "end": 26.819,
+   "text": "Era su favorita. Le decía Body Armor.",
+   "words": [
+    {
+     "w": "Era",
+     "t": 24.046
+    },
+    {
+     "w": "su",
+     "t": 24.246
+    },
+    {
+     "w": "favorita.",
+     "t": 24.406
+    },
+    {
+     "w": "Le",
+     "t": 25.286
+    },
+    {
+     "w": "decía",
+     "t": 25.406
+    },
+    {
+     "w": "Body",
+     "t": 25.706
+    },
+    {
+     "w": "Armor.",
+     "t": 26.166
+    }
+   ],
+   "heard": " Era  su  favorita,  le  decía  Body  Armor.",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 26.939,
+   "end": 29.635,
+   "text": "¿El error? Hacer las cien dominadas seguidas.",
+   "words": [
+    {
+     "w": "¿El",
+     "t": 26.939
+    },
+    {
+     "w": "error?",
+     "t": 27.079
+    },
+    {
+     "w": "Hacer",
+     "t": 27.699
+    },
+    {
+     "w": "las",
+     "t": 28.279
+    },
+    {
+     "w": "cien",
+     "t": 28.319
+    },
+    {
+     "w": "dominadas",
+     "t": 28.539
+    },
+    {
+     "w": "seguidas.",
+     "t": 28.999
+    }
+   ],
+   "heard": " ¿El  error?  Hacerlas  siendo  dominadas  seguidas.",
+   "match": 0.57
+  },
+  {
+   "i": 13,
+   "start": 29.755,
+   "end": 32.128,
+   "text": "Tus brazos mueren antes de las flexiones.",
+   "words": [
+    {
+     "w": "Tus",
+     "t": 29.755
+    },
+    {
+     "w": "brazos",
+     "t": 29.855
+    },
+    {
+     "w": "mueren",
+     "t": 30.255
+    },
+    {
+     "w": "antes",
+     "t": 30.755
+    },
+    {
+     "w": "de",
+     "t": 31.035
+    },
+    {
+     "w": "las",
+     "t": 31.195
+    },
+    {
+     "w": "flexiones.",
+     "t": 31.295
+    }
+   ],
+   "heard": " Tus  brazos  mueren  antes  de  las  flexiones.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 32.248,
+   "end": 34.684,
+   "text": "El truco: divídelo en veinte rondas.",
+   "words": [
+    {
+     "w": "El",
+     "t": 32.248
+    },
+    {
+     "w": "truco:",
+     "t": 32.388
+    },
+    {
+     "w": "divídelo",
+     "t": 33.068
+    },
+    {
+     "w": "en",
+     "t": 33.588
+    },
+    {
+     "w": "veinte",
+     "t": 33.728
+    },
+    {
+     "w": "rondas.",
+     "t": 33.948
+    }
+   ],
+   "heard": " ¡El  truco!  Dividen  ahora  en  20  rondas.",
+   "match": 0.83
+  },
+  {
+   "i": 15,
+   "start": 34.804,
+   "end": 38.151,
+   "text": "Cinco dominadas, diez flexiones, quince sentadillas.",
+   "words": [
+    {
+     "w": "Cinco",
+     "t": 34.804
+    },
+    {
+     "w": "dominadas,",
+     "t": 35.164
+    },
+    {
+     "w": "diez",
+     "t": 35.964
+    },
+    {
+     "w": "flexiones,",
+     "t": 36.124
+    },
+    {
+     "w": "quince",
+     "t": 37.024
+    },
+    {
+     "w": "sentadillas.",
+     "t": 37.324
+    }
+   ],
+   "heard": " Cinco  dominadas,  diez  flexiones,  quince  sentadillas.",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 38.271,
+   "end": 40.986,
+   "text": "¿Estás empezando? Haz la mitad, sin chaleco.",
+   "words": [
+    {
+     "w": "¿Estás",
+     "t": 38.271
+    },
+    {
+     "w": "empezando?",
+     "t": 38.551
+    },
+    {
+     "w": "Haz",
+     "t": 39.391
+    },
+    {
+     "w": "la",
+     "t": 39.551
+    },
+    {
+     "w": "mitad,",
+     "t": 39.651
+    },
+    {
+     "w": "sin",
+     "t": 40.271
+    },
+    {
+     "w": "chaleco.",
+     "t": 40.431
+    }
+   ],
+   "heard": " ¿Estás  empezando?  Haz  la  mitad,  sin  chaleco.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 41.106,
+   "end": 43.726,
+   "text": "Reto: ¿cuántas dominadas seguidas haces tú?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 41.106
+    },
+    {
+     "w": "¿cuántas",
+     "t": 41.826
+    },
+    {
+     "w": "dominadas",
+     "t": 42.186
+    },
+    {
+     "w": "seguidas",
+     "t": 42.606
+    },
+    {
+     "w": "haces",
+     "t": 43.026
+    },
+    {
+     "w": "tú?",
+     "t": 43.366
+    }
+   ],
+   "heard": " ¡Reto!  ¿Cuántas  dominadas  seguidas  haces  tú?",
+   "match": 1.0
+  },
+  {
+   "i": 18,
+   "start": 43.846,
+   "end": 47.297,
+   "text": "A: menos de cinco. B: cinco o más.",
+   "words": [
+    {
+     "w": "A:",
+     "t": 43.846
+    },
+    {
+     "w": "menos",
+     "t": 44.446
+    },
+    {
+     "w": "de",
+     "t": 44.746
+    },
+    {
+     "w": "cinco.",
+     "t": 44.846
+    },
+    {
+     "w": "B:",
+     "t": 45.106
+    },
+    {
+     "w": "cinco",
+     "t": 46.226
+    },
+    {
+     "w": "o",
+     "t": 46.706
+    },
+    {
+     "w": "más.",
+     "t": 46.846
+    }
+   ],
+   "heard": " A.  Menos  de  5  B.  Cinco  o  más",
+   "match": 1.0
+  },
+  {
+   "i": 19,
+   "start": 47.417,
+   "end": 49.913,
+   "text": "Guárdalo, y mándaselo al que dice que entrena.",
+   "words": [
+    {
+     "w": "Guárdalo,",
+     "t": 47.417
+    },
+    {
+     "w": "y",
+     "t": 47.817
+    },
+    {
+     "w": "mándaselo",
+     "t": 48.297
+    },
+    {
+     "w": "al",
+     "t": 48.797
+    },
+    {
+     "w": "que",
+     "t": 48.917
+    },
+    {
+     "w": "dice",
+     "t": 49.037
+    },
+    {
+     "w": "que",
+     "t": 49.237
+    },
+    {
+     "w": "entrena.",
+     "t": 49.377
+    }
+   ],
+   "heard": " Guárdalo  y  mandaselo  al  que  dice  que  entrena.",
+   "match": 0.88
+  },
+  {
+   "i": 20,
+   "start": 50.033,
+   "end": 52.913,
+   "text": "El próximo viernes: otra rutina imposible.",
+   "words": [
+    {
+     "w": "El",
+     "t": 50.033
+    },
+    {
+     "w": "próximo",
+     "t": 50.233
+    },
+    {
+     "w": "viernes:",
+     "t": 50.553
+    },
+    {
+     "w": "otra",
+     "t": 51.333
+    },
+    {
+     "w": "rutina",
+     "t": 51.573
+    },
+    {
+     "w": "imposible.",
+     "t": 52.093
+    }
+   ],
+   "heard": " El  próximo  viernes,  otra  rutina  imposible.",
+   "match": 1.0
+  }
+ ]
+}

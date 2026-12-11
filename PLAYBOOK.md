@@ -19,6 +19,8 @@ que empieza desde cero cada día. Sigue estos pasos en orden y no te los saltes.
 - Todo personaje u objeto principal se dibuja con `ST.sticker(ctx, x, y, size, (c, s) => dibujo, { rot, k })`: contorno oscuro grueso + borde blanco + sombra, y entra con rebote (k con SPRING.bouncy) y un leve balanceo (rot con Math.sin(t)).
 - Incluye a Don Tito (`PR.tito` dentro de ST.sticker) en los Reels de salud y los jueves. Si un dibujo trae su sombra de suelo (p. ej. PR.walker), recórtala con clip antes de convertirlo en pegatina.
 - Fondos: escenario real del tema (v6.1) o color plano con franjas en los momentos de golpe; palabras clave con `UI.punch` (fuente Anton). Cierre con `UI.seriesCard`.
+- Pegatinas comunes en `engine/stickers2d.js` (desde 2026-12-11): `import * as SK from './lib/stickers2d.js'` → `ST.sticker(ctx, x, y, size, SK.save)`; hay glass, warn, cross, save, share, stairs, stopwatch, vest, bar, shoe, medal, flag, check y xmark. No las copies en el film.js: si falta una, añádela ahí.
+- El atleta de los viernes también es pegatina: `ST.sticker(ctx, x, y, size, (c, s) => A.athlete(c, 0, s*0.42, s*0.82, { pose, shadow: false, vest }))` (poses: pushup, situp, dip, pullup, shrug, stand, squat, run).
 - Sin caras de personas reales ni parecidos, igual que siempre. Referencia: aprendizaje/estilo_pegatina.png · episodes/025-por-que-maluma/film.js · episodes/zz-sticker-demo/film.js.
 
 ## Reglas de temática y personas reales (desde el 2026-11-20)

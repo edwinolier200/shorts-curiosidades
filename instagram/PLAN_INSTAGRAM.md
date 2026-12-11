@@ -13,7 +13,7 @@ Pedido del usuario (2026-12-07): en Instagram van **consejos de salud que llamen
 | mar 8-dic | 012 Camina después de comer | ¿Siesta después de almorzar? Mira lo que le pasa a tu azúcar si caminas 10 min | listo |
 | mié 9-dic | 022 Diez mil pasos | Los 10.000 pasos no salieron de un estudio… salieron de esto | listo |
 | jue 10-dic | 026 Color de la orina | ¿Orinas transparente? No es lo mejor (A o B) | listo (publicar hoy 10-dic) |
-| vie 11-dic | 027 Reto Murph | ¿Aguantas la rutina de los Navy SEAL? | sale ese día |
+| vie 11-dic | 027 Reto Murph | ¿Aguantas la rutina de un Navy SEAL? | listo (publicar hoy 11-dic) |
 | sáb 12-dic | 028 5 alimentos para dormir | 5 alimentos que te ayudan a dormir (el 1 lo tienes en la cocina) | sale ese día |
 | dom 13-dic | 029 Dormir 5 horas | ¿Duermes 5 horas? Esto le pasa a tu cuerpo | sale ese día |
 | lun 14-dic | 030 Tu cerebro gasta 20 % | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía | sale ese día |
