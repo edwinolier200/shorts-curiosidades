@@ -48,3 +48,7 @@ Datos visibles en la grabación: 4.658 me gusta, 91 comentarios, 2.423 guardados
 
 ## 2026-12-09 · El usuario eligió el estilo PEGATINA
 - Comparación "como ahora" vs "pegatina" (aprendizaje/estilo_pegatina.png) → "Dejémoslo así". Desde el 10-dic todos los videos y Reels usan ST.sticker para personajes y objetos (también Don Tito), UI.punch para palabras clave y UI.seriesCard al cierre. Ver PLAYBOOK, "Estilo PEGATINA".
+
+## 2026-12-11 · Miniaturas: el ejercicio tiene que leerse en 1 segundo (pedido del usuario)
+- El usuario dijo que en la miniatura del 027 "no se entiende lo que está haciendo el personaje": la dominada vista de lado (brazos arriba con la barra cruzando la cabeza) parece una cruz.
+- Regla: en miniaturas usa poses que se reconocen de lado (flexión, sentadilla, carrera), grandes y sin tapar manos ni pies; la dominada solo dentro del video, con la barra y el movimiento. Pon el nombre del ejercicio en una etiqueta al lado.

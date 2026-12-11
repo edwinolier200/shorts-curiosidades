@@ -56,10 +56,13 @@ M.film({ fonts: [font(100, 900, 'Heavy'), font(100, 800, 'UI'), font(100, 400, '
     .forEach(([b, l, art], i) => { ctx.save(); ctx.translate(x0, y0 + i * 168 * sc); ctx.scale(sc, sc); ctx.translate(-540, 0); row(ctx, tt, 0, 1, b, l, art, false); ctx.restore(); });
   if (P) {
     bg(ctx, tt, ['#E8492E', '#2E7BE8', '#4B3CC9'][v]);
-    if (v === 0) { big(ctx, '¿AGUANTAS', 540, 320, 170, GOLD); big(ctx, 'EL RETO MURPH?', 540, 520, 140);
-      guy(ctx, 540, 1080, 680, 1, { pose: 'pullup', p: 0.5, effort: 0.9, face: 'strain', vest: true }, -0.04);
-      ST.sticker(ctx, 850, 820, 260, (c, s) => SK.vest(c, s, { label: '9 KG' }), { rot: 0.14 });
-      UI.stamp(ctx, 'NAVY SEAL', 540, 1560, 10, 0, { size: 110 }); }
+    if (v === 0) { big(ctx, '¿AGUANTAS', 540, 300, 170, GOLD); big(ctx, 'EL RETO MURPH?', 540, 490, 140);
+      guy(ctx, 560, 600, 1000, 1, { pose: 'pushup', p: 0.5, effort: 1, face: 'strain', vest: true }, -0.03);
+      
+      card(ctx, '100 DOMINADAS', 540, 1270, 70, 1, '#FFFFFF', INK, -0.03);
+      card(ctx, '200 FLEXIONES', 540, 1410, 70, 1, GOLD, INK, 0.02);
+      card(ctx, '300 SENTADILLAS', 540, 1550, 70, 1, '#FFFFFF', INK, -0.02);
+      card(ctx, 'NAVY SEAL', 540, 1740, 90, 1, RED, '#fff', 0.04); }
     if (v === 1) { big(ctx, 'LA RUTINA', 540, 300, 150, GOLD); big(ctx, 'DE UN NAVY SEAL', 540, 470, 120);
       nums(540, 680, 1.05); big(ctx, '¿LA AGUANTAS?', 540, 1620, 130, GOLD, 0.03); }
     if (v === 2) { big(ctx, '¿CUÁNTAS', 540, 320, 160, GOLD); big(ctx, 'DOMINADAS HACES?', 540, 500, 110);
@@ -69,8 +72,9 @@ M.film({ fonts: [font(100, 900, 'Heavy'), font(100, 800, 'UI'), font(100, 400, '
       big(ctx, 'A O B', 540, 1580, 150, GOLD, 0.03); }
   } else {
     ctx.save(); ctx.scale(W / 1280, H / 720); bg(ctx, tt, ['#E8492E', '#2E7BE8', '#4B3CC9'][v]);
-    if (v === 0) { big(ctx, '¿AGUANTAS', 440, 190, 130, GOLD); big(ctx, 'EL RETO MURPH?', 440, 360, 110); UI.stamp(ctx, 'NAVY SEAL', 440, 540, 10, 0, { size: 80 });
-      guy(ctx, 1010, 410, 500, 1, { pose: 'pullup', p: 0.5, effort: 0.9, face: 'strain', vest: true }, -0.04); }
+    if (v === 0) { big(ctx, '¿AGUANTAS', 440, 190, 130, GOLD); big(ctx, 'EL RETO MURPH?', 440, 360, 110); card(ctx, 'NAVY SEAL', 440, 560, 64, 1, RED, '#fff', 0.04);
+      guy(ctx, 960, 180, 640, 1, { pose: 'pushup', p: 0.5, effort: 1, face: 'strain', vest: true }, -0.03);
+      card(ctx, '100 · 200 · 300', 1000, 625, 60, 1, GOLD, INK, 0.02); }
     if (v === 1) { nums(380, 140, 0.62); big(ctx, 'RUTINA DE', 960, 220, 90, GOLD); big(ctx, 'NAVY SEAL', 960, 370, 110); big(ctx, '¿LA AGUANTAS?', 960, 540, 80, GOLD, 0.03); }
     if (v === 2) { ctx.save(); ctx.translate(-265, -54); ctx.scale(0.62, 0.62); UI.quiz(ctx, 10, { a: 'MENOS DE 5', b: '5 O MÁS', t0: 0, y: 700,
         iconA: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
