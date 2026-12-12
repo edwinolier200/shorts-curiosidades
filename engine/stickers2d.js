@@ -5,7 +5,8 @@
 //   ST.sticker(ctx, 540, 900, 300, SK.save);                       // bookmark "guárdalo"
 //   ST.sticker(ctx, 540, 900, 300, (c, s) => SK.glass(c, s, { c: '#F6E27A', a: 0.9 }, { t, level: 0.7 }));
 //   ST.sticker(ctx, 540, 900, 300, (c, s) => SK.stopwatch(c, s, { p: 0.4, label: '20' }));
-// Arts: glass, warn, cross, save, share, stairs, stopwatch, vest, bar, shoe, medal, flag, check, xmark.
+// Arts: glass, warn, cross, save, share, stairs, stopwatch, vest, bar, shoe, medal, flag, check, xmark; food kit (12-dic):
+// milk, nuts, fish, tea, kiwi, moon.
 // Added 2026-12-11 (MEJORAS paso 2c). Gradients through ST.lit / ST.radialLit so nothing is flat.
 import { lit, radialLit } from './style2d.js';
 import { font, rrect, TAU } from './motion.js';
@@ -101,3 +102,56 @@ export function check(c, s) { c.fillStyle = radialLit(c, '#3BE37A', 0, 0, s * 0.
   c.strokeStyle = '#fff'; c.lineWidth = s * 0.1; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-s * 0.2, 0); c.lineTo(-s * 0.05, s * 0.15); c.lineTo(s * 0.22, -s * 0.15); c.stroke(); }
 export function xmark(c, s) { c.fillStyle = radialLit(c, '#FF5A66', 0, 0, s * 0.42); c.beginPath(); c.arc(0, 0, s * 0.42, 0, TAU); c.fill();
   c.strokeStyle = '#fff'; c.lineWidth = s * 0.1; c.lineCap = 'round'; c.beginPath(); c.moveTo(-s * 0.17, -s * 0.17); c.lineTo(s * 0.17, s * 0.17); c.moveTo(s * 0.17, -s * 0.17); c.lineTo(-s * 0.17, s * 0.17); c.stroke(); }
+
+// ---- food kit (2026-12-12, 028 "5 alimentos para dormir"): milk, nuts, fish, tea, kiwi, moon. Creamy whites (never #FFF:
+// QA counts pure white as blown out).
+// glass of warm milk with a wisp of steam (t moves the steam)
+export function milk(c, s, { t = 0 } = {}) {
+  glass(c, s, { c: '#F4EEDC', a: 1 }, { level: 0.78, t: 0 });
+  c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = s * 0.03; c.lineCap = 'round';
+  for (let i = -1; i <= 1; i++) { c.beginPath(); const x0 = i * s * 0.1, y0 = -s * 0.44;
+    for (let j = 0; j <= 10; j++) { const yy = y0 - j * s * 0.025, xx = x0 + Math.sin(j * 0.8 + t * 3 + i) * s * 0.03; j ? c.lineTo(xx, yy) : c.moveTo(xx, yy); } c.stroke(); }
+}
+// a small pile: two almonds + a walnut
+export function nuts(c, s) {
+  const almond = (x, y, r) => { c.save(); c.translate(x, y); c.rotate(r); c.fillStyle = lit(c, '#B9773E', 0, -s * 0.18, 0, s * 0.18);
+    c.beginPath(); c.moveTo(0, -s * 0.2); c.quadraticCurveTo(s * 0.14, -s * 0.02, 0, s * 0.18); c.quadraticCurveTo(-s * 0.14, -s * 0.02, 0, -s * 0.2); c.fill();
+    c.strokeStyle = 'rgba(80,40,10,0.35)'; c.lineWidth = s * 0.012; for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(i * s * 0.03, -s * 0.12); c.lineTo(i * s * 0.035, s * 0.1); c.stroke(); } c.restore(); };
+  almond(-s * 0.2, s * 0.06, -0.5); almond(s * 0.22, s * 0.1, 0.6);
+  c.fillStyle = radialLit(c, '#A8743F', 0, -s * 0.06, s * 0.22); c.beginPath(); c.ellipse(0, -s * 0.06, s * 0.22, s * 0.2, 0, 0, TAU); c.fill();
+  c.strokeStyle = 'rgba(70,35,10,0.5)'; c.lineWidth = s * 0.018; c.beginPath(); c.moveTo(0, -s * 0.26); c.lineTo(0, s * 0.14); c.stroke();
+  for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * s * 0.04, -s * 0.18); c.quadraticCurveTo(d * s * 0.2, -s * 0.12, d * s * 0.06, -s * 0.04); c.quadraticCurveTo(d * s * 0.2, s * 0.02, d * s * 0.05, s * 0.08); c.stroke(); }
+}
+// a sardine-like oily fish (generic), facing right
+export function fish(c, s, { col = '#5B86B8' } = {}) {
+  c.fillStyle = lit(c, col, 0, -s * 0.16, 0, s * 0.16, { k: 0.9 });
+  c.beginPath(); c.moveTo(s * 0.42, 0); c.quadraticCurveTo(s * 0.2, -s * 0.2, -s * 0.22, -s * 0.06); c.lineTo(-s * 0.42, -s * 0.18); c.lineTo(-s * 0.36, 0); c.lineTo(-s * 0.42, s * 0.18); c.lineTo(-s * 0.22, s * 0.06); c.quadraticCurveTo(s * 0.2, s * 0.2, s * 0.42, 0); c.fill();
+  c.fillStyle = 'rgba(235,242,250,0.85)'; c.beginPath(); c.moveTo(s * 0.36, s * 0.04); c.quadraticCurveTo(s * 0.1, s * 0.16, -s * 0.2, s * 0.05); c.quadraticCurveTo(s * 0.1, s * 0.08, s * 0.36, s * 0.04); c.fill();
+  c.fillStyle = '#F4EEDC'; c.beginPath(); c.arc(s * 0.27, -s * 0.03, s * 0.045, 0, TAU); c.fill(); c.fillStyle = INK; c.beginPath(); c.arc(s * 0.28, -s * 0.03, s * 0.022, 0, TAU); c.fill();
+  c.strokeStyle = 'rgba(20,30,60,0.35)'; c.lineWidth = s * 0.015; c.beginPath(); c.arc(s * 0.16, 0, s * 0.1, -1, 1); c.stroke();
+}
+// a mug of chamomile with a small flower and steam
+export function tea(c, s, { t = 0, col = '#3BA7F5' } = {}) {
+  c.fillStyle = lit(c, col, -s * 0.3, -s * 0.2, s * 0.3, s * 0.3); rrect(c, -s * 0.28, -s * 0.18, s * 0.5, s * 0.5, s * 0.1); c.fill();
+  c.strokeStyle = col; c.lineWidth = s * 0.06; c.beginPath(); c.arc(s * 0.24, s * 0.06, s * 0.1, -1.4, 1.4); c.stroke();
+  c.fillStyle = '#D9A43A'; c.beginPath(); c.ellipse(-s * 0.03, -s * 0.16, s * 0.23, s * 0.05, 0, 0, TAU); c.fill();
+  c.save(); c.translate(-s * 0.03, s * 0.08); for (let i = 0; i < 8; i++) { c.rotate(TAU / 8); c.fillStyle = '#F4EEDC'; c.beginPath(); c.ellipse(0, -s * 0.07, s * 0.03, s * 0.055, 0, 0, TAU); c.fill(); }
+  c.fillStyle = '#FFC94A'; c.beginPath(); c.arc(0, 0, s * 0.04, 0, TAU); c.fill(); c.restore();
+  c.strokeStyle = 'rgba(255,255,255,0.7)'; c.lineWidth = s * 0.025; c.lineCap = 'round';
+  for (let i = 0; i < 2; i++) { c.beginPath(); for (let j = 0; j <= 8; j++) { const yy = -s * 0.24 - j * s * 0.025, xx = -s * 0.1 + i * s * 0.14 + Math.sin(j * 0.9 + t * 3 + i * 2) * s * 0.025; j ? c.lineTo(xx, yy) : c.moveTo(xx, yy); } c.stroke(); }
+}
+// kiwi cut in half (green flesh, cream core, black seeds, fuzzy brown skin)
+export function kiwi(c, s) {
+  c.fillStyle = radialLit(c, '#8A6236', 0, 0, s * 0.44); c.beginPath(); c.ellipse(0, 0, s * 0.44, s * 0.4, 0, 0, TAU); c.fill();
+  c.fillStyle = radialLit(c, '#7CC243', 0, 0, s * 0.39, { k: 0.6 }); c.beginPath(); c.ellipse(0, 0, s * 0.39, s * 0.355, 0, 0, TAU); c.fill();
+  c.strokeStyle = 'rgba(220,245,180,0.35)'; c.lineWidth = s * 0.012; for (let i = 0; i < 24; i++) { const a = (i / 24) * TAU; c.beginPath(); c.moveTo(Math.cos(a) * s * 0.12, Math.sin(a) * s * 0.11); c.lineTo(Math.cos(a) * s * 0.35, Math.sin(a) * s * 0.32); c.stroke(); }
+  c.fillStyle = INK; for (let i = 0; i < 22; i++) { const a = (i / 22) * TAU, r = s * (0.15 + 0.03 * (i % 2)); c.save(); c.translate(Math.cos(a) * r, Math.sin(a) * r * 0.92); c.rotate(a); c.beginPath(); c.ellipse(0, 0, s * 0.022, s * 0.011, 0, 0, TAU); c.fill(); c.restore(); }
+  c.fillStyle = radialLit(c, '#F1EBC8', 0, 0, s * 0.11); c.beginPath(); c.ellipse(0, 0, s * 0.11, s * 0.09, 0, 0, TAU); c.fill();
+}
+// crescent moon with two stars
+export function moon(c, s) {
+  c.save(); c.fillStyle = radialLit(c, '#FFD36B', -s * 0.05, 0, s * 0.36); c.beginPath(); c.arc(0, 0, s * 0.36, 0, TAU); c.fill();
+  c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.arc(s * 0.18, -s * 0.12, s * 0.3, 0, TAU); c.fill(); c.restore();
+  const star = (x, y, r) => { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.fill(); };
+  c.fillStyle = '#FFE9A8'; star(s * 0.3, -s * 0.3, s * 0.08); star(s * 0.36, s * 0.08, s * 0.05);
+}

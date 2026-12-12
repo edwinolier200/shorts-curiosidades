@@ -53,7 +53,16 @@ function _tinted(src, color) {
   x.globalCompositeOperation = 'source-in'; x.fillStyle = color; x.fillRect(0, 0, TINT.width, TINT.height); x.globalCompositeOperation = 'source-over';
   return TINT;
 }
-export function sticker(ctx, x, y, size, draw, { outline = 9, border = 16, ink = '#14121C', paper = '#FFFFFF', shadow = 0.35, rot = 0, k = 1 } = {}) {
+// Secondary animation (2026-12-12, MEJORAS paso 4): pop = seconds since the sticker appeared → squash & stretch on landing
+// (wide-short, then tall-thin, settling in ~0.6 s); breathe = the clock t → a slow idle breath. Both scale from the bottom
+// edge of the art box, so the sticker stays "standing" on its base.
+export function squash(pop = null, breathe = null) {
+  let sx = 1, sy = 1;
+  if (pop != null && pop >= 0 && pop < 1.2) { const d = 0.22 * Math.exp(-6 * pop) * Math.cos(16 * pop); sx += d; sy -= d; }
+  if (breathe != null) { const b = Math.sin(breathe * 2.4); sy += 0.022 * b; sx -= 0.011 * b; }
+  return [sx, sy];
+}
+export function sticker(ctx, x, y, size, draw, { outline = 9, border = 16, ink = '#14121C', paper = '#FFFFFF', shadow = 0.35, rot = 0, k = 1, pop = null, breathe = null } = {}) {
   if (k <= 0.001) return;
   const pad = outline + border + 12, S = Math.ceil(size * 1.3 + pad * 2);
   if (!ART || ART.width < S) ART = _cv(S, S);
@@ -61,6 +70,7 @@ export function sticker(ctx, x, y, size, draw, { outline = 9, border = 16, ink =
   a.save(); a.translate(ART.width / 2, ART.width / 2); draw(a, size); a.restore();
   const o = -ART.width / 2;
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k); ctx.globalAlpha *= Math.min(1, k * 1.4);
+  if (pop != null || breathe != null) { const [sx, sy] = squash(pop, breathe), b = size * 0.5; ctx.translate(0, b); ctx.scale(sx, sy); ctx.translate(0, -b); }
   const ring = (img, r, n = 20) => { for (let i = 0; i < n; i++) { const an = (i / n) * 6.283; ctx.drawImage(img, o + Math.cos(an) * r, o + Math.sin(an) * r); } };
   if (shadow > 0) { ctx.save(); ctx.globalAlpha *= shadow; ring(_tinted(ART, '#000'), outline + border, 12); ctx.restore(); ctx.save(); ctx.translate(10, 16); ctx.globalAlpha *= shadow; ring(_tinted(ART, '#000'), outline + border, 12); ctx.restore(); }
   ring(_tinted(ART, paper), outline + border);

@@ -1,0 +1,743 @@
+{
+ "duration": 52.862,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 3.022,
+   "text": "Cinco alimentos para dormir mejor. ¿Cuántos comes?",
+   "words": [
+    {
+     "w": "Cinco",
+     "t": 0.25
+    },
+    {
+     "w": "alimentos",
+     "t": 0.51
+    },
+    {
+     "w": "para",
+     "t": 0.85
+    },
+    {
+     "w": "dormir",
+     "t": 1.21
+    },
+    {
+     "w": "mejor.",
+     "t": 1.45
+    },
+    {
+     "w": "¿Cuántos",
+     "t": 2.17
+    },
+    {
+     "w": "comes?",
+     "t": 2.53
+    }
+   ],
+   "heard": " 5  alimentos  para  dormir  mejor.  ¿Cuántos  comes?",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 3.142,
+   "end": 5.338,
+   "text": "Y el número uno te va a sorprender.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 3.142
+    },
+    {
+     "w": "el",
+     "t": 3.282
+    },
+    {
+     "w": "número",
+     "t": 3.382
+    },
+    {
+     "w": "uno",
+     "t": 3.642
+    },
+    {
+     "w": "te",
+     "t": 3.982
+    },
+    {
+     "w": "va",
+     "t": 4.302
+    },
+    {
+     "w": "a",
+     "t": 4.542
+    },
+    {
+     "w": "sorprender.",
+     "t": 4.602
+    }
+   ],
+   "heard": " y  el  numero  uno  te  va  a  sorprender.",
+   "match": 0.88
+  },
+  {
+   "i": 3,
+   "start": 5.458,
+   "end": 8.001,
+   "text": "Número cinco: un vaso de leche tibia.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 5.458
+    },
+    {
+     "w": "cinco:",
+     "t": 5.838
+    },
+    {
+     "w": "un",
+     "t": 6.378
+    },
+    {
+     "w": "vaso",
+     "t": 6.678
+    },
+    {
+     "w": "de",
+     "t": 7.058
+    },
+    {
+     "w": "leche",
+     "t": 7.138
+    },
+    {
+     "w": "tibia.",
+     "t": 7.378
+    }
+   ],
+   "heard": " Número  5.  Un  vaso  de  leche  tibia.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 8.121,
+   "end": 10.313,
+   "text": "Trae triptófano y algo de melatonina.",
+   "words": [
+    {
+     "w": "Trae",
+     "t": 8.121
+    },
+    {
+     "w": "triptófano",
+     "t": 8.341
+    },
+    {
+     "w": "y",
+     "t": 8.941
+    },
+    {
+     "w": "algo",
+     "t": 9.221
+    },
+    {
+     "w": "de",
+     "t": 9.421
+    },
+    {
+     "w": "melatonina.",
+     "t": 9.561
+    }
+   ],
+   "heard": " trae  triptófano  y  algo  de  melatonina.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 10.433,
+   "end": 13.534,
+   "text": "Número cuatro: un puñado de nueces o almendras.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 10.433
+    },
+    {
+     "w": "cuatro:",
+     "t": 10.833
+    },
+    {
+     "w": "un",
+     "t": 11.113
+    },
+    {
+     "w": "puñado",
+     "t": 11.673
+    },
+    {
+     "w": "de",
+     "t": 12.033
+    },
+    {
+     "w": "nueces",
+     "t": 12.153
+    },
+    {
+     "w": "o",
+     "t": 12.533
+    },
+    {
+     "w": "almendras.",
+     "t": 12.773
+    }
+   ],
+   "heard": " Número  4  Un  puñado  de  nueces  o  almendras",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 13.654,
+   "end": 17.171,
+   "text": "Número tres: pescado azul, como sardina o salmón.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 13.654
+    },
+    {
+     "w": "tres:",
+     "t": 14.034
+    },
+    {
+     "w": "pescado",
+     "t": 14.634
+    },
+    {
+     "w": "azul,",
+     "t": 15.074
+    },
+    {
+     "w": "como",
+     "t": 15.694
+    },
+    {
+     "w": "sardina",
+     "t": 15.814
+    },
+    {
+     "w": "o",
+     "t": 16.334
+    },
+    {
+     "w": "salmón.",
+     "t": 16.574
+    }
+   ],
+   "heard": " Número  3.  Pescado  azul,  como  sardina  o  salmón.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 17.291,
+   "end": 20.105,
+   "text": "Comerlo tres veces por semana mejoró el sueño.",
+   "words": [
+    {
+     "w": "Comerlo",
+     "t": 17.291
+    },
+    {
+     "w": "tres",
+     "t": 17.671
+    },
+    {
+     "w": "veces",
+     "t": 17.931
+    },
+    {
+     "w": "por",
+     "t": 18.231
+    },
+    {
+     "w": "semana",
+     "t": 18.451
+    },
+    {
+     "w": "mejoró",
+     "t": 18.771
+    },
+    {
+     "w": "el",
+     "t": 19.471
+    },
+    {
+     "w": "sueño.",
+     "t": 19.571
+    }
+   ],
+   "heard": " Comerlo  3  veces  por  semana  mejoró  el  sueño.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 20.225,
+   "end": 22.954,
+   "text": "Número dos: una aromática de manzanilla.",
+   "words": [
+    {
+     "w": "Número",
+     "t": 20.225
+    },
+    {
+     "w": "dos:",
+     "t": 20.645
+    },
+    {
+     "w": "una",
+     "t": 20.885
+    },
+    {
+     "w": "aromática",
+     "t": 21.425
+    },
+    {
+     "w": "de",
+     "t": 22.045
+    },
+    {
+     "w": "manzanilla.",
+     "t": 22.185
+    }
+   ],
+   "heard": " Número  2  Una  aromática  de  manzanilla",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 23.074,
+   "end": 25.876,
+   "text": "En diez estudios, redujo los despertares nocturnos.",
+   "words": [
+    {
+     "w": "En",
+     "t": 23.074
+    },
+    {
+     "w": "diez",
+     "t": 23.214
+    },
+    {
+     "w": "estudios,",
+     "t": 23.354
+    },
+    {
+     "w": "redujo",
+     "t": 24.054
+    },
+    {
+     "w": "los",
+     "t": 24.474
+    },
+    {
+     "w": "despertares",
+     "t": 24.574
+    },
+    {
+     "w": "nocturnos.",
+     "t": 25.154
+    }
+   ],
+   "heard": " En  10  estudios,  redujo  los  despertares  nocturnos.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 25.996,
+   "end": 28.195,
+   "text": "Y el número uno... ¡el kiwi!",
+   "words": [
+    {
+     "w": "Y",
+     "t": 25.996
+    },
+    {
+     "w": "el",
+     "t": 26.176
+    },
+    {
+     "w": "número",
+     "t": 26.316
+    },
+    {
+     "w": "uno...",
+     "t": 26.556
+    },
+    {
+     "w": "¡el",
+     "t": 27.356
+    },
+    {
+     "w": "kiwi!",
+     "t": 27.496
+    }
+   ],
+   "heard": " Y  el  número  uno,  el  Kiwi!",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 28.315,
+   "end": 30.504,
+   "text": "Dos kiwis, una hora antes de dormir.",
+   "words": [
+    {
+     "w": "Dos",
+     "t": 28.315
+    },
+    {
+     "w": "kiwis,",
+     "t": 28.555
+    },
+    {
+     "w": "una",
+     "t": 29.035
+    },
+    {
+     "w": "hora",
+     "t": 29.335
+    },
+    {
+     "w": "antes",
+     "t": 29.575
+    },
+    {
+     "w": "de",
+     "t": 29.835
+    },
+    {
+     "w": "dormir.",
+     "t": 29.975
+    }
+   ],
+   "heard": " dos  kiwis  una  hora  antes  de  dormir",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 30.624,
+   "end": 33.811,
+   "text": "Al mes, se dormían treinta y cinco por ciento más rápido.",
+   "words": [
+    {
+     "w": "Al",
+     "t": 30.624
+    },
+    {
+     "w": "mes,",
+     "t": 30.764
+    },
+    {
+     "w": "se",
+     "t": 30.984
+    },
+    {
+     "w": "dormían",
+     "t": 31.304
+    },
+    {
+     "w": "treinta",
+     "t": 31.824
+    },
+    {
+     "w": "y",
+     "t": 31.864
+    },
+    {
+     "w": "cinco",
+     "t": 31.904
+    },
+    {
+     "w": "por",
+     "t": 32.104
+    },
+    {
+     "w": "ciento",
+     "t": 32.384
+    },
+    {
+     "w": "más",
+     "t": 32.664
+    },
+    {
+     "w": "rápido.",
+     "t": 33.164
+    }
+   ],
+   "heard": " al  mes  se  dormía  entre  35 %  más  rápido.",
+   "match": 0.73
+  },
+  {
+   "i": 13,
+   "start": 33.931,
+   "end": 36.767,
+   "text": "Ojo: fue un estudio pequeño, no es magia.",
+   "words": [
+    {
+     "w": "Ojo:",
+     "t": 33.931
+    },
+    {
+     "w": "fue",
+     "t": 34.511
+    },
+    {
+     "w": "un",
+     "t": 34.631
+    },
+    {
+     "w": "estudio",
+     "t": 34.791
+    },
+    {
+     "w": "pequeño,",
+     "t": 35.111
+    },
+    {
+     "w": "no",
+     "t": 35.951
+    },
+    {
+     "w": "es",
+     "t": 36.131
+    },
+    {
+     "w": "magia.",
+     "t": 36.251
+    }
+   ],
+   "heard": " Ojo,  fue  un  estudio  pequeño,  no  es  magia.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 36.887,
+   "end": 39.268,
+   "text": "Esto no reemplaza la consulta con tu médico.",
+   "words": [
+    {
+     "w": "Esto",
+     "t": 36.887
+    },
+    {
+     "w": "no",
+     "t": 37.147
+    },
+    {
+     "w": "reemplaza",
+     "t": 37.407
+    },
+    {
+     "w": "la",
+     "t": 37.967
+    },
+    {
+     "w": "consulta",
+     "t": 38.067
+    },
+    {
+     "w": "con",
+     "t": 38.507
+    },
+    {
+     "w": "tu",
+     "t": 38.627
+    },
+    {
+     "w": "médico.",
+     "t": 38.707
+    }
+   ],
+   "heard": " Esto  no  reemplaza  la  consulta  con  tu  médico.",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 39.388,
+   "end": 41.801,
+   "text": "Reto: ¿cuántos de los cinco comes tú?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 39.388
+    },
+    {
+     "w": "¿cuántos",
+     "t": 40.088
+    },
+    {
+     "w": "de",
+     "t": 40.488
+    },
+    {
+     "w": "los",
+     "t": 40.568
+    },
+    {
+     "w": "cinco",
+     "t": 40.688
+    },
+    {
+     "w": "comes",
+     "t": 40.988
+    },
+    {
+     "w": "tú?",
+     "t": 41.368
+    }
+   ],
+   "heard": " ¡Reto!  ¿Cuántos  de  los  cinco  comes  tú?",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 41.921,
+   "end": 45.427,
+   "text": "A: dos o menos. B: tres o más.",
+   "words": [
+    {
+     "w": "A:",
+     "t": 41.921
+    },
+    {
+     "w": "dos",
+     "t": 42.581
+    },
+    {
+     "w": "o",
+     "t": 42.721
+    },
+    {
+     "w": "menos.",
+     "t": 43.081
+    },
+    {
+     "w": "B:",
+     "t": 43.621
+    },
+    {
+     "w": "tres",
+     "t": 44.421
+    },
+    {
+     "w": "o",
+     "t": 44.721
+    },
+    {
+     "w": "más.",
+     "t": 44.981
+    }
+   ],
+   "heard": " A.  Dos  o  menos,  B.  Tres  o  más.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 45.547,
+   "end": 46.911,
+   "text": "Guárdalo para esta noche.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 45.547
+    },
+    {
+     "w": "para",
+     "t": 45.967
+    },
+    {
+     "w": "esta",
+     "t": 46.187
+    },
+    {
+     "w": "noche.",
+     "t": 46.387
+    }
+   ],
+   "heard": " ¡Guárdalo  para  esta  noche!",
+   "match": 1.0
+  },
+  {
+   "i": 18,
+   "start": 47.031,
+   "end": 49.307,
+   "text": "Y mándaselo a quien nunca puede dormir.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 47.031
+    },
+    {
+     "w": "mándaselo",
+     "t": 47.131
+    },
+    {
+     "w": "a",
+     "t": 47.591
+    },
+    {
+     "w": "quien",
+     "t": 47.771
+    },
+    {
+     "w": "nunca",
+     "t": 47.891
+    },
+    {
+     "w": "puede",
+     "t": 48.311
+    },
+    {
+     "w": "dormir.",
+     "t": 48.671
+    }
+   ],
+   "heard": " y  mandaselo  a  quien  nunca  puede  dormir.",
+   "match": 0.86
+  },
+  {
+   "i": 19,
+   "start": 49.427,
+   "end": 52.042,
+   "text": "El próximo sábado: polémicas de artistas.",
+   "words": [
+    {
+     "w": "El",
+     "t": 49.427
+    },
+    {
+     "w": "próximo",
+     "t": 49.587
+    },
+    {
+     "w": "sábado:",
+     "t": 49.907
+    },
+    {
+     "w": "polémicas",
+     "t": 50.707
+    },
+    {
+     "w": "de",
+     "t": 51.247
+    },
+    {
+     "w": "artistas.",
+     "t": 51.367
+    }
+   ],
+   "heard": " El  próximo  sábado,  Polémicas  de  Artistas.",
+   "match": 1.0
+  }
+ ]
+}
