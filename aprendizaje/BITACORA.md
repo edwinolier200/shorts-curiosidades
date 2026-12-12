@@ -116,3 +116,4 @@
 - Voz Antonio (la última posible: 18 → 4 créditos). 20 frases daban 58,7 s → se quitó "Tienen magnesio y melatonina" (queda en pantalla) y tempo 1,2× → 53,7 s. Whisper medium oyó bien las 19 frases a la primera.
 - Fallos vistos en la hoja de contacto y corregidos antes del render: la luna salía como un aro (evenodd) → se recorta con destination-out; huecos vacíos antes del pescado y del kiwi → pescado antes y un "?" que tiembla hasta la revelación; la barra de alimentos enseñaba el kiwi antes de revelarlo (spoiler) → "?" hasta T.kiwi.
 - Desde mañana la voz es Piper davefx hasta que se renueven los créditos de vidIQ el 24-dic.
+- QA: 12/12 al primer render (antes, 027: 11/12). Imagen del rebote: aprendizaje/antes_despues_028_rebote.png. Render ≈ 18 min.
