@@ -122,3 +122,4 @@
 - Pedido: "el personaje se ve muy mal editado … quiero un personaje que parezca más humano".
 - Mejora: engine/human2d.js, un personaje nuevo con esqueleto real (huesos de largo fijo, ≈ 6,5 cabezas de alto), cinemática directa y IK de 2 huesos (manos en la barra o en el suelo, pies en el suelo), músculos (deltoides, bíceps, cuádriceps, gemelos, glúteo, pecho), cabeza de perfil con oreja, ojo, ceja, nariz y pelo, manos y tenis, brazo y pierna de atrás más oscuros, y una postura de pie relajada y algo asimétrica. Misma API que athlete2d.athlete (poses stand, squat, pushup, pullup, run). La dominada ahora tiene una barra de pared vista de lado (antes parecía una cruz).
 - Se re-renderizó 027 con la misma voz; también las miniaturas A/B/C. Imagen antes/después: aprendizaje/antes_despues_027_personaje_humano.png.
+- QA del re-render: 11/12 (igual que antes; solo el falso aviso de pronunciación "coma"/"divídelo", misma voz).

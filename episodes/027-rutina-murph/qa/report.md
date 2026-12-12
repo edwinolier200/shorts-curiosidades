@@ -1,4 +1,4 @@
-# QA · 027-rutina-murph · 2026-12-11
+# QA · 027-rutina-murph · 2026-12-12
 
 Resultado: **11/12**
 
@@ -18,7 +18,7 @@ Resultado: **11/12**
 ```
 {
  "slug": "027-rutina-murph",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "duration": 54.6,
  "mean_light": 96.6,
  "worst_blown_pct": 3.6,
