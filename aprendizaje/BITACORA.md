@@ -117,3 +117,8 @@
 - Fallos vistos en la hoja de contacto y corregidos antes del render: la luna salía como un aro (evenodd) → se recorta con destination-out; huecos vacíos antes del pescado y del kiwi → pescado antes y un "?" que tiembla hasta la revelación; la barra de alimentos enseñaba el kiwi antes de revelarlo (spoiler) → "?" hasta T.kiwi.
 - Desde mañana la voz es Piper davefx hasta que se renueven los créditos de vidIQ el 24-dic.
 - QA: 12/12 al primer render (antes, 027: 11/12). Imagen del rebote: aprendizaje/antes_despues_028_rebote.png. Render ≈ 18 min.
+
+## 2026-12-12 · 027-rutina-murph (rehecho) · pedido del usuario
+- Pedido: "el personaje se ve muy mal editado … quiero un personaje que parezca más humano".
+- Mejora: engine/human2d.js, un personaje nuevo con esqueleto real (huesos de largo fijo, ≈ 6,5 cabezas de alto), cinemática directa y IK de 2 huesos (manos en la barra o en el suelo, pies en el suelo), músculos (deltoides, bíceps, cuádriceps, gemelos, glúteo, pecho), cabeza de perfil con oreja, ojo, ceja, nariz y pelo, manos y tenis, brazo y pierna de atrás más oscuros, y una postura de pie relajada y algo asimétrica. Misma API que athlete2d.athlete (poses stand, squat, pushup, pullup, run). La dominada ahora tiene una barra de pared vista de lado (antes parecía una cruz).
+- Se re-renderizó 027 con la misma voz; también las miniaturas A/B/C. Imagen antes/después: aprendizaje/antes_despues_027_personaje_humano.png.

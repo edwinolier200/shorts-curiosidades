@@ -1,5 +1,6 @@
 import * as M from './lib/motion.js';
 import * as A from './lib/athlete2d.js';
+import * as HU from './lib/human2d.js';
 import * as UI from './lib/ui.js';
 import * as ST from './lib/style2d.js';
 import * as SK from './lib/stickers2d.js';
@@ -26,7 +27,7 @@ function bg(ctx, t, col = '#E8492E') {
 }
 // the athlete as a sticker (white die-cut border around the whole figure)
 function guy(ctx, x, y, size, k, o = {}, rot = 0) {
-  ST.sticker(ctx, x, y, size, (c, s) => A.athlete(c, 0, s * 0.42, s * 0.82, { shadow: false, ...o }), { k, rot, outline: 8, border: 14, shadow: 0.3 });
+  ST.sticker(ctx, x, y, size, (c, s) => HU.human(c, 0, s * 0.42, s * 0.82, { shadow: false, ...o }), { k, rot, outline: 8, border: 14, shadow: 0.3 });
 }
 // a routine row: icon sticker + big number + label on a cream card
 function row(ctx, t, y, k, big, label, art, active) {
@@ -40,7 +41,7 @@ function row(ctx, t, y, k, big, label, art, active) {
   });
 }
 // a mini athlete inside a row icon
-const mini = (pose, t, o = {}) => (c, s) => A.athlete(c, 0, s * 0.42, s * 0.82, { pose, p: rep(t, 1.2), shadow: false, ...o });
+const mini = (pose, t, o = {}) => (c, s) => HU.human(c, 0, s * 0.42, s * 0.82, { pose, p: rep(t, 1.2), shadow: false, ...o });
 // name plate (no portrait: we never draw real people)
 const plate = (c, s) => { c.fillStyle = ST.lit(c, '#C9D2E0', 0, -s * 0.3, 0, s * 0.3); rrect(c, -s * 0.46, -s * 0.26, s * 0.92, s * 0.52, s * 0.12); c.fill();
   c.fillStyle = '#5E687A'; c.beginPath(); c.arc(-s * 0.36, -s * 0.15, s * 0.04, 0, M.TAU); c.fill();
@@ -57,7 +58,7 @@ M.film({ fonts: [font(100, 900, 'Heavy'), font(100, 800, 'UI'), font(100, 400, '
   if (P) {
     bg(ctx, tt, ['#E8492E', '#2E7BE8', '#4B3CC9'][v]);
     if (v === 0) { big(ctx, '¿AGUANTAS', 540, 300, 170, GOLD); big(ctx, 'EL RETO MURPH?', 540, 490, 140);
-      guy(ctx, 560, 600, 1000, 1, { pose: 'pushup', p: 0.5, effort: 1, face: 'strain', vest: true }, -0.03);
+      guy(ctx, 560, 600, 1000, 1, { pose: 'pushup', p: 0.22, effort: 1, face: 'strain', vest: true }, -0.03);
       
       card(ctx, '100 DOMINADAS', 540, 1270, 70, 1, '#FFFFFF', INK, -0.03);
       card(ctx, '200 FLEXIONES', 540, 1410, 70, 1, GOLD, INK, 0.02);
@@ -67,18 +68,18 @@ M.film({ fonts: [font(100, 900, 'Heavy'), font(100, 800, 'UI'), font(100, 400, '
       nums(540, 680, 1.05); big(ctx, '¿LA AGUANTAS?', 540, 1620, 130, GOLD, 0.03); }
     if (v === 2) { big(ctx, '¿CUÁNTAS', 540, 320, 160, GOLD); big(ctx, 'DOMINADAS HACES?', 540, 500, 110);
       UI.quiz(ctx, 10, { a: 'MENOS DE 5', b: '5 O MÁS', t0: 0, y: 1000,
-        iconA: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
-        iconB: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.5, effort: 0.2, shadow: false }) });
+        iconA: (c, s) => HU.human(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
+        iconB: (c, s) => HU.human(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.5, effort: 0.2, shadow: false }) });
       big(ctx, 'A O B', 540, 1580, 150, GOLD, 0.03); }
   } else {
     ctx.save(); ctx.scale(W / 1280, H / 720); bg(ctx, tt, ['#E8492E', '#2E7BE8', '#4B3CC9'][v]);
     if (v === 0) { big(ctx, '¿AGUANTAS', 440, 190, 130, GOLD); big(ctx, 'EL RETO MURPH?', 440, 360, 110); card(ctx, 'NAVY SEAL', 440, 560, 64, 1, RED, '#fff', 0.04);
-      guy(ctx, 960, 180, 640, 1, { pose: 'pushup', p: 0.5, effort: 1, face: 'strain', vest: true }, -0.03);
+      guy(ctx, 960, 180, 640, 1, { pose: 'pushup', p: 0.22, effort: 1, face: 'strain', vest: true }, -0.03);
       card(ctx, '100 · 200 · 300', 1000, 625, 60, 1, GOLD, INK, 0.02); }
     if (v === 1) { nums(380, 140, 0.62); big(ctx, 'RUTINA DE', 960, 220, 90, GOLD); big(ctx, 'NAVY SEAL', 960, 370, 110); big(ctx, '¿LA AGUANTAS?', 960, 540, 80, GOLD, 0.03); }
     if (v === 2) { ctx.save(); ctx.translate(-265, -54); ctx.scale(0.62, 0.62); UI.quiz(ctx, 10, { a: 'MENOS DE 5', b: '5 O MÁS', t0: 0, y: 700,
-        iconA: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
-        iconB: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.5, effort: 0.2, shadow: false }) }); ctx.restore();
+        iconA: (c, s) => HU.human(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
+        iconB: (c, s) => HU.human(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.5, effort: 0.2, shadow: false }) }); ctx.restore();
       big(ctx, '¿CUÁNTAS', 960, 220, 100, GOLD); big(ctx, 'DOMINADAS?', 960, 370, 100); big(ctx, 'A O B', 960, 530, 100, GOLD, 0.03); }
     ctx.restore();
   }

@@ -7,6 +7,7 @@
 // medal, flag, check, xmark) and athlete2d pose 'run' + { vest, shadow } — the athlete is now a sticker too.
 import * as M from './lib/motion.js';
 import * as A from './lib/athlete2d.js';
+import * as HU from './lib/human2d.js';
 import * as UI from './lib/ui.js';
 import * as ST from './lib/style2d.js';
 import * as SK from './lib/stickers2d.js';
@@ -69,7 +70,7 @@ function bg(ctx, t, col = '#E8492E') {
 }
 // the athlete as a sticker (white die-cut border around the whole figure)
 function guy(ctx, x, y, size, k, o = {}, rot = 0) {
-  ST.sticker(ctx, x, y, size, (c, s) => A.athlete(c, 0, s * 0.42, s * 0.82, { shadow: false, ...o }), { k, rot, outline: 8, border: 14, shadow: 0.3 });
+  ST.sticker(ctx, x, y, size, (c, s) => HU.human(c, 0, s * 0.42, s * 0.82, { shadow: false, ...o }), { k, rot, outline: 8, border: 14, shadow: 0.3 });
 }
 // a routine row: icon sticker + big number + label on a cream card
 function row(ctx, t, y, k, big, label, art, active) {
@@ -83,7 +84,7 @@ function row(ctx, t, y, k, big, label, art, active) {
   });
 }
 // a mini athlete inside a row icon
-const mini = (pose, t, o = {}) => (c, s) => A.athlete(c, 0, s * 0.42, s * 0.82, { pose, p: rep(t, 1.2), shadow: false, ...o });
+const mini = (pose, t, o = {}) => (c, s) => HU.human(c, 0, s * 0.42, s * 0.82, { pose, p: rep(t, 1.2), shadow: false, ...o });
 // name plate (no portrait: we never draw real people)
 const plate = (c, s) => { c.fillStyle = ST.lit(c, '#C9D2E0', 0, -s * 0.3, 0, s * 0.3); rrect(c, -s * 0.46, -s * 0.26, s * 0.92, s * 0.52, s * 0.12); c.fill();
   c.fillStyle = '#5E687A'; c.beginPath(); c.arc(-s * 0.36, -s * 0.15, s * 0.04, 0, M.TAU); c.fill();
@@ -198,8 +199,8 @@ M.film({
       card(ctx, 'RETO', 540, 520, 90, show(t, T.reto - 0.1, S[18], SPRING.bouncy), RED, '#fff', -0.04);
       card(ctx, '¿CUÁNTAS DOMINADAS SEGUIDAS?', 540, 660, 50, show(t, T.cuantas - 0.1, S[18]), '#FFFFFF');
       UI.quiz(ctx, t, { a: 'MENOS DE 5', b: '5 O MÁS', t0: S[17], tA: T.qa, tB: T.qb, count: [T.qb + 0.6], tEnd: S[18], y: 1060,
-        iconA: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
-        iconB: (c, s) => A.athlete(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: rep(t, 1.4), effort: 0.2, shadow: false }) });
+        iconA: (c, s) => HU.human(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: 0.1, effort: 0.9, face: 'strain', shadow: false }),
+        iconB: (c, s) => HU.human(c, 0, s * 0.42, s * 0.8, { pose: 'pullup', p: rep(t, 1.4), effort: 0.2, shadow: false }) });
       if (t < S[17]) guy(ctx, 540, 1250, 560, show(t, S[16], S[17], SPRING.bouncy), { pose: 'pullup', p: rep(t, 1.2), effort: 0.5 });
     }
 
@@ -229,7 +230,7 @@ M.film({
 
     const kEnd = show(t, T.end - 1.4);
     if (kEnd > 0) { ctx.save(); ctx.globalAlpha = kEnd; ctx.fillStyle = 'rgba(10,18,44,0.92)'; ctx.fillRect(0, 0, W, H); ctx.restore();
-      pop(ctx, kEnd, 540, 900, () => { ST.sticker(ctx, 0, 260, 420, (c, s) => A.athlete(c, 0, s * 0.42, s * 0.82, { pose: 'stand', shadow: false }), { rot: -0.05 });
+      pop(ctx, kEnd, 540, 900, () => { ST.sticker(ctx, 0, 260, 420, (c, s) => HU.human(c, 0, s * 0.42, s * 0.82, { pose: 'stand', shadow: false }), { rot: -0.05 });
         ctx.font = font(96, 900, 'Heavy'); ctx.textAlign = 'center'; ctx.fillStyle = GOLD; ctx.fillText(UI.HANDLE, 0, -200);
         ctx.font = font(46, 900, 'Heavy'); ctx.fillStyle = '#fff'; ctx.fillText('¿AGUANTAS LA RUTINA DE…? · VIERNES', 0, -120);
         ctx.font = font(30, 800, 'UI'); ctx.globalAlpha *= 0.9; ctx.fillText('Si tienes una lesión o sientes dolor, para.', 0, 540); ctx.fillText('Esto no reemplaza la consulta con tu médico.', 0, 585); }); }
