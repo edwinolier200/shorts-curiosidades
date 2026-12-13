@@ -1,0 +1,20 @@
+{
+ "slug": "029-duermes-cinco-horas",
+ "date": "2026-12-13",
+ "duration": 46.0,
+ "mean_light": 75.3,
+ "worst_blown_pct": 3.9,
+ "worst_crushed_pct": 0.6,
+ "visual_changes_per_10s": 19.6,
+ "longest_still_s": 1.0,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 0.985,
+ "misheard_words": [
+  "enfermas"
+ ],
+ "voice_end_s": 44.22,
+ "tail_mean_db": -30.8,
+ "passed": 11,
+ "total": 12
+}
