@@ -1,0 +1,719 @@
+{
+ "duration": 45.311,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.828,
+   "text": "¿Solo duermes cinco horas? Mira esto.",
+   "words": [
+    {
+     "w": "¿Solo",
+     "t": 0.25
+    },
+    {
+     "w": "duermes",
+     "t": 0.45
+    },
+    {
+     "w": "cinco",
+     "t": 0.89
+    },
+    {
+     "w": "horas?",
+     "t": 1.09
+    },
+    {
+     "w": "Mira",
+     "t": 2.01
+    },
+    {
+     "w": "esto.",
+     "t": 2.27
+    }
+   ],
+   "heard": " Solo  duermas  5  horas.  Mira  esto.",
+   "match": 0.83
+  },
+  {
+   "i": 2,
+   "start": 3.128,
+   "end": 5.121,
+   "text": "Un adulto necesita siete horas o más.",
+   "words": [
+    {
+     "w": "Un",
+     "t": 3.128
+    },
+    {
+     "w": "adulto",
+     "t": 3.288
+    },
+    {
+     "w": "necesita",
+     "t": 3.668
+    },
+    {
+     "w": "siete",
+     "t": 3.988
+    },
+    {
+     "w": "horas",
+     "t": 4.288
+    },
+    {
+     "w": "o",
+     "t": 4.528
+    },
+    {
+     "w": "más.",
+     "t": 4.708
+    }
+   ],
+   "heard": " Un  adulto  necesita  7  horas  o  más.",
+   "match": 1.0
+  },
+  {
+   "i": 3,
+   "start": 5.421,
+   "end": 7.043,
+   "text": "Desde el primer día: más hambre.",
+   "words": [
+    {
+     "w": "Desde",
+     "t": 5.421
+    },
+    {
+     "w": "el",
+     "t": 5.601
+    },
+    {
+     "w": "primer",
+     "t": 5.741
+    },
+    {
+     "w": "día:",
+     "t": 5.981
+    },
+    {
+     "w": "más",
+     "t": 6.281
+    },
+    {
+     "w": "hambre.",
+     "t": 6.581
+    }
+   ],
+   "heard": " desde  el  primer  día  más  hambre.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 7.343,
+   "end": 8.902,
+   "text": "Sube la hormona que te pide comida.",
+   "words": [
+    {
+     "w": "Sube",
+     "t": 7.343
+    },
+    {
+     "w": "la",
+     "t": 7.583
+    },
+    {
+     "w": "hormona",
+     "t": 7.683
+    },
+    {
+     "w": "que",
+     "t": 7.963
+    },
+    {
+     "w": "te",
+     "t": 8.083
+    },
+    {
+     "w": "pide",
+     "t": 8.223
+    },
+    {
+     "w": "comida.",
+     "t": 8.423
+    }
+   ],
+   "heard": " Sube  la  hormona  que  te  pide  comida.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 9.202,
+   "end": 10.527,
+   "text": "Y la que te llena, disminuye.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 9.202
+    },
+    {
+     "w": "la",
+     "t": 9.282
+    },
+    {
+     "w": "que",
+     "t": 9.362
+    },
+    {
+     "w": "te",
+     "t": 9.482
+    },
+    {
+     "w": "llena,",
+     "t": 9.582
+    },
+    {
+     "w": "disminuye.",
+     "t": 9.842
+    }
+   ],
+   "heard": " y  la  que  te  llena  disminuye.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 10.827,
+   "end": 13.13,
+   "text": "Semana dos: tu cerebro va más lento.",
+   "words": [
+    {
+     "w": "Semana",
+     "t": 10.827
+    },
+    {
+     "w": "dos:",
+     "t": 11.187
+    },
+    {
+     "w": "tu",
+     "t": 11.687
+    },
+    {
+     "w": "cerebro",
+     "t": 11.807
+    },
+    {
+     "w": "va",
+     "t": 12.207
+    },
+    {
+     "w": "más",
+     "t": 12.347
+    },
+    {
+     "w": "lento.",
+     "t": 12.607
+    }
+   ],
+   "heard": " Semana  dos,  tu  cerebro  va  más  lento.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 13.43,
+   "end": 15.276,
+   "text": "Como pasar hasta dos noches sin dormir.",
+   "words": [
+    {
+     "w": "Como",
+     "t": 13.43
+    },
+    {
+     "w": "pasar",
+     "t": 13.57
+    },
+    {
+     "w": "hasta",
+     "t": 13.85
+    },
+    {
+     "w": "dos",
+     "t": 14.09
+    },
+    {
+     "w": "noches",
+     "t": 14.29
+    },
+    {
+     "w": "sin",
+     "t": 14.61
+    },
+    {
+     "w": "dormir.",
+     "t": 14.77
+    }
+   ],
+   "heard": " ¿Cómo  pasar  hasta  dos  noches  sin  dormir?",
+   "match": 0.86
+  },
+  {
+   "i": 8,
+   "start": 15.576,
+   "end": 17.346,
+   "text": "Y lo peor: tú no lo notas.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 15.576
+    },
+    {
+     "w": "lo",
+     "t": 15.676
+    },
+    {
+     "w": "peor:",
+     "t": 15.776
+    },
+    {
+     "w": "tú",
+     "t": 16.296
+    },
+    {
+     "w": "no",
+     "t": 16.416
+    },
+    {
+     "w": "lo",
+     "t": 16.636
+    },
+    {
+     "w": "notas.",
+     "t": 16.756
+    }
+   ],
+   "heard": " Y  lo  peor,  tú  no  lo  notas.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 17.646,
+   "end": 19.817,
+   "text": "Al volante, hasta cuatro veces más choques.",
+   "words": [
+    {
+     "w": "Al",
+     "t": 17.646
+    },
+    {
+     "w": "volante,",
+     "t": 17.746
+    },
+    {
+     "w": "hasta",
+     "t": 18.266
+    },
+    {
+     "w": "cuatro",
+     "t": 18.426
+    },
+    {
+     "w": "veces",
+     "t": 18.666
+    },
+    {
+     "w": "más",
+     "t": 18.966
+    },
+    {
+     "w": "choques.",
+     "t": 19.186
+    }
+   ],
+   "heard": " Al  volante,  hasta  cuatro  veces  más  choques.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 20.117,
+   "end": 21.792,
+   "text": "Mes uno: te enfermas más fácil.",
+   "words": [
+    {
+     "w": "Mes",
+     "t": 20.117
+    },
+    {
+     "w": "uno:",
+     "t": 20.257
+    },
+    {
+     "w": "te",
+     "t": 20.677
+    },
+    {
+     "w": "enfermas",
+     "t": 20.737
+    },
+    {
+     "w": "más",
+     "t": 21.157
+    },
+    {
+     "w": "fácil.",
+     "t": 21.317
+    }
+   ],
+   "heard": " Mes  uno,  te  enfermas  más  fácil.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 22.092,
+   "end": 24.547,
+   "text": "Expuestos a un resfriado, enfermaron el doble.",
+   "words": [
+    {
+     "w": "Expuestos",
+     "t": 22.092
+    },
+    {
+     "w": "a",
+     "t": 22.512
+    },
+    {
+     "w": "un",
+     "t": 22.692
+    },
+    {
+     "w": "resfriado,",
+     "t": 22.752
+    },
+    {
+     "w": "enfermaron",
+     "t": 23.472
+    },
+    {
+     "w": "el",
+     "t": 24.052
+    },
+    {
+     "w": "doble.",
+     "t": 24.172
+    }
+   ],
+   "heard": " expuestos  a  un  resfriado,  enfermaron  el  doble.",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 24.847,
+   "end": 26.951,
+   "text": "Con los años, más riesgo de diabetes.",
+   "words": [
+    {
+     "w": "Con",
+     "t": 24.847
+    },
+    {
+     "w": "los",
+     "t": 24.967
+    },
+    {
+     "w": "años,",
+     "t": 25.087
+    },
+    {
+     "w": "más",
+     "t": 25.327
+    },
+    {
+     "w": "riesgo",
+     "t": 25.747
+    },
+    {
+     "w": "de",
+     "t": 26.227
+    },
+    {
+     "w": "diabetes.",
+     "t": 26.347
+    }
+   ],
+   "heard": " con  los  años  más  riesgo  de  diabetes.",
+   "match": 1.0
+  },
+  {
+   "i": 13,
+   "start": 27.251,
+   "end": 29.358,
+   "text": "Dormir más el fin de semana no lo arregla.",
+   "words": [
+    {
+     "w": "Dormir",
+     "t": 27.251
+    },
+    {
+     "w": "más",
+     "t": 27.471
+    },
+    {
+     "w": "el",
+     "t": 27.791
+    },
+    {
+     "w": "fin",
+     "t": 27.951
+    },
+    {
+     "w": "de",
+     "t": 28.151
+    },
+    {
+     "w": "semana",
+     "t": 28.251
+    },
+    {
+     "w": "no",
+     "t": 28.531
+    },
+    {
+     "w": "lo",
+     "t": 28.751
+    },
+    {
+     "w": "arregla.",
+     "t": 28.851
+    }
+   ],
+   "heard": " dormir  más  el  fin  de  semana  no  lo  arregla.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 29.658,
+   "end": 31.828,
+   "text": "Esto no reemplaza la consulta con tu médico.",
+   "words": [
+    {
+     "w": "Esto",
+     "t": 29.658
+    },
+    {
+     "w": "no",
+     "t": 29.858
+    },
+    {
+     "w": "reemplaza",
+     "t": 30.018
+    },
+    {
+     "w": "la",
+     "t": 30.478
+    },
+    {
+     "w": "consulta",
+     "t": 30.598
+    },
+    {
+     "w": "con",
+     "t": 31.058
+    },
+    {
+     "w": "tu",
+     "t": 31.198
+    },
+    {
+     "w": "médico.",
+     "t": 31.318
+    }
+   ],
+   "heard": " Esto  no  reemplaza  la  consulta  con  tu  médico.",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 32.128,
+   "end": 33.921,
+   "text": "Reto: ¿cuántas horas duermes tú?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 32.128
+    },
+    {
+     "w": "¿cuántas",
+     "t": 32.688
+    },
+    {
+     "w": "horas",
+     "t": 33.008
+    },
+    {
+     "w": "duermes",
+     "t": 33.168
+    },
+    {
+     "w": "tú?",
+     "t": 33.668
+    }
+   ],
+   "heard": " reto,  ¿cuántas  horas  duermes  tú?",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 34.221,
+   "end": 37.374,
+   "text": "A: menos de siete. B: siete o más.",
+   "words": [
+    {
+     "w": "A:",
+     "t": 34.221
+    },
+    {
+     "w": "menos",
+     "t": 34.361
+    },
+    {
+     "w": "de",
+     "t": 34.821
+    },
+    {
+     "w": "siete.",
+     "t": 35.041
+    },
+    {
+     "w": "B:",
+     "t": 35.741
+    },
+    {
+     "w": "siete",
+     "t": 36.061
+    },
+    {
+     "w": "o",
+     "t": 36.521
+    },
+    {
+     "w": "más.",
+     "t": 36.861
+    }
+   ],
+   "heard": " A  menos  de  7,  B  7  o  más.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 37.674,
+   "end": 39.487,
+   "text": "Guárdalo y apaga el celular temprano.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 37.674
+    },
+    {
+     "w": "y",
+     "t": 38.014
+    },
+    {
+     "w": "apaga",
+     "t": 38.134
+    },
+    {
+     "w": "el",
+     "t": 38.414
+    },
+    {
+     "w": "celular",
+     "t": 38.514
+    },
+    {
+     "w": "temprano.",
+     "t": 38.854
+    }
+   ],
+   "heard": " Guárdalo  y  apaga  el  celular  temprano.",
+   "match": 1.0
+  },
+  {
+   "i": 18,
+   "start": 39.787,
+   "end": 41.636,
+   "text": "Mándaselo a quien siempre se trasnocha.",
+   "words": [
+    {
+     "w": "Mándaselo",
+     "t": 39.787
+    },
+    {
+     "w": "a",
+     "t": 40.247
+    },
+    {
+     "w": "quien",
+     "t": 40.367
+    },
+    {
+     "w": "siempre",
+     "t": 40.447
+    },
+    {
+     "w": "se",
+     "t": 40.807
+    },
+    {
+     "w": "trasnocha.",
+     "t": 41.007
+    }
+   ],
+   "heard": " ¡Mándaselo  a  quien  siempre  se  trasnocha!",
+   "match": 1.0
+  },
+  {
+   "i": 19,
+   "start": 41.936,
+   "end": 44.311,
+   "text": "El próximo domingo: ¿por qué Venezuela se llama así?",
+   "words": [
+    {
+     "w": "El",
+     "t": 41.936
+    },
+    {
+     "w": "próximo",
+     "t": 42.096
+    },
+    {
+     "w": "domingo:",
+     "t": 42.316
+    },
+    {
+     "w": "¿por",
+     "t": 42.976
+    },
+    {
+     "w": "qué",
+     "t": 43.036
+    },
+    {
+     "w": "Venezuela",
+     "t": 43.176
+    },
+    {
+     "w": "se",
+     "t": 43.396
+    },
+    {
+     "w": "llama",
+     "t": 43.716
+    },
+    {
+     "w": "así?",
+     "t": 43.896
+    }
+   ],
+   "heard": " el  próximo  domingo.  ¿Por  qué  Venezuela  se  llama  así?",
+   "match": 1.0
+  }
+ ]
+}

@@ -6,7 +6,7 @@
 //   ST.sticker(ctx, 540, 900, 300, (c, s) => SK.glass(c, s, { c: '#F6E27A', a: 0.9 }, { t, level: 0.7 }));
 //   ST.sticker(ctx, 540, 900, 300, (c, s) => SK.stopwatch(c, s, { p: 0.4, label: '20' }));
 // Arts: glass, warn, cross, save, share, stairs, stopwatch, vest, bar, shoe, medal, flag, check, xmark; food kit (12-dic):
-// milk, nuts, fish, tea, kiwi, moon.
+// milk, nuts, fish, tea, kiwi, moon; sleep kit (13-dic): car, virus, drop, bed, bedBlanket, alarm.
 // Added 2026-12-11 (MEJORAS paso 2c). Gradients through ST.lit / ST.radialLit so nothing is flat.
 import { lit, radialLit } from './style2d.js';
 import { font, rrect, TAU } from './motion.js';
@@ -154,4 +154,62 @@ export function moon(c, s) {
   c.globalCompositeOperation = 'destination-out'; c.beginPath(); c.arc(s * 0.18, -s * 0.12, s * 0.3, 0, TAU); c.fill(); c.restore();
   const star = (x, y, r) => { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.fill(); };
   c.fillStyle = '#FFE9A8'; star(s * 0.3, -s * 0.3, s * 0.08); star(s * 0.36, s * 0.08, s * 0.05);
+}
+// ---- sleep kit (13-dic, 029): car, virus, drop (blood drop + sugar cube), bed, alarm — generic, no brands
+// a small car seen from the side (col = body colour); t turns the wheels
+export function car(c, s, { col = '#3BA7F5', t = 0 } = {}) {
+  c.fillStyle = lit(c, col, 0, -s * 0.25, 0, s * 0.12);
+  c.beginPath(); c.moveTo(-s * 0.44, s * 0.08); c.lineTo(-s * 0.44, -s * 0.04); c.quadraticCurveTo(-s * 0.42, -s * 0.1, -s * 0.3, -s * 0.11);
+  c.lineTo(-s * 0.18, -s * 0.24); c.quadraticCurveTo(-s * 0.15, -s * 0.27, -s * 0.1, -s * 0.27); c.lineTo(s * 0.14, -s * 0.27); c.quadraticCurveTo(s * 0.19, -s * 0.27, s * 0.22, -s * 0.23);
+  c.lineTo(s * 0.32, -s * 0.11); c.quadraticCurveTo(s * 0.44, -s * 0.1, s * 0.45, -s * 0.02); c.lineTo(s * 0.45, s * 0.08); c.closePath(); c.fill();
+  c.fillStyle = lit(c, '#BFE6FF', 0, -s * 0.25, 0, -s * 0.12); c.beginPath(); c.moveTo(-s * 0.15, -s * 0.12); c.lineTo(-s * 0.08, -s * 0.22); c.lineTo(s * 0.0, -s * 0.22); c.lineTo(s * 0.0, -s * 0.12); c.closePath(); c.fill();
+  c.beginPath(); c.moveTo(s * 0.04, -s * 0.12); c.lineTo(s * 0.04, -s * 0.22); c.lineTo(s * 0.14, -s * 0.22); c.lineTo(s * 0.22, -s * 0.12); c.closePath(); c.fill();
+  c.fillStyle = '#FFE9A8'; c.beginPath(); c.ellipse(s * 0.42, -s * 0.03, s * 0.025, s * 0.02, 0, 0, TAU); c.fill();
+  [-s * 0.26, s * 0.27].forEach((wx) => { c.fillStyle = '#23262F'; c.beginPath(); c.arc(wx, s * 0.09, s * 0.1, 0, TAU); c.fill();
+    c.fillStyle = radialLit(c, '#B8C0CC', wx, s * 0.09, s * 0.05); c.beginPath(); c.arc(wx, s * 0.09, s * 0.05, 0, TAU); c.fill();
+    c.strokeStyle = '#5A6070'; c.lineWidth = s * 0.012; c.beginPath(); const a = t * 9; c.moveTo(wx + Math.cos(a) * s * 0.045, s * 0.09 + Math.sin(a) * s * 0.045); c.lineTo(wx - Math.cos(a) * s * 0.045, s * 0.09 - Math.sin(a) * s * 0.045); c.stroke(); });
+}
+// a cartoon virus: round body with knobbed spikes and a grumpy face; t wobbles the spikes
+export function virus(c, s, { col = '#7CC243', t = 0 } = {}) {
+  for (let i = 0; i < 10; i++) { const a = (i / 10) * TAU + Math.sin(t * 3 + i) * 0.06, r1 = s * 0.28, r2 = s * 0.42;
+    c.strokeStyle = col; c.lineWidth = s * 0.04; c.lineCap = 'round'; c.beginPath(); c.moveTo(Math.cos(a) * r1, Math.sin(a) * r1); c.lineTo(Math.cos(a) * r2, Math.sin(a) * r2); c.stroke();
+    c.fillStyle = radialLit(c, col, Math.cos(a) * r2, Math.sin(a) * r2, s * 0.05); c.beginPath(); c.arc(Math.cos(a) * r2, Math.sin(a) * r2, s * 0.05, 0, TAU); c.fill(); }
+  c.fillStyle = radialLit(c, col, 0, 0, s * 0.31); c.beginPath(); c.arc(0, 0, s * 0.31, 0, TAU); c.fill();
+  c.fillStyle = 'rgba(0,0,0,0.15)'; [[-0.12, 0.12, 0.05], [0.13, -0.1, 0.04], [0.1, 0.15, 0.035]].forEach(([x, y, r]) => { c.beginPath(); c.arc(x * s, y * s, r * s, 0, TAU); c.fill(); });
+  c.strokeStyle = INK; c.lineWidth = s * 0.03; c.lineCap = 'round';
+  c.beginPath(); c.moveTo(-s * 0.14, -s * 0.1); c.lineTo(-s * 0.04, -s * 0.05); c.moveTo(s * 0.14, -s * 0.1); c.lineTo(s * 0.04, -s * 0.05); c.stroke();
+  c.fillStyle = INK; c.beginPath(); c.arc(-s * 0.08, 0, s * 0.03, 0, TAU); c.arc(s * 0.08, 0, s * 0.03, 0, TAU); c.fill();
+  c.beginPath(); c.arc(0, s * 0.14, s * 0.07, Math.PI * 1.15, Math.PI * 1.85); c.stroke();
+}
+// blood drop with a sugar cube (diabetes)
+export function drop(c, s) {
+  c.fillStyle = radialLit(c, '#E8323C', -s * 0.05, s * 0.02, s * 0.32); c.beginPath(); c.moveTo(-s * 0.05, -s * 0.42);
+  c.bezierCurveTo(s * 0.1, -s * 0.2, s * 0.25, -s * 0.02, s * 0.2, s * 0.14); c.bezierCurveTo(s * 0.16, s * 0.3, -s * 0.26, s * 0.3, -s * 0.3, s * 0.14); c.bezierCurveTo(-s * 0.34, -s * 0.02, -s * 0.2, -s * 0.2, -s * 0.05, -s * 0.42); c.fill();
+  c.fillStyle = 'rgba(255,255,255,0.45)'; c.beginPath(); c.ellipse(-s * 0.16, s * 0.02, s * 0.04, s * 0.09, 0.3, 0, TAU); c.fill();
+  c.save(); c.translate(s * 0.22, s * 0.2); c.rotate(0.2); const q = s * 0.17;
+  c.fillStyle = '#F4EEDC'; rrect(c, -q / 2, -q / 2, q, q, q * 0.12); c.fill(); c.fillStyle = '#D8CFB4'; c.beginPath(); c.moveTo(-q / 2, -q / 2); c.lineTo(-q / 2 + q * 0.25, -q / 2 - q * 0.22); c.lineTo(q / 2 + q * 0.25, -q / 2 - q * 0.22); c.lineTo(q / 2, -q / 2); c.closePath(); c.fill();
+  c.fillStyle = 'rgba(160,150,120,0.5)'; for (let i = 0; i < 6; i++) c.fillRect(-q / 2 + q * (0.15 + 0.13 * i), -q / 2 + q * (0.2 + 0.11 * ((i * 3) % 5)), q * 0.05, q * 0.05);
+  c.restore();
+}
+// a bed seen from the side (head to the left): frame, mattress, pillow; draw a person ('lie' pose) on top, then the blanket with bedBlanket
+export function bed(c, s) {
+  c.fillStyle = lit(c, '#8A5A3A', 0, -s * 0.2, 0, s * 0.2); rrect(c, -s * 0.48, -s * 0.2, s * 0.06, s * 0.36, s * 0.02); c.fill(); rrect(c, s * 0.42, -s * 0.06, s * 0.06, s * 0.22, s * 0.02); c.fill();
+  c.fillStyle = lit(c, '#A06A44', 0, s * 0.02, 0, s * 0.1); c.fillRect(-s * 0.44, s * 0.04, s * 0.88, s * 0.06);
+  c.fillStyle = lit(c, '#F4EEDC', 0, -s * 0.06, 0, s * 0.05); rrect(c, -s * 0.44, -s * 0.05, s * 0.88, s * 0.1, s * 0.03); c.fill();
+  c.fillStyle = radialLit(c, '#EFE8D6', -s * 0.33, -s * 0.09, s * 0.1); c.beginPath(); c.ellipse(-s * 0.33, -s * 0.08, s * 0.1, s * 0.045, -0.08, 0, TAU); c.fill();
+}
+export function bedBlanket(c, s, { col = '#5B7BE0' } = {}) {
+  c.fillStyle = lit(c, col, 0, -s * 0.16, 0, s * 0.06); c.beginPath(); c.moveTo(-s * 0.16, s * 0.04); c.quadraticCurveTo(-s * 0.16, -s * 0.11, -s * 0.06, -s * 0.11);
+  c.quadraticCurveTo(s * 0.2, -s * 0.13, s * 0.4, -s * 0.09); c.quadraticCurveTo(s * 0.46, -s * 0.08, s * 0.46, s * 0.0); c.lineTo(s * 0.46, s * 0.06); c.lineTo(-s * 0.16, s * 0.06); c.closePath(); c.fill();
+  c.strokeStyle = 'rgba(0,0,0,0.18)'; c.lineWidth = s * 0.008; c.beginPath(); c.moveTo(-s * 0.02, -s * 0.09); c.quadraticCurveTo(s * 0.05, -s * 0.02, s * 0.02, s * 0.04); c.moveTo(s * 0.2, -s * 0.1); c.quadraticCurveTo(s * 0.26, -s * 0.03, s * 0.22, s * 0.04); c.stroke();
+}
+// alarm clock showing a time; ring 0..1 shakes it
+export function alarm(c, s, { label = '5:00', ring = 0, t = 0 } = {}) {
+  c.save(); c.rotate(Math.sin(t * 40) * 0.08 * ring);
+  [-1, 1].forEach((d) => { c.fillStyle = radialLit(c, '#FFC94A', d * s * 0.22, -s * 0.3, s * 0.1); c.beginPath(); c.arc(d * s * 0.22, -s * 0.3, s * 0.1, Math.PI, 0); c.fill(); });
+  c.fillStyle = radialLit(c, '#FF5A66', 0, 0, s * 0.38); c.beginPath(); c.arc(0, 0, s * 0.36, 0, TAU); c.fill();
+  c.fillStyle = '#F4EEDC'; c.beginPath(); c.arc(0, 0, s * 0.28, 0, TAU); c.fill();
+  c.fillStyle = INK; c.font = font(s * 0.17, 900, 'Heavy'); c.textAlign = 'center'; c.fillText(label, 0, s * 0.06);
+  c.fillStyle = '#3A3F55'; [-1, 1].forEach((d) => { c.fillRect(d * s * 0.2 - s * 0.03, s * 0.32, s * 0.06, s * 0.1); });
+  c.restore();
 }

@@ -6,11 +6,14 @@
 // ink line between overlapping parts. The far arm/leg is drawn first and darker, the near ones last (depth + natural asymmetry).
 //   import * as HU from './lib/human2d.js';
 //   HU.human(ctx, x, y, size, { pose: 'stand'|'squat'|'pushup'|'pullup'|'run', p: 0..1 (rep / stride phase), effort: 0..1,
-//                               face: 'ok'|'strain'|'dead', vest: bool, shadow: bool, t: seconds (idle sway) })
+//                               face: 'ok'|'happy'|'tired'|'yawn'|'sleep'|'strain'|'dead', vest: bool, shadow: bool, t: seconds (idle sway + blink),
+//                               shirt, shorts: colours (pajamas…), barefoot: bool, phone: bool (held in the near hand) })   poses also 'lie' (in bed) and 'sit'
 // Same frame as athlete2d.athlete: (x, y) is the floor point under the figure, size 600 ≈ a 550 px tall person.
 import { lit, radialLit, shadeHex } from './style2d.js';
 
-const SKIN = '#C98A5E', SHIRT = '#2F6FE0', SHORTS = '#262B3D', SHOE = '#F2F2F0', SOLE = '#8C95A6', ACC = '#FFC94A',
+const SKIN = '#C98A5E';
+let SHIRT = '#2F6FE0', SHORTS = '#262B3D', BARE = false;   // set per call from { shirt, shorts, barefoot }
+const SHOE = '#F2F2F0', SOLE = '#8C95A6', ACC = '#FFC94A',
   HAIR = '#21160F', LINE = 'rgba(40,22,14,0.85)', VEST = '#4A5A31', VESTD = '#2F3A1E';
 const LEN = { thigh: 140, shin: 132, upper: 112, fore: 104, torso: 185 };
 const R = (d) => (d * Math.PI) / 180, clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, k) => a + (b - a) * k;
@@ -62,7 +65,7 @@ function fist(ctx, wr, deg, col, { flat = false } = {}) {   // deg = forearm dir
   if (!flat) { ctx.beginPath(); ctx.moveTo(10, -6); ctx.quadraticCurveTo(18, 0, 12, 7); ctx.stroke(); }   // thumb
   ctx.restore();
 }
-function head(ctx, C, ang, k, face, effort) {
+function head(ctx, C, ang, k, face, effort, t = 0) {
   ctx.save(); ctx.translate(C[0], C[1]); ctx.rotate(ang); ctx.scale(k, k);
   const skull = [[-42, -4], [-36, -34], [-8, -50], [24, -42], [38, -24], [41, -12], [44, -2], [53, 9], [44, 15], [45, 24], [42, 34], [34, 44], [12, 44], [-6, 34], [-24, 24], [-38, 12]];
   smooth(ctx, skull); ctx.fillStyle = radialLit(ctx, SKIN, 6, -4, 50); ctx.fill(); ctx.strokeStyle = LINE; ctx.lineWidth = 3.5; ctx.stroke();
@@ -72,20 +75,34 @@ function head(ctx, C, ang, k, face, effort) {
   // ear
   ctx.fillStyle = radialLit(ctx, SKIN, -8, 4, 12); ctx.beginPath(); ctx.ellipse(-8, 4, 8.5, 12.5, -0.1, 0, 6.283); ctx.fill(); ctx.strokeStyle = LINE; ctx.lineWidth = 2.6; ctx.stroke();
   ctx.beginPath(); ctx.arc(-7, 4, 5, -1.2, 1.4); ctx.stroke();
-  // eye + brow
-  ctx.lineCap = 'round'; const strain = face === 'strain' || effort > 0.65;
+  // eye + brow + mouth: 'ok' | 'happy' | 'tired' | 'yawn' | 'sleep' | 'strain' | 'dead' (2026-12-13: tired/yawn/sleep/happy + blink)
+  ctx.lineCap = 'round'; const strain = face === 'strain' || (effort > 0.65 && face === 'ok');
+  const blink = (face === 'ok' || face === 'tired') && ((t + 0.37 * k) % 3.7) < 0.13;
+  const closed = (bend) => { ctx.strokeStyle = '#1A1210'; ctx.lineWidth = 3.2; ctx.beginPath(); ctx.moveTo(25, -8); ctx.quadraticCurveTo(31, -8 + bend, 37, -8); ctx.stroke(); };
+  const openEye = (lid = 0) => { ctx.fillStyle = '#FBF7F0'; ctx.beginPath(); ctx.ellipse(31, -8, 6.5, 5, 0, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#2A1B12'; ctx.beginPath(); ctx.arc(34, -8 + lid * 2, 3.6, 0, 6.283); ctx.fill(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(35, -9.5 + lid * 2, 1.2, 0, 6.283); ctx.fill();
+    if (lid > 0) { ctx.fillStyle = SKIN; ctx.beginPath(); ctx.rect(23, -14, 16, 6 + 6 * lid); ctx.fill(); ctx.strokeStyle = '#1A1210'; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(24, -8 + 6 * lid - 2); ctx.lineTo(38, -8 + 6 * lid - 2); ctx.stroke(); }
+    ctx.strokeStyle = LINE; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(31, -8, 6.5, 5, 0, 0, 6.283); ctx.stroke(); };
+  if (face === 'tired' || face === 'yawn' || face === 'sleep') {   // dark circles under the eye
+    ctx.strokeStyle = 'rgba(95,55,110,0.55)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(31, -4, 8, 0.35, 2.6); ctx.stroke(); }
   if (face === 'dead') { ctx.strokeStyle = '#1A1210'; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.moveTo(25, -13); ctx.lineTo(35, -3); ctx.moveTo(35, -13); ctx.lineTo(25, -3); ctx.stroke(); }
   else if (strain) { ctx.strokeStyle = '#1A1210'; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.moveTo(24, -11); ctx.lineTo(36, -7); ctx.lineTo(25, -3); ctx.stroke(); }
-  else { ctx.fillStyle = '#FBF7F0'; ctx.beginPath(); ctx.ellipse(31, -8, 6.5, 5, 0, 0, 6.283); ctx.fill();
-    ctx.fillStyle = '#2A1B12'; ctx.beginPath(); ctx.arc(34, -8, 3.6, 0, 6.283); ctx.fill(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(35, -9.5, 1.2, 0, 6.283); ctx.fill();
-    ctx.strokeStyle = LINE; ctx.lineWidth = 2; ctx.beginPath(); ctx.ellipse(31, -8, 6.5, 5, 0, 0, 6.283); ctx.stroke(); }
+  else if (face === 'sleep' || face === 'yawn' || blink) closed(face === 'yawn' ? -3 : 3);
+  else if (face === 'happy') { ctx.strokeStyle = '#1A1210'; ctx.lineWidth = 3.2; ctx.beginPath(); ctx.moveTo(25, -6); ctx.quadraticCurveTo(31, -14, 37, -6); ctx.stroke(); }
+  else openEye(face === 'tired' ? 0.6 : 0);
   ctx.strokeStyle = HAIR; ctx.lineWidth = 5; ctx.beginPath();
-  if (strain || face === 'dead') { ctx.moveTo(20, -24); ctx.lineTo(39, -16); } else { ctx.moveTo(20, -21); ctx.quadraticCurveTo(30, -25, 40, -20); } ctx.stroke();
+  if (strain || face === 'dead') { ctx.moveTo(20, -24); ctx.lineTo(39, -16); }
+  else if (face === 'tired' || face === 'yawn') { ctx.moveTo(20, -18); ctx.quadraticCurveTo(30, -25, 40, -24); }        // brow lifted at the inside: worn out
+  else { ctx.moveTo(20, -21); ctx.quadraticCurveTo(30, -25, 40, -20); } ctx.stroke();
   // nose line, mouth
   ctx.strokeStyle = LINE; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(44, 13); ctx.quadraticCurveTo(39, 14, 38, 10); ctx.stroke();
   if (strain) { ctx.fillStyle = '#FBF7F0'; ctx.beginPath(); ctx.roundRect(33, 24, 12, 7, 2); ctx.fill(); ctx.strokeStyle = '#1A1210'; ctx.lineWidth = 2; ctx.stroke();
     ctx.beginPath(); ctx.moveTo(33, 27.5); ctx.lineTo(45, 27.5); ctx.stroke(); }
   else if (face === 'dead') { ctx.fillStyle = '#5A1E1E'; ctx.beginPath(); ctx.ellipse(40, 28, 5, 6, 0, 0, 6.283); ctx.fill(); }
+  else if (face === 'yawn') { const o = 0.75 + 0.25 * Math.sin(t * 3); ctx.fillStyle = '#4A1712'; ctx.beginPath(); ctx.ellipse(39, 30, 6, 10 * o, 0.1, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#C8565A'; ctx.beginPath(); ctx.ellipse(39, 30 + 6 * o, 4, 3, 0, 0, 6.283); ctx.fill(); }
+  else if (face === 'tired' || face === 'sleep') { ctx.strokeStyle = '#5A2A1E'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(35, 29); ctx.quadraticCurveTo(40, 26, 45, 29); ctx.stroke(); }
+  else if (face === 'happy') { ctx.fillStyle = '#4A1712'; ctx.beginPath(); ctx.moveTo(33, 25); ctx.quadraticCurveTo(40, 36, 46, 24); ctx.closePath(); ctx.fill(); }
   else { ctx.strokeStyle = '#5A2A1E'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(34, 27); ctx.quadraticCurveTo(40, 31, 45, 26); ctx.stroke(); }
   if (effort > 0.35) { ctx.fillStyle = `rgba(230,80,70,${0.25 * clamp((effort - 0.35) * 2)})`; ctx.beginPath(); ctx.ellipse(22, 12, 11, 7, 0, 0, 6.283); ctx.fill();
     ctx.fillStyle = 'rgba(140,210,255,0.95)'; [[-14, -58, 6], [8, -64, 4.5]].forEach(([x, y, r]) => { ctx.beginPath(); ctx.moveTo(x, y - r * 1.8); ctx.quadraticCurveTo(x + r, y, x, y + r); ctx.quadraticCurveTo(x - r, y, x, y - r * 1.8); ctx.fill(); }); }
@@ -143,12 +160,29 @@ function pose(name, p, t) {
     [J.kn1, J.ank1, J.foot1] = leg(ph); [J.kn2, J.ank2, J.foot2] = leg(ph + Math.PI);
     const arm = (q) => { const a = 90 + 48 * Math.sin(q), E = fk(shJ(J), a, LEN.upper); return [E, fk(E, a - 92, LEN.fore)]; };
     [J.el1, J.wr1] = arm(ph + Math.PI); [J.el2, J.wr2] = arm(ph); J.headTilt = lean * 0.6;
+  } else if (name === 'lie') {              // on the back, head to the left (bed top = y 0); p > 0 lifts the phone hand
+    J.hip = [70, -44]; J.sh = [70 - LEN.torso, -46];
+    J.kn1 = fk(J.hip, -10, LEN.thigh); J.ank1 = fk(J.kn1, 10, LEN.shin); J.foot1 = -80; J.kn2 = fk(J.hip, -4, LEN.thigh); J.ank2 = fk(J.kn2, 4, LEN.shin); J.foot2 = -84;
+    const hand = [mix(-60, -150, p), mix(-70, -200, p)];
+    [J.el1, J.wr1] = ik(shJ(J), hand, LEN.upper, LEN.fore, [1, -0.2]); J.el2 = fk(shJ(J), 8, LEN.upper); J.wr2 = fk(J.el2, 2, LEN.fore); J.headTilt = mix(0, -14, p);
+  } else if (name === 'sit') {              // sitting on an edge at height 150, slumped forward, forearms on the knees
+    J.hip = [-10, -160]; J.sh = fk(J.hip, -78 + 6 * e, LEN.torso); J.kn1 = fk(J.hip, 2, LEN.thigh); J.ank1 = fk(J.kn1, 96, LEN.shin); J.foot1 = 0;
+    J.kn2 = fk(J.hip, -2, LEN.thigh); J.ank2 = fk(J.kn2, 92, LEN.shin); J.foot2 = -4;
+    [J.el1, J.wr1] = ik(shJ(J), V.add(J.kn1, [10, -14]), LEN.upper, LEN.fore, [-0.2, 1]); [J.el2, J.wr2] = ik(shJ(J), V.add(J.kn2, [0, -18]), LEN.upper, LEN.fore, [-0.2, 1]); J.headTilt = 16 + 6 * e;
   } else {                                   // stand: weight on the back leg, a relaxed, slightly asymmetric idle
     const sw = Math.sin(t * 1.3); J.hip = [2 + 2 * sw, -282]; J.sh = fk(J.hip, -91 + 0.8 * sw, LEN.torso);
     J.ank1 = [22, -18]; J.ank2 = [-18, -18]; J.foot1 = 4; J.foot2 = -6; [J.kn1] = legIK(J.hip, J.ank1); [J.kn2] = legIK(J.hip, J.ank2);
     J.el1 = fk(shJ(J), 97 + 2 * sw, LEN.upper); J.wr1 = fk(J.el1, 78, LEN.fore); J.el2 = fk(shJ(J), 84, LEN.upper); J.wr2 = fk(J.el2, 94, LEN.fore);
   }
   return J;
+}
+// a generic phone (no brand) held in the near hand; facing = screen towards the face (lying down) shows its back + glow
+function phoneProp(ctx, wr, overHead, t) {
+  ctx.save(); ctx.translate(wr[0] + 6, wr[1] - 10); ctx.rotate(overHead ? 0.25 : -0.35);
+  // (the screen glow is left to the film, outside the sticker, so the die-cut outline stays clean)
+  ctx.fillStyle = lit(ctx, '#2B2F3A', -16, -40, 16, 20); ctx.beginPath(); ctx.roundRect(-32, -12, 64, 20, 6); ctx.fill(); ctx.strokeStyle = LINE; ctx.lineWidth = 3; ctx.stroke();
+  ctx.fillStyle = 'rgba(150,215,255,0.9)'; ctx.fillRect(-26, overHead ? 4 : -8, 52, 3);
+  ctx.restore();
 }
 // ---------------------------------------------------------------- the figure
 const RAD = { upper: [[23, 24], [20, 25], [14, 15]], fore: [[17, 18], [18, 16], [11, 11]], thigh: [[27, 31], [26, 30], [18, 18]], shin: [[18, 17], [24, 16], [11, 10]] };
@@ -162,16 +196,18 @@ function arm(ctx, J, i, far) {
 function leg(ctx, J, i, far) {
   const H = J.hip, K = J['kn' + i], A = J['ank' + i], col = far ? dark(SKIN, -0.16) : SKIN;
   part(ctx, K, A, RAD.shin, col, { at: 0.3 });
-  shoe(ctx, A, J['foot' + i], far ? dark(SHOE, -0.12) : SHOE);
+  if (BARE) { ctx.save(); ctx.translate(A[0], A[1]); ctx.rotate(R(J['foot' + i])); smooth(ctx, [[-14, -12], [-16, 6], [36, 8], [44, 2], [30, -8], [6, -14]]); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = LINE; ctx.lineWidth = 3; ctx.stroke(); ctx.restore(); }
+  else shoe(ctx, A, J['foot' + i], far ? dark(SHOE, -0.12) : SHOE);
   part(ctx, H, K, RAD.thigh, col, { at: 0.4 });
   const sk = V.lerp(H, K, 0.5); part(ctx, H, sk, [[34, 36], [32, 35], [30, 32]], far ? dark(SHORTS, -0.2) : SHORTS, { at: 0.5 });   // shorts leg
   ctx.strokeStyle = 'rgba(60,30,20,0.35)'; ctx.lineWidth = 2.5; const kd = V.unit(V.sub(A, K)), kn = [kd[1], -kd[0]];
   ctx.beginPath(); ctx.arc(K[0] + kn[0] * 10, K[1] + kn[1] * 10, 8, 0, 6.283); ctx.stroke();                                     // kneecap
 }
-export function human(ctx, x, y, size, { pose: name = 'stand', p = 0, effort = 0, face = 'ok', vest = false, shadow = true, t = 0 } = {}) {
+export function human(ctx, x, y, size, { pose: name = 'stand', p = 0, effort = 0, face = 'ok', vest = false, shadow = true, t = 0, shirt = '#2F6FE0', shorts = '#262B3D', barefoot = false, phone = false } = {}) {
+  SHIRT = shirt; SHORTS = shorts; BARE = barefoot;
   const s = size / 600, J = pose(name, p, t);
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  if (shadow && name !== 'pullup') { const g = ctx.createRadialGradient(0, 6, 0, 0, 6, 260); g.addColorStop(0, 'rgba(0,0,0,0.3)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  if (shadow && name !== 'pullup' && name !== 'lie') { const g = ctx.createRadialGradient(0, 6, 0, 0, 6, 260); g.addColorStop(0, 'rgba(0,0,0,0.3)'); g.addColorStop(1, 'rgba(0,0,0,0)');
     ctx.save(); ctx.scale(1, 0.12); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(name === 'pushup' ? -100 : 0, 50, 260, 0, 6.283); ctx.fill(); ctx.restore(); }
   if (J.bar) {                                // wall-mounted pull-up bar, seen from the side: wall plate + bracket + the bar end
     const B = J.bar; ctx.fillStyle = lit(ctx, '#5B6475', -220, -800, -180, -640); ctx.beginPath(); ctx.roundRect(-232, -800, 28, 170, 8); ctx.fill(); ctx.strokeStyle = LINE; ctx.lineWidth = 3; ctx.stroke();
@@ -185,10 +221,11 @@ export function human(ctx, x, y, size, { pose: name = 'stand', p = 0, effort = 0
   const N = V.add(J.sh, V.mul(T.u, 4)), ta = Math.atan2(T.u[1], T.u[0]) + Math.PI / 2 + R(J.headTilt), hu = [Math.sin(ta), -Math.cos(ta)];
   const C = V.add(V.add(N, V.mul(hu, 58)), V.mul([Math.cos(ta), Math.sin(ta)], 4));
   part(ctx, V.add(J.sh, V.mul(T.u, -14)), V.add(C, V.mul(hu, -24)), [[20, 20], [17, 18], [16, 16]], SKIN, { at: 0.5 });
-  head(ctx, C, ta, 0.86, face, effort);
+  head(ctx, C, ta, 0.86, face, effort, t);
   if (J.bar && J.bar[0] > C[0]) { const B = J.bar; ctx.fillStyle = radialLit(ctx, '#A9B3C4', B[0], B[1], 15); ctx.beginPath(); ctx.arc(B[0], B[1], 15, 0, 6.283); ctx.fill(); ctx.strokeStyle = LINE; ctx.lineWidth = 3; ctx.stroke(); }
   arm(ctx, J, 1, false);
-  if (J.bar) head(ctx, C, ta, 0.86, face, effort);   // pull-up: the face stays readable over the near arm
+  if (phone) phoneProp(ctx, J.wr1, name === 'lie', t);
+  if (J.bar) head(ctx, C, ta, 0.86, face, effort, t);   // pull-up: the face stays readable over the near arm
   ctx.restore();
   return J;
 }
