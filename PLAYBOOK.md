@@ -74,6 +74,8 @@ Objetivo de cada Short: que el espectador **no deslice en los primeros 2 segundo
 4. **Giro final:** el dato que nadie espera (cumple la promesa del bucle).
 5. **Pregunta de identidad para comentar:** "¿Desde qué país lo ves?", "¿Tú lo viste jugar?", "¿En tu ciudad pasa lo mismo?". La última frase debe enlazar con la primera para que la repetición se sienta continua.
 - **Duración:** 40-55 s, nunca más de 58 s (regla 2026-12-06, ver el Formato v4).
+- **Duración ideal (regla 2026-12-13):** 45-50 s. Los de 46-49 s sacaron 450-690 vistas/día; el de 59 s, unas 200.
+- **Reto A/B (regla 2026-12-13):** siempre con UI.quiz y la frase "escribe tu respuesta ANTES de ver el final". Con ella: 4 y 1 comentarios; sin ella: 0.
 - Lenguaje de conversación latinoamericano, frases cortas, verbos en presente. Sin relleno ("hoy te voy a contar…").
 
 **Título (≤ 55 caracteres):** `[Sujeto conocido o palabra clave]: [dato con número] [1 emoji]`.

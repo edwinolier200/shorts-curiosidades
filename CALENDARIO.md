@@ -66,6 +66,8 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 041 | 2026-12-25 | ¿Sabes por qué celebras la Navidad el 25 de diciembre? | 🎄 Especial |  | pendiente |
 | 042 | 2026-12-26 | Karol G y la portada de revista que la "cambió": qué pasó y cómo respondió (2023) | 🎤 Sábado: polémicas de artistas |  | pendiente |
 | 043 | 2026-12-27 | ¿Por qué Argentina se llama Argentina? El nombre viene de un metal que casi no tenía | 🌎 Domingo: ¿Por qué se llama así? |  | pendiente |
+
+Revisado en el estudio del 2026-12-13: 14-27 dic sin cambios. Los enlaces se cumplen (023 → 030 cerebro; 029 → 036 Venezuela) y Don Tito solo sale los jueves (033 y 040). Objetivo de duración: 45-50 s.
 | 044 | 2026-12-28 | ¿Por qué lloras cuando cortas cebolla? | 🫀 Lunes del cuerpo |  | pendiente |
 | 045 | 2026-12-29 | ¿Sabes de dónde sacó J Balvin su nombre? (verificar con 2 fuentes; antes: Buenos Aires, pasa al banco) | 🎤 Martes: ¿Por qué se llama así? (artistas) |  | pendiente |
 | 046 | 2026-12-30 | "El año viejo": la canción colombiana que suena en todo el continente cada 31 | 🎤 Miércoles de artistas virales |  | pendiente |

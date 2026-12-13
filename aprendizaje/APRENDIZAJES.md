@@ -26,6 +26,16 @@
 - 2026-12-05: con la voz Piper, "Don Tito" al empezar la frase o tras "Don Tito siempre dice" rápido sale "Nondito". Escribir "como siempre dice Don Tito" y generar esa línea con PIPER_LENGTH=1.0. El Whisper small del alineado no sirve para juzgar nombres: usar el medium.
 - 2026-12-06: una gráfica que se dibuja despacio cuenta como "imagen quieta" para el espectador y para el QA: añadir movimiento propio (banda de luz, punto que recorre la curva).
 
+## Semana 2026-12-13 (estudio semanal; 4 Shorts medidos con TubeAlfred; competencia sin datos)
+Medidos: Maluma 1.803 vistas · 11,6 likes/1000 · 46 s (4 días); Orina 1.382 · 9,4 · 49 s (2 días); 10.000 pasos 1.189 · 13,5 · 59 s (6 días); Alimentos 984 · 18,3 · 54 s (menos de 1 día, provisional).
+1. **Los artistas siguen ganando en vistas:** Maluma es el más visto de la semana (1.803), como antes Shakira y Bad Bunny (1.229). Mantener miércoles y sábado de artistas, con el nombre del artista al principio del título.
+2. **El reto A/B con "escribe tu respuesta ANTES de ver el final" sí da comentarios:** Orina 4 y Maluma 1, frente a 0 en 10.000 pasos y Alimentos (sin ese llamado). La semana pasada fueron 1 comentario en 4 videos. Muestra pequeña, pero va en la dirección esperada. → UI.quiz con esa frase en TODOS los videos (PLAYBOOK).
+3. **Los de 46-49 s rinden más por día que los de 54-59 s:** Maluma unas 450 vistas/día y Orina unas 690/día, frente a 10.000 pasos (59 s) unas 200/día. Evidencia débil (temas distintos), pero coincide con la semana pasada. → Apuntar a 45-50 s dentro del rango 40-55 s.
+4. **Comida y "lista de alimentos" da muchos likes por vista:** Alimentos 18,3 likes/1000 en su primer día (el máximo de la semana). Provisional: revisar el 20-dic si se mantiene.
+5. **Competencia:** esta semana NO se pudo analizar (TubeAlfred en 0 créditos; vidIQ con 4 y cada búsqueda cuesta 5, se renueva el 24-dic). No se inventa nada; queda pendiente para el 20-dic.
+Retención: solo hay la del Maluma (61,6 %, captura del usuario). Se pide la captura de "Retención de la audiencia" del último Short.
+Aviso: 023, 024 (Bogotá) y 027 (Murph) no aparecen en el canal; si no se subieron, se pueden publicar en días libres.
+
 ## Semana 2026-12-06 (estudio semanal; 4 Shorts nuevos medidos con TubeAlfred + 1 competidor con vidIQ)
 Medidos: Buñuelo o aguardiente 1.325 vistas · 6,0 likes/1000 · 55 s (subido hoy, cifra provisional); Bad Bunny empacador 1.229 · 11,4 · 54 s; Hígado 687 · 18,9 · 68 s; Canal de Panamá 311 · 38,6 (solo 12 likes, muestra pequeña) · 69 s.
 1. **Los videos de 68-69 s se quedaron cortos de vistas:** esta semana los de 54-55 s llegaron a 1.229-1.325 vistas y los de 68-69 s a 311 y 687. En los 16 Shorts del canal, los de más de 65 s promedian unas 984 vistas y los de 55 s o menos unas 1.160 (sin contar los 2 del 19-nov). Evidencia moderada, y va en la misma dirección que los éxitos de la competencia (35-57 s). → **Objetivo 40-55 s; nunca más de 58 s** (PLAYBOOK actualizado).

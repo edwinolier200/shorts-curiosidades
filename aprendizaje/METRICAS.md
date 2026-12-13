@@ -24,3 +24,9 @@ Canal real: "Edin Tops", handle **@EdinTops16** (UCDuubcxo3t9V8HOnclNWZVw), 15 s
 
 2026-12-06: el canal tiene 16 Shorts publicados. Aún NO están publicados: 017 (pulso), 019 (prueba del piso), 020 (Mike Tyson, tocaba el viernes 4), 021 (Top 5) y 022 (10.000 pasos). Los 12 videos de la semana pasada no se volvieron a medir (para ahorrar créditos de TubeAlfred: quedan 6).
 | 2026-12-10 | ¿Sabes de dónde sacó Maluma su nombre? (025) | 2026-12-09 | 1700 | 20 | 1 | 11.8 | 46 s | captura de YouTube Studio del usuario a las 21 h 43 min: nº 1 de 10, retención media 61,6 % |
+
+2026-12-13 (estudio semanal, TubeAlfred, datos públicos): el canal muestra 21 Shorts. NO aparecen publicados 023, 024 (Bogotá) ni 027 (Murph). Sin volver a medir (TubeAlfred se quedó en 0 créditos tras 2 llamadas): 021, buñuelo, Bad Bunny, hígado y Panamá.
+| 2026-12-13 | ¿Sabes de dónde sacó Maluma su nombre? (025) | 2026-12-09 | 1803 | 21 | 1 | 11.6 | 46 s | 4 días; el más visto de la semana |
+| 2026-12-13 | Orina transparente (026) | 2026-12-11 | 1382 | 13 | 4 | 9.4 | 49 s | 2 días; reto A/B "escribe ANTES de ver el final" → 4 comentarios, el máximo de la semana |
+| 2026-12-13 | 10.000 pasos (022) | 2026-12-07 | 1189 | 16 | 0 | 13.5 | 59 s | 6 días; el más largo y el que menos vistas por día |
+| 2026-12-13 | Alimentos (028) | 2026-12-13 | 984 | 18 | 0 | 18.3 | 54 s | menos de 1 día: cifra provisional |
