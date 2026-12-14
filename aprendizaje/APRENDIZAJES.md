@@ -66,3 +66,5 @@ Datos visibles en la grabación: 4.658 me gusta, 91 comentarios, 2.423 guardados
 ## 2026-12-12 · Personajes que parezcan humanos
 - El usuario rechazó el atleta de "cápsulas" (brazos y piernas como tubos). Para personas usar engine/human2d.js (HU.human), no athlete2d.athlete: proporciones reales, músculos, manos, cara de perfil y miembros de atrás más oscuros.
 - Revisar siempre la pose en grande (miniatura) además de en pequeño: las manos planas, la barra y la cara se leen o no se leen a ese tamaño.
+
+- 2026-12-14 (usuario): "Esa voz de estos dos videos se escucha muy genérica y aburrida" (Piper). → Voz de respaldo = Chatterbox expresiva (exaggeration 0,85) con recorte de silencios y ×1,12; Piper solo si Chatterbox falla. Antonio sigue siendo la voz principal cuando hay 15 créditos o más.
