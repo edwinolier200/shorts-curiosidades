@@ -52,7 +52,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 027 | 2026-12-11 | ¿Aguantas la rutina de un Navy SEAL? El reto "Murph" (prometido por 020; promete "el próximo viernes: otra rutina imposible") | 🥊 Viernes: ¿Aguantas la rutina de…? |  | hecho (2026-12-11) |
 | 028 | 2026-12-12 | 5 alimentos que te ayudan a dormir mejor (prometido por 021; ÚLTIMO Top 5: el cierre anuncia "el próximo sábado: polémicas de artistas") | 🌱 Sábado: Top 5 (cierre de la serie) |  | hecho (2026-12-12) |
 | 029 | 2026-12-13 | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas cada noche? (prometido por 022; ÚLTIMO de la serie: el cierre anuncia "el próximo domingo: ¿por qué Venezuela se llama así?") | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? (cierre) | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas? 😴 | hecho |
-| 030 | 2026-12-14 | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía (prometido por 023; sin Don Tito) | 🫀 Lunes del cuerpo |  | pendiente |
+| 030 | 2026-12-14 | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía (prometido por 023; sin Don Tito) | 🫀 Lunes del cuerpo |  | hecho (2026-12-14) |
 | 031 | 2026-12-15 | ¿Por qué Medellín se llama Medellín? Viene de un pueblo de España. Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | pendiente |
 | 032 | 2026-12-16 | Shakira y la canción de despecho que rompió récords Guinness (Music Session 53, 2023) | 🎤 Miércoles de artistas virales |  | pendiente |
 | 033 | 2026-12-17 | ¿Subes 4 pisos de escaleras sin parar? Mira cuánto tardas y qué dice de tu corazón | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |

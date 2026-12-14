@@ -1,0 +1,751 @@
+{
+ "duration": 46.139,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.307,
+   "text": "Mientras ves esto, tu cerebro está comiendo.",
+   "words": [
+    {
+     "w": "Mientras",
+     "t": 0.25
+    },
+    {
+     "w": "ves",
+     "t": 0.55
+    },
+    {
+     "w": "esto,",
+     "t": 0.75
+    },
+    {
+     "w": "tu",
+     "t": 1.03
+    },
+    {
+     "w": "cerebro",
+     "t": 1.19
+    },
+    {
+     "w": "está",
+     "t": 1.59
+    },
+    {
+     "w": "comiendo.",
+     "t": 1.73
+    }
+   ],
+   "heard": " Mientras  ves  esto  tu  cerebro  está  comiendo.",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 2.607,
+   "end": 4.385,
+   "text": "Pesa apenas el dos por ciento de ti.",
+   "words": [
+    {
+     "w": "Pesa",
+     "t": 2.607
+    },
+    {
+     "w": "apenas",
+     "t": 2.727
+    },
+    {
+     "w": "el",
+     "t": 3.007
+    },
+    {
+     "w": "dos",
+     "t": 3.287
+    },
+    {
+     "w": "por",
+     "t": 3.481
+    },
+    {
+     "w": "ciento",
+     "t": 3.674
+    },
+    {
+     "w": "de",
+     "t": 3.867
+    },
+    {
+     "w": "ti.",
+     "t": 4.087
+    }
+   ],
+   "heard": " es  apenas  el  2 %  de  ti.",
+   "match": 0.62
+  },
+  {
+   "i": 3,
+   "start": 4.685,
+   "end": 6.441,
+   "text": "Pero se lleva un quinto de tu energía.",
+   "words": [
+    {
+     "w": "Pero",
+     "t": 4.685
+    },
+    {
+     "w": "se",
+     "t": 4.825
+    },
+    {
+     "w": "lleva",
+     "t": 4.985
+    },
+    {
+     "w": "un",
+     "t": 5.205
+    },
+    {
+     "w": "quinto",
+     "t": 5.365
+    },
+    {
+     "w": "de",
+     "t": 5.665
+    },
+    {
+     "w": "tu",
+     "t": 5.785
+    },
+    {
+     "w": "energía.",
+     "t": 5.905
+    }
+   ],
+   "heard": " pero  se  lleva  un  quinto  de  tu  energía.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 6.741,
+   "end": 9.233,
+   "text": "Como un bombillo de veinte vatios, siempre encendido.",
+   "words": [
+    {
+     "w": "Como",
+     "t": 6.741
+    },
+    {
+     "w": "un",
+     "t": 6.881
+    },
+    {
+     "w": "bombillo",
+     "t": 7.001
+    },
+    {
+     "w": "de",
+     "t": 7.401
+    },
+    {
+     "w": "veinte",
+     "t": 7.541
+    },
+    {
+     "w": "vatios,",
+     "t": 7.581
+    },
+    {
+     "w": "siempre",
+     "t": 8.021
+    },
+    {
+     "w": "encendido.",
+     "t": 8.461
+    }
+   ],
+   "heard": " Como  un  bombillo  de  20W  siempre  encendido.",
+   "match": 0.88
+  },
+  {
+   "i": 5,
+   "start": 9.533,
+   "end": 12.005,
+   "text": "Su comida favorita: el azúcar de tu sangre.",
+   "words": [
+    {
+     "w": "Su",
+     "t": 9.533
+    },
+    {
+     "w": "comida",
+     "t": 9.633
+    },
+    {
+     "w": "favorita:",
+     "t": 9.913
+    },
+    {
+     "w": "el",
+     "t": 10.813
+    },
+    {
+     "w": "azúcar",
+     "t": 10.913
+    },
+    {
+     "w": "de",
+     "t": 11.253
+    },
+    {
+     "w": "tu",
+     "t": 11.393
+    },
+    {
+     "w": "sangre.",
+     "t": 11.513
+    }
+   ],
+   "heard": " Su  comida  favorita,  el  azúcar  de  tu  sangre.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 12.305,
+   "end": 14.013,
+   "text": "Unos cien gramos de glucosa al día.",
+   "words": [
+    {
+     "w": "Unos",
+     "t": 12.305
+    },
+    {
+     "w": "cien",
+     "t": 12.485
+    },
+    {
+     "w": "gramos",
+     "t": 12.705
+    },
+    {
+     "w": "de",
+     "t": 13.085
+    },
+    {
+     "w": "glucosa",
+     "t": 13.165
+    },
+    {
+     "w": "al",
+     "t": 13.585
+    },
+    {
+     "w": "día.",
+     "t": 13.705
+    }
+   ],
+   "heard": " unos  100  gramos  de  glucosa  al  día.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 14.313,
+   "end": 16.112,
+   "text": "¿Y si piensas muy duro, consume mucho más?",
+   "words": [
+    {
+     "w": "¿Y",
+     "t": 14.313
+    },
+    {
+     "w": "si",
+     "t": 14.393
+    },
+    {
+     "w": "piensas",
+     "t": 14.433
+    },
+    {
+     "w": "muy",
+     "t": 14.793
+    },
+    {
+     "w": "duro,",
+     "t": 14.913
+    },
+    {
+     "w": "consume",
+     "t": 15.233
+    },
+    {
+     "w": "mucho",
+     "t": 15.413
+    },
+    {
+     "w": "más?",
+     "t": 15.673
+    }
+   ],
+   "heard": " Y  si  piensas  muy  duro,  consume  mucho  más.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 16.412,
+   "end": 18.372,
+   "text": "No. Apenas un poquito más.",
+   "words": [
+    {
+     "w": "No.",
+     "t": 16.412
+    },
+    {
+     "w": "Apenas",
+     "t": 16.972
+    },
+    {
+     "w": "un",
+     "t": 17.332
+    },
+    {
+     "w": "poquito",
+     "t": 17.592
+    },
+    {
+     "w": "más.",
+     "t": 17.832
+    }
+   ],
+   "heard": " No,  apenas  un  poquito  más.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 18.672,
+   "end": 20.752,
+   "text": "Casi todo lo gasta en mantenerse listo.",
+   "words": [
+    {
+     "w": "Casi",
+     "t": 18.672
+    },
+    {
+     "w": "todo",
+     "t": 18.852
+    },
+    {
+     "w": "lo",
+     "t": 19.072
+    },
+    {
+     "w": "gasta",
+     "t": 19.232
+    },
+    {
+     "w": "en",
+     "t": 19.552
+    },
+    {
+     "w": "mantenerse",
+     "t": 19.652
+    },
+    {
+     "w": "listo.",
+     "t": 20.232
+    }
+   ],
+   "heard": " Casi  todo  lo  gasta  en  mantenerse  listo.",
+   "match": 1.0
+  },
+  {
+   "i": 10,
+   "start": 21.052,
+   "end": 22.671,
+   "text": "Y de niño gastaba todavía más.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 21.052
+    },
+    {
+     "w": "de",
+     "t": 21.152
+    },
+    {
+     "w": "niño",
+     "t": 21.232
+    },
+    {
+     "w": "gastaba",
+     "t": 21.432
+    },
+    {
+     "w": "todavía",
+     "t": 21.812
+    },
+    {
+     "w": "más.",
+     "t": 22.112
+    }
+   ],
+   "heard": " y  de  niño  gastaba  todavía  más.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 22.971,
+   "end": 24.869,
+   "text": "Hacia los cinco años: casi dos tercios.",
+   "words": [
+    {
+     "w": "Hacia",
+     "t": 22.971
+    },
+    {
+     "w": "los",
+     "t": 23.151
+    },
+    {
+     "w": "cinco",
+     "t": 23.271
+    },
+    {
+     "w": "años:",
+     "t": 23.491
+    },
+    {
+     "w": "casi",
+     "t": 23.931
+    },
+    {
+     "w": "dos",
+     "t": 24.071
+    },
+    {
+     "w": "tercios.",
+     "t": 24.271
+    }
+   ],
+   "heard": " Hacia  los  cinco  años,  casi  dos  gracias.",
+   "match": 0.86
+  },
+  {
+   "i": 12,
+   "start": 25.169,
+   "end": 27.075,
+   "text": "Quizá por eso el cuerpo crece más despacio.",
+   "words": [
+    {
+     "w": "Quizá",
+     "t": 25.169
+    },
+    {
+     "w": "por",
+     "t": 25.369
+    },
+    {
+     "w": "eso",
+     "t": 25.489
+    },
+    {
+     "w": "el",
+     "t": 25.649
+    },
+    {
+     "w": "cuerpo",
+     "t": 25.809
+    },
+    {
+     "w": "crece",
+     "t": 26.009
+    },
+    {
+     "w": "más",
+     "t": 26.349
+    },
+    {
+     "w": "despacio.",
+     "t": 26.489
+    }
+   ],
+   "heard": " Quizá  por  eso  el  cuerpo  crece  más  despacio.",
+   "match": 1.0
+  },
+  {
+   "i": 13,
+   "start": 27.375,
+   "end": 29.515,
+   "text": "Esto no reemplaza la consulta con tu médico.",
+   "words": [
+    {
+     "w": "Esto",
+     "t": 27.375
+    },
+    {
+     "w": "no",
+     "t": 27.555
+    },
+    {
+     "w": "reemplaza",
+     "t": 27.735
+    },
+    {
+     "w": "la",
+     "t": 28.195
+    },
+    {
+     "w": "consulta",
+     "t": 28.295
+    },
+    {
+     "w": "con",
+     "t": 28.735
+    },
+    {
+     "w": "tu",
+     "t": 28.855
+    },
+    {
+     "w": "médico.",
+     "t": 28.995
+    }
+   ],
+   "heard": " Esto  no  reemplaza  la  consulta  con  tu  médico.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 29.815,
+   "end": 31.754,
+   "text": "Reto: ¿cuánto pesa un cerebro adulto?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 29.815
+    },
+    {
+     "w": "¿cuánto",
+     "t": 30.335
+    },
+    {
+     "w": "pesa",
+     "t": 30.615
+    },
+    {
+     "w": "un",
+     "t": 30.855
+    },
+    {
+     "w": "cerebro",
+     "t": 30.915
+    },
+    {
+     "w": "adulto?",
+     "t": 31.235
+    }
+   ],
+   "heard": " ¡Reto!  ¿Cuánto  pesa  un  cerebro  adulto?",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 32.054,
+   "end": 34.999,
+   "text": "A: un kilo y algo. B: tres kilos.",
+   "words": [
+    {
+     "w": "A:",
+     "t": 32.054
+    },
+    {
+     "w": "un",
+     "t": 32.494
+    },
+    {
+     "w": "kilo",
+     "t": 32.614
+    },
+    {
+     "w": "y",
+     "t": 32.874
+    },
+    {
+     "w": "algo.",
+     "t": 33.074
+    },
+    {
+     "w": "B:",
+     "t": 33.794
+    },
+    {
+     "w": "tres",
+     "t": 34.234
+    },
+    {
+     "w": "kilos.",
+     "t": 34.394
+    }
+   ],
+   "heard": " A.  Un  kilo  y  algo.  B.  Tres  kilos.",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 35.299,
+   "end": 37.488,
+   "text": "Escribe tu respuesta antes de ver el final.",
+   "words": [
+    {
+     "w": "Escribe",
+     "t": 35.299
+    },
+    {
+     "w": "tu",
+     "t": 35.659
+    },
+    {
+     "w": "respuesta",
+     "t": 35.839
+    },
+    {
+     "w": "antes",
+     "t": 36.279
+    },
+    {
+     "w": "de",
+     "t": 36.599
+    },
+    {
+     "w": "ver",
+     "t": 36.779
+    },
+    {
+     "w": "el",
+     "t": 36.899
+    },
+    {
+     "w": "final.",
+     "t": 37.039
+    }
+   ],
+   "heard": " Escribe  tu  respuesta  antes  de  ver  el  final.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 37.788,
+   "end": 39.939,
+   "text": "Guárdalo y mándaselo a quien piensa demasiado.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 37.788
+    },
+    {
+     "w": "y",
+     "t": 38.108
+    },
+    {
+     "w": "mándaselo",
+     "t": 38.208
+    },
+    {
+     "w": "a",
+     "t": 38.708
+    },
+    {
+     "w": "quien",
+     "t": 38.808
+    },
+    {
+     "w": "piensa",
+     "t": 38.888
+    },
+    {
+     "w": "demasiado.",
+     "t": 39.248
+    }
+   ],
+   "heard": " Guárdalo  y  mandaselo  a  quien  piensa  demasiado.",
+   "match": 0.86
+  },
+  {
+   "i": 18,
+   "start": 40.239,
+   "end": 42.577,
+   "text": "Respuesta: A. Poco más de un kilo.",
+   "words": [
+    {
+     "w": "Respuesta:",
+     "t": 40.239
+    },
+    {
+     "w": "A.",
+     "t": 40.719
+    },
+    {
+     "w": "Poco",
+     "t": 41.019
+    },
+    {
+     "w": "más",
+     "t": 41.659
+    },
+    {
+     "w": "de",
+     "t": 41.919
+    },
+    {
+     "w": "un",
+     "t": 42.059
+    },
+    {
+     "w": "kilo.",
+     "t": 42.199
+    }
+   ],
+   "heard": " respuesta  a  poco  más  de  un  kilo.",
+   "match": 1.0
+  },
+  {
+   "i": 19,
+   "start": 42.877,
+   "end": 45.139,
+   "text": "Mañana martes: ¿por qué Medellín se llama así?",
+   "words": [
+    {
+     "w": "Mañana",
+     "t": 42.877
+    },
+    {
+     "w": "martes:",
+     "t": 43.177
+    },
+    {
+     "w": "¿por",
+     "t": 43.757
+    },
+    {
+     "w": "qué",
+     "t": 43.857
+    },
+    {
+     "w": "Medellín",
+     "t": 43.997
+    },
+    {
+     "w": "se",
+     "t": 44.417
+    },
+    {
+     "w": "llama",
+     "t": 44.517
+    },
+    {
+     "w": "así?",
+     "t": 44.717
+    }
+   ],
+   "heard": " Mañana  martes,  ¿por  qué  Medellín  se  llama  así?",
+   "match": 1.0
+  }
+ ]
+}

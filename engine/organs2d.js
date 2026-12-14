@@ -192,21 +192,96 @@ export function legNerve(ctx, x, y, size, { t = 0, press = 0, block = 0, wake = 
   return { knee: P(kn), foot: P([190, 275]), hip: P(NPATH[0]) };
 }
 
-// ---- brain (2026-12-07): two pink hemispheres seen from the side, folds, stem. glow lights it up; dim greys it ("no news").
-export function brain(ctx, x, y, size, { glow = 0, dim = 0 } = {}) {
+// ---- brain v2 (2026-12-14, MEJORAS paso 1 en organs2d): side view facing LEFT (frontal lobe left), real silhouette:
+// cerebrum with frontal / temporal lobes, the lateral (Sylvian) fissure and the central sulcus, embossed folds (dark groove +
+// light lip), cerebellum with folia, a tapered brainstem; one light from the top-left (style2d lit/radialLit) + rim + bottom shade.
+//   brain(ctx, x, y, size, { glow, dim, face: null|'happy'|'hungry'|'strain'|'calm'|'sleep', t, energy: 0..1, look: [dx,dy] })
+// energy = sparks running along the folds (neurons firing); glow = warm halo; dim greys it out. Same extents as v1 (≈ 420×370).
+const BR_OUT = [[-188, 4], [-182, -58], [-146, -112], [-80, -150], [0, -162], [82, -150], [146, -112], [184, -52], [190, 10], [172, 52], [124, 66],
+  [70, 62], [26, 76], [-36, 92], [-100, 86], [-146, 64], [-174, 38]];
+const BR_SULCI = [
+  [[-120, 34], [-62, 16], [4, 2], [62, -20], [104, -6]],                         // lateral (Sylvian) fissure — deepest
+  [[8, -160], [-8, -112], [22, -72], [4, -26]],                                   // central sulcus
+  [[-166, -22], [-142, -62], [-152, -98]], [[-118, -124], [-98, -84], [-124, -44], [-108, -4]],
+  [[-58, -146], [-72, -100], [-42, -70], [-62, -30]], [[-96, -10], [-54, -40], [-16, -14]],
+  [[62, -148], [46, -102], [78, -76], [60, -40]], [[122, -122], [100, -84], [132, -52], [116, -22]],
+  [[168, -64], [142, -24], [166, 18]], [[-124, 62], [-64, 50], [-4, 52], [52, 40]], [[96, 22], [138, 34], [160, 8]],
+  [[-24, -112], [-4, -84]], [[92, -110], [110, -96]],
+];
+function brSmooth(ctx, pts, closed = false) {                // Catmull-Rom through the points
+  const n = pts.length, P = (i) => pts[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))];
+  ctx.moveTo(...pts[0]);
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2);
+    ctx.bezierCurveTo(p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, p2[0], p2[1]);
+  }
+  if (closed) ctx.closePath();
+}
+function brAlong(pts, u) {                                    // point at fraction u along a polyline
+  const L = []; let tot = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); L.push(d); tot += d; }
+  let r = u * tot; for (let i = 0; i < L.length; i++) { if (r <= L[i]) { const f = r / L[i]; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; } r -= L[i]; }
+  return pts[pts.length - 1];
+}
+export function brain(ctx, x, y, size, { glow = 0, dim = 0, face = null, t = 0, energy = 0, look = [0, 0] } = {}) {
   const s = size / 400; ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  const body = '#F29BB5', edge = '#7A2F4E';
-  if (glow > 0) { ctx.save(); ctx.globalAlpha = glow; ctx.shadowColor = '#FFE680'; ctx.shadowBlur = 70; ctx.fillStyle = 'rgba(255,230,128,0.35)'; ctx.beginPath(); ctx.ellipse(0, -10, 210, 160, 0, 0, 6.283); ctx.fill(); ctx.restore(); }
-  ctx.fillStyle = '#E07A9A'; ctx.strokeStyle = edge; ctx.lineWidth = 8; ctx.beginPath(); ctx.roundRect(10, 60, 50, 120, 24); ctx.fill(); ctx.stroke();   // stem
-  ctx.fillStyle = '#E58AA6'; ctx.beginPath(); ctx.ellipse(95, 80, 80, 48, -0.2, 0, 6.283); ctx.fill(); ctx.stroke();                                // cerebellum
-  const bumps = [[-150, 10, 62], [-125, -65, 70], [-45, -110, 76], [45, -112, 76], [128, -68, 70], [160, 8, 62], [95, 52, 62], [0, 62, 70], [-95, 55, 62], [0, -20, 130]];
-  const blob = () => { ctx.beginPath(); bumps.forEach(([bx, by, r]) => { ctx.moveTo(bx + r, by); ctx.arc(bx, by, r, 0, 6.283); }); };
-  blob(); ctx.strokeStyle = edge; ctx.lineWidth = 16; ctx.stroke();                 // outline = thick stroke under the fill
-  blob(); ctx.fillStyle = body; ctx.fill();
-  ctx.fillStyle = 'rgba(255,255,255,0.25)'; ctx.beginPath(); ctx.ellipse(-60, -95, 60, 24, -0.3, 0, 6.283); ctx.fill();
-  ctx.strokeStyle = 'rgba(122,47,78,0.75)'; ctx.lineWidth = 9;
-  [[[-130, -20], [-80, -60], [-30, -30]], [[-60, 30], [-10, -10], [40, 30]], [[30, -80], [70, -40], [120, -70]], [[60, 10], [110, -10], [140, 30]], [[-110, 50], [-60, 75], [-20, 50]], [[-40, -90], [0, -60], [20, -100]]].forEach((q) => {
-    ctx.beginPath(); ctx.moveTo(...q[0]); ctx.quadraticCurveTo(...q[1], ...q[2]); ctx.stroke(); });
-  if (dim > 0) { ctx.globalAlpha = dim * 0.45; blob(); ctx.fillStyle = '#3A3F55'; ctx.fill(); ctx.globalAlpha = 1; }
+  const BODY = '#F59AB4', DEEP = '#C9577D', EDGE = '#6E2445';
+  if (glow > 0) { ctx.save(); ctx.globalAlpha = glow; const g = ctx.createRadialGradient(0, -30, 40, 0, -20, 260); g.addColorStop(0, 'rgba(255,232,130,0.55)'); g.addColorStop(1, 'rgba(255,232,130,0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, -20, 260, 0, 6.283); ctx.fill(); ctx.restore(); }
+  // brainstem (tapered, behind) and cerebellum (behind the occipital lobe)
+  ctx.beginPath(); ctx.moveTo(18, 50); ctx.bezierCurveTo(16, 110, 30, 150, 34, 196); ctx.lineTo(78, 196); ctx.bezierCurveTo(80, 150, 92, 104, 96, 52); ctx.closePath();
+  ctx.fillStyle = lit(ctx, '#E5809F', 18, 0, 96, 0); ctx.fill(); ctx.strokeStyle = EDGE; ctx.lineWidth = 9; ctx.stroke();
+  ctx.save(); ctx.translate(118, 92); ctx.rotate(-0.12);
+  ctx.beginPath(); ctx.ellipse(0, 0, 82, 50, 0, 0, 6.283); ctx.fillStyle = radialLit(ctx, '#EC8DAA', 0, 0, 82); ctx.fill(); ctx.lineWidth = 9; ctx.stroke();
+  ctx.save(); ctx.clip(); ctx.strokeStyle = 'rgba(110,36,69,0.55)'; ctx.lineWidth = 4.5;
+  for (let i = -3; i <= 3; i++) { ctx.beginPath(); ctx.ellipse(-8, i * 13 + 6, 92, 20 + Math.abs(i) * 2, 0, 3.4, 6.0); ctx.stroke(); }
+  ctx.restore(); ctx.restore();
+  // cerebrum: thick ink outline under a lit fill
+  const out = () => { ctx.beginPath(); brSmooth(ctx, BR_OUT, true); };
+  out(); ctx.strokeStyle = EDGE; ctx.lineWidth = 18; ctx.stroke();
+  out(); ctx.fillStyle = lit(ctx, BODY, -150, -150, 150, 90, { k: 1.1 }); ctx.fill();
+  ctx.save(); out(); ctx.clip();
+  // bottom/back shade and a soft top-left sheen
+  let g = ctx.createLinearGradient(0, -40, 40, 100); g.addColorStop(0, 'rgba(150,40,80,0)'); g.addColorStop(1, 'rgba(150,40,80,0.35)'); ctx.fillStyle = g; ctx.fillRect(-200, -170, 400, 280);
+  g = ctx.createRadialGradient(-90, -110, 10, -90, -110, 150); g.addColorStop(0, 'rgba(255,255,255,0.42)'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(-200, -170, 400, 280);
+  // embossed folds: light lip (offset up-left), then the dark groove
+  BR_SULCI.forEach((pts, i) => { const w = i === 0 ? 13 : i === 1 ? 10 : 8;
+    ctx.beginPath(); brSmooth(ctx, pts.map(([a, b]) => [a - 3, b - 4])); ctx.strokeStyle = 'rgba(255,225,235,0.7)'; ctx.lineWidth = w * 0.7; ctx.stroke();
+    ctx.beginPath(); brSmooth(ctx, pts); ctx.strokeStyle = i === 0 ? EDGE : DEEP; ctx.lineWidth = w; ctx.stroke(); });
+  // temporal lobe gets its own slightly darker tone under the Sylvian fissure
+  ctx.beginPath(); brSmooth(ctx, [[-180, 30], ...BR_SULCI[0], [190, 0], [190, 120], [-190, 120]]); ctx.closePath(); ctx.fillStyle = 'rgba(170,50,95,0.12)'; ctx.fill();
+  ctx.restore();
+  // rim light on the top-left edge
+  ctx.save(); out(); ctx.clip(); out(); ctx.strokeStyle = 'rgba(255,240,245,0.55)'; ctx.lineWidth = 10; ctx.translate(6, 8); ctx.stroke(); ctx.restore();
+  // energy: sparks running along the folds
+  if (energy > 0) {
+    ctx.save(); ctx.globalCompositeOperation = 'lighter';
+    BR_SULCI.slice(0, 11).forEach((pts, i) => { for (let j = 0; j < 2; j++) {
+      const u = (t * (0.45 + (i % 4) * 0.12) + i * 0.37 + j * 0.5) % 1, [px, py] = brAlong(pts, u), r = (9 + 5 * Math.sin(t * 9 + i)) * energy;
+      const gg = ctx.createRadialGradient(px, py, 0, px, py, r * 3); gg.addColorStop(0, `rgba(255,250,200,${0.95 * energy})`); gg.addColorStop(0.35, `rgba(255,210,80,${0.6 * energy})`); gg.addColorStop(1, 'rgba(255,200,60,0)');
+      ctx.fillStyle = gg; ctx.beginPath(); ctx.arc(px, py, r * 3, 0, 6.283); ctx.fill(); } });
+    ctx.restore();
+  }
+  // optional face on the side of the brain (eyes + mouth), blinking every ~3.4 s
+  if (face) {
+    const [lx, ly] = look, blink = face === 'sleep' || ((t + 0.6) % 3.4) < 0.12;
+    const eye = (ex, ey) => { ctx.save(); ctx.translate(ex, ey);
+      if (blink || face === 'happy') { ctx.strokeStyle = '#2A0E1C'; ctx.lineWidth = 8; ctx.beginPath(); if (face === 'happy' && !blink) ctx.arc(0, 8, 20, 3.5, 5.9); else ctx.arc(0, -4, 20, 0.4, 2.7); ctx.stroke(); ctx.restore(); return; }
+      const sq = face === 'strain' ? 0.55 : 1;
+      ctx.fillStyle = '#FFFFFF'; ctx.strokeStyle = '#2A0E1C'; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(0, 0, 24, 30 * sq, 0, 0, 6.283); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#2A0E1C'; ctx.beginPath(); ctx.arc(lx * 8 - 3, ly * 8 + 3 * sq, 13 * Math.min(1, sq + 0.2), 0, 6.283); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(lx * 8 - 8, ly * 8 - 5 * sq, 4.5, 0, 6.283); ctx.fill();
+      if (face === 'strain') { ctx.strokeStyle = '#2A0E1C'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(-26, -34); ctx.lineTo(24, -22); ctx.stroke(); }
+      ctx.restore(); };
+    eye(-96, -40); eye(-26, -46);
+    ctx.fillStyle = 'rgba(255,90,120,0.35)'; [[-128, 4], [6, -6]].forEach(([cx, cy]) => { ctx.beginPath(); ctx.ellipse(cx, cy, 20, 11, 0, 0, 6.283); ctx.fill(); });
+    ctx.strokeStyle = '#2A0E1C'; ctx.lineWidth = 7; ctx.fillStyle = '#7A1E3C';
+    if (face === 'hungry') { const o = 14 + 8 * Math.abs(Math.sin(t * 6)); ctx.beginPath(); ctx.ellipse(-60, 8, 26, o, 0, 0, 6.283); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#FF7F9A'; ctx.beginPath(); ctx.ellipse(-60, 8 + o * 0.5, 15, o * 0.35, 0, 0, 6.283); ctx.fill(); }
+    else if (face === 'strain') { ctx.beginPath(); ctx.moveTo(-84, 10); for (let k = 0; k <= 6; k++) ctx.lineTo(-84 + k * 8, 10 + (k % 2 ? -6 : 6)); ctx.stroke();
+      ctx.fillStyle = '#7FD3FF'; ctx.beginPath(); ctx.ellipse(-150, -70 + ((t * 40) % 30), 9, 14, 0, 0, 6.283); ctx.fill(); ctx.lineWidth = 4; ctx.stroke(); }
+    else if (face === 'sleep') { ctx.beginPath(); ctx.ellipse(-60, 8, 10, 7, 0, 0, 6.283); ctx.fill(); ctx.stroke(); }
+    else { ctx.beginPath(); ctx.arc(-60, -6, 26, 0.35, 2.8); ctx.stroke(); }
+  }
+  if (dim > 0) { ctx.save(); ctx.globalAlpha = dim * 0.45; out(); ctx.fillStyle = '#3A3F55'; ctx.fill(); ctx.restore(); }
   ctx.restore();
 }

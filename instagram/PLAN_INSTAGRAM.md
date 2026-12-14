@@ -16,7 +16,7 @@ Pedido del usuario (2026-12-07): en Instagram van **consejos de salud que llamen
 | vie 11-dic | 027 Reto Murph | ¿Aguantas la rutina de un Navy SEAL? | listo (publicar hoy 11-dic) |
 | sáb 12-dic | 028 5 alimentos para dormir | ¿Crees que para dormir solo sirven las pastillas? Mira tu cocina | listo (publicar hoy 12-dic) |
 | dom 13-dic | 029 Dormir 5 horas | ¿Duermes 5 horas? Esto le pasa a tu cuerpo | listo (publicar hoy 13-dic) |
-| lun 14-dic | 030 Tu cerebro gasta 20 % | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía | sale ese día |
+| lun 14-dic | 030 Tu cerebro gasta 20 % | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía | listo (publicar hoy 14-dic) |
 | mar 15-dic | 019 Levántate del piso | ¿Te levantas del piso sin manos? Haz la prueba | listo |
 | mié 16-dic | 021 5 hábitos para envejecer lento | El hábito Nº 1 para envejecer lento no es el ejercicio | listo |
 | jue 17-dic | 033 Prueba de las escaleras | ¿Subes 4 pisos sin parar? Mira qué dice de tu corazón | sale ese día |
