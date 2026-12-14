@@ -136,3 +136,5 @@
 - Aplicado el estudio del 13-dic: 47 s (meta 45-50 s), reto A/B con "escribe tu respuesta antes de ver el final" (voz + cartel) y la respuesta revelada al final para que se vea hasta el final.
 - Voz: Piper davefx (vidIQ 4 créditos hasta el 24-dic). Whisper medium: "gasta" sonaba "basta" y "glotón"/"comelón" → "flotón"/"comedón": se reescribieron ("consume mucho más", "de niño gastaba todavía más").
 - Hoja de contacto: la tarjeta del gancho tapaba a la persona, las opciones del quiz no cabían ("UN KILO Y ALGO" → "1 KILO Y ALGO"), la leyenda del gráfico se salía y "MAÑANA" no cabía en la etiqueta de seriesCard (máx. ~6 letras) → corregido antes del render.
+- QA: 12/12 al primer render (antes, 029: 11/12). Render ≈ 21 min (1,1 fps). Imagen antes/después: aprendizaje/antes_despues_030_cerebro.png.
+- Lo que hay que mejorar: el "niño de 5 años" se ve como un adulto pequeño (human2d no tiene niño) → MEJORAS; el gráfico de la escena 12 tarda 0,5 s en dibujarse y el primer cuadro se ve vacío.

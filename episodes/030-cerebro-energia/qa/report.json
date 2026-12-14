@@ -1,0 +1,18 @@
+{
+ "slug": "030-cerebro-energia",
+ "date": "2026-12-14",
+ "duration": 46.8,
+ "mean_light": 74.6,
+ "worst_blown_pct": 3.2,
+ "worst_crushed_pct": 0.3,
+ "visual_changes_per_10s": 19.6,
+ "longest_still_s": 1.0,
+ "lufs": -14.1,
+ "true_peak_dbfs": -1.1,
+ "voice_match": 1.0,
+ "misheard_words": [],
+ "voice_end_s": 45.02,
+ "tail_mean_db": -29.7,
+ "passed": 12,
+ "total": 12
+}
