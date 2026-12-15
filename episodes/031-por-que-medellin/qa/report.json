@@ -1,0 +1,22 @@
+{
+ "slug": "031-por-que-medellin",
+ "date": "2026-12-15",
+ "duration": 52.5,
+ "mean_light": 101.8,
+ "worst_blown_pct": 1.5,
+ "worst_crushed_pct": 0.3,
+ "visual_changes_per_10s": 18.1,
+ "longest_still_s": 2.0,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.2,
+ "voice_match": 0.978,
+ "misheard_words": [
+  "metellinum",
+  "metelo",
+  "quinto"
+ ],
+ "voice_end_s": 50.86,
+ "tail_mean_db": -29.4,
+ "passed": 11,
+ "total": 12
+}

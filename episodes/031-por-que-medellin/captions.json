@@ -1,0 +1,1399 @@
+{
+"segments": [
+{
+"i": 1,
+"start": 0.25,
+"end": 1.984
+},
+{
+"i": 2,
+"start": 2.134,
+"end": 4.458
+},
+{
+"i": 3,
+"start": 4.608,
+"end": 7.989
+},
+{
+"i": 4,
+"start": 8.139,
+"end": 10.345
+},
+{
+"i": 5,
+"start": 10.495,
+"end": 13.461
+},
+{
+"i": 6,
+"start": 13.611,
+"end": 18.167
+},
+{
+"i": 7,
+"start": 18.317,
+"end": 20.837
+},
+{
+"i": 8,
+"start": 20.987,
+"end": 23.056
+},
+{
+"i": 9,
+"start": 23.206,
+"end": 25.05
+},
+{
+"i": 10,
+"start": 25.2,
+"end": 27.193
+},
+{
+"i": 11,
+"start": 27.343,
+"end": 29.92
+},
+{
+"i": 12,
+"start": 30.07,
+"end": 33.368
+},
+{
+"i": 13,
+"start": 33.518,
+"end": 36.007
+},
+{
+"i": 14,
+"start": 36.157,
+"end": 38.614
+},
+{
+"i": 15,
+"start": 38.764,
+"end": 42.114
+},
+{
+"i": 16,
+"start": 42.264,
+"end": 45.897
+},
+{
+"i": 17,
+"start": 46.047,
+"end": 47.697
+},
+{
+"i": 18,
+"start": 47.847,
+"end": 50.841
+}
+],
+"captions": [
+{
+"t": 0.25,
+"seg": 1,
+"words": [
+{
+"w": "¿SABES",
+"o": "¿Sabes",
+"t": 0.25,
+"k": false
+},
+{
+"w": "POR",
+"o": "por",
+"t": 0.49,
+"k": false
+},
+{
+"w": "QUÉ",
+"o": "qué",
+"t": 0.63,
+"k": false
+}
+],
+"end": 0.85
+},
+{
+"t": 0.85,
+"seg": 1,
+"words": [
+{
+"w": "MEDELLÍN",
+"o": "Medellín",
+"t": 0.85,
+"k": true
+},
+{
+"w": "SE",
+"o": "se",
+"t": 1.37,
+"k": false
+},
+{
+"w": "LLAMA",
+"o": "llama",
+"t": 1.43,
+"k": false
+}
+],
+"end": 1.67
+},
+{
+"t": 1.67,
+"seg": 1,
+"words": [
+{
+"w": "ASÍ?",
+"o": "así?",
+"t": 1.67,
+"k": true
+}
+],
+"end": 2.134
+},
+{
+"t": 2.134,
+"seg": 2,
+"words": [
+{
+"w": "TE",
+"o": "Te",
+"t": 2.134,
+"k": false
+},
+{
+"w": "ADELANTO:",
+"o": "adelanto:",
+"t": 2.174,
+"k": false
+}
+],
+"end": 2.854
+},
+{
+"t": 2.854,
+"seg": 2,
+"words": [
+{
+"w": "EL",
+"o": "el",
+"t": 2.854,
+"k": false
+},
+{
+"w": "NOMBRE",
+"o": "nombre",
+"t": 3.014,
+"k": false
+},
+{
+"w": "NO",
+"o": "no",
+"t": 3.354,
+"k": false
+}
+],
+"end": 3.634
+},
+{
+"t": 3.634,
+"seg": 2,
+"words": [
+{
+"w": "ES",
+"o": "es",
+"t": 3.634,
+"k": false
+},
+{
+"w": "COLOMBIANO.",
+"o": "colombiano.",
+"t": 3.794,
+"k": true
+}
+],
+"end": 4.608
+},
+{
+"t": 4.608,
+"seg": 3,
+"words": [
+{
+"w": "EN",
+"o": "En",
+"t": 4.608,
+"k": false
+},
+{
+"w": "MIL",
+"o": "mil",
+"t": 4.748,
+"k": false
+}
+],
+"end": 4.788
+},
+{
+"t": 4.788,
+"seg": 3,
+"words": [
+{
+"w": "SEISCIENTOS",
+"o": "seiscientos",
+"t": 4.788,
+"k": false
+}
+],
+"end": 4.828
+},
+{
+"t": 4.828,
+"seg": 3,
+"words": [
+{
+"w": "DIECISÉIS:",
+"o": "dieciséis:",
+"t": 4.828,
+"k": true
+}
+],
+"end": 6.828
+},
+{
+"t": 6.828,
+"seg": 3,
+"words": [
+{
+"w": "SAN",
+"o": "San",
+"t": 6.828,
+"k": false
+},
+{
+"w": "LORENZO",
+"o": "Lorenzo",
+"t": 6.948,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 7.448,
+"k": false
+}
+],
+"end": 7.588
+},
+{
+"t": 7.588,
+"seg": 3,
+"words": [
+{
+"w": "ABURRÁ.",
+"o": "Aburrá.",
+"t": 7.588,
+"k": true
+}
+],
+"end": 8.139
+},
+{
+"t": 8.139,
+"seg": 4,
+"words": [
+{
+"w": "UN",
+"o": "Un",
+"t": 8.139,
+"k": false
+},
+{
+"w": "POBLADO",
+"o": "poblado",
+"t": 8.259,
+"k": false
+},
+{
+"w": "PARA",
+"o": "para",
+"t": 8.699,
+"k": false
+}
+],
+"end": 8.899
+},
+{
+"t": 8.899,
+"seg": 4,
+"words": [
+{
+"w": "PROTEGER",
+"o": "proteger",
+"t": 8.899,
+"k": false
+},
+{
+"w": "A",
+"o": "a",
+"t": 9.399,
+"k": false
+},
+{
+"w": "LOS",
+"o": "los",
+"t": 9.499,
+"k": false
+}
+],
+"end": 9.619
+},
+{
+"t": 9.619,
+"seg": 4,
+"words": [
+{
+"w": "INDÍGENAS.",
+"o": "indígenas.",
+"t": 9.619,
+"k": true
+}
+],
+"end": 10.495
+},
+{
+"t": 10.495,
+"seg": 5,
+"words": [
+{
+"w": "HASTA",
+"o": "Hasta",
+"t": 10.495,
+"k": false
+},
+{
+"w": "QUE",
+"o": "que",
+"t": 10.755,
+"k": false
+},
+{
+"w": "LLEGÓ",
+"o": "llegó",
+"t": 10.915,
+"k": false
+}
+],
+"end": 11.155
+},
+{
+"t": 11.155,
+"seg": 5,
+"words": [
+{
+"w": "MIL",
+"o": "mil",
+"t": 11.155,
+"k": false
+},
+{
+"w": "SEISCIENTOS",
+"o": "seiscientos",
+"t": 11.195,
+"k": false
+}
+],
+"end": 11.235
+},
+{
+"t": 11.235,
+"seg": 5,
+"words": [
+{
+"w": "SETENTA",
+"o": "setenta",
+"t": 11.235,
+"k": true
+},
+{
+"w": "Y",
+"o": "y",
+"t": 11.275,
+"k": false
+},
+{
+"w": "CINCO.",
+"o": "cinco.",
+"t": 11.315,
+"k": true
+}
+],
+"end": 13.611
+},
+{
+"t": 13.611,
+"seg": 6,
+"words": [
+{
+"w": "LA",
+"o": "La",
+"t": 13.611,
+"k": false
+},
+{
+"w": "VOLVIERON",
+"o": "volvieron",
+"t": 14.311,
+"k": false
+}
+],
+"end": 14.691
+},
+{
+"t": 14.691,
+"seg": 6,
+"words": [
+{
+"w": "VILLA,",
+"o": "villa,",
+"t": 14.691,
+"k": true
+}
+],
+"end": 15.311
+},
+{
+"t": 15.311,
+"seg": 6,
+"words": [
+{
+"w": "CON",
+"o": "con",
+"t": 15.311,
+"k": false
+},
+{
+"w": "UN",
+"o": "un",
+"t": 15.611,
+"k": false
+},
+{
+"w": "NOMBRE",
+"o": "nombre",
+"t": 15.711,
+"k": false
+}
+],
+"end": 15.991
+},
+{
+"t": 15.991,
+"seg": 6,
+"words": [
+{
+"w": "LARGUÍSIMO.",
+"o": "larguísimo.",
+"t": 15.991,
+"k": true
+}
+],
+"end": 18.317
+},
+{
+"t": 18.317,
+"seg": 7,
+"words": [
+{
+"w": "VILLA",
+"o": "Villa",
+"t": 18.317,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 18.577,
+"k": false
+},
+{
+"w": "NUESTRA",
+"o": "Nuestra",
+"t": 18.737,
+"k": false
+}
+],
+"end": 19.037
+},
+{
+"t": 19.037,
+"seg": 7,
+"words": [
+{
+"w": "SEÑORA",
+"o": "Señora",
+"t": 19.037,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 19.497,
+"k": false
+},
+{
+"w": "LA",
+"o": "la",
+"t": 19.597,
+"k": false
+}
+],
+"end": 19.697
+},
+{
+"t": 19.697,
+"seg": 7,
+"words": [
+{
+"w": "CANDELARIA",
+"o": "Candelaria",
+"t": 19.697,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 20.217,
+"k": false
+}
+],
+"end": 20.357
+},
+{
+"t": 20.357,
+"seg": 7,
+"words": [
+{
+"w": "MEDELLÍN.",
+"o": "Medellín.",
+"t": 20.357,
+"k": true
+}
+],
+"end": 20.987
+},
+{
+"t": 20.987,
+"seg": 8,
+"words": [
+{
+"w": "¿Y",
+"o": "¿Y",
+"t": 20.987,
+"k": false
+},
+{
+"w": "POR",
+"o": "por",
+"t": 21.067,
+"k": false
+},
+{
+"w": "QUÉ",
+"o": "qué",
+"t": 21.207,
+"k": false
+}
+],
+"end": 21.347
+},
+{
+"t": 21.347,
+"seg": 8,
+"words": [
+{
+"w": "MEDELLÍN?",
+"o": "Medellín?",
+"t": 21.347,
+"k": false
+}
+],
+"end": 22.027
+},
+{
+"t": 22.027,
+"seg": 8,
+"words": [
+{
+"w": "POR",
+"o": "Por",
+"t": 22.027,
+"k": false
+},
+{
+"w": "UN",
+"o": "un",
+"t": 22.167,
+"k": false
+},
+{
+"w": "CONDE",
+"o": "conde",
+"t": 22.267,
+"k": true
+}
+],
+"end": 22.467
+},
+{
+"t": 22.467,
+"seg": 8,
+"words": [
+{
+"w": "ESPAÑOL.",
+"o": "español.",
+"t": 22.467,
+"k": true
+}
+],
+"end": 23.206
+},
+{
+"t": 23.206,
+"seg": 9,
+"words": [
+{
+"w": "AYUDÓ",
+"o": "Ayudó",
+"t": 23.206,
+"k": false
+},
+{
+"w": "A",
+"o": "a",
+"t": 23.526,
+"k": false
+},
+{
+"w": "QUE",
+"o": "que",
+"t": 23.646,
+"k": false
+}
+],
+"end": 23.746
+},
+{
+"t": 23.746,
+"seg": 9,
+"words": [
+{
+"w": "APROBARAN",
+"o": "aprobaran",
+"t": 23.746,
+"k": false
+},
+{
+"w": "LA",
+"o": "la",
+"t": 24.206,
+"k": false
+}
+],
+"end": 24.306
+},
+{
+"t": 24.306,
+"seg": 9,
+"words": [
+{
+"w": "VILLA",
+"o": "villa",
+"t": 24.306,
+"k": false
+},
+{
+"w": "EN",
+"o": "en",
+"t": 24.466,
+"k": false
+},
+{
+"w": "ESPAÑA.",
+"o": "España.",
+"t": 24.606,
+"k": true
+}
+],
+"end": 25.2
+},
+{
+"t": 25.2,
+"seg": 10,
+"words": [
+{
+"w": "SU",
+"o": "Su",
+"t": 25.2,
+"k": false
+},
+{
+"w": "TÍTULO",
+"o": "título",
+"t": 25.28,
+"k": false
+},
+{
+"w": "VENÍA",
+"o": "venía",
+"t": 25.54,
+"k": false
+}
+],
+"end": 25.98
+},
+{
+"t": 25.98,
+"seg": 10,
+"words": [
+{
+"w": "DE",
+"o": "de",
+"t": 25.98,
+"k": false
+},
+{
+"w": "UN",
+"o": "un",
+"t": 26.12,
+"k": false
+},
+{
+"w": "PUEBLO",
+"o": "pueblo",
+"t": 26.2,
+"k": false
+}
+],
+"end": 26.42
+},
+{
+"t": 26.42,
+"seg": 10,
+"words": [
+{
+"w": "DE",
+"o": "de",
+"t": 26.42,
+"k": false
+},
+{
+"w": "EXTREMADURA.",
+"o": "Extremadura.",
+"t": 26.58,
+"k": true
+}
+],
+"end": 27.343
+},
+{
+"t": 27.343,
+"seg": 11,
+"words": [
+{
+"w": "RETO:",
+"o": "Reto:",
+"t": 27.343,
+"k": true
+}
+],
+"end": 28.143
+},
+{
+"t": 28.143,
+"seg": 11,
+"words": [
+{
+"w": "¿CUÁNTOS",
+"o": "¿cuántos",
+"t": 28.143,
+"k": false
+},
+{
+"w": "AÑOS",
+"o": "años",
+"t": 28.483,
+"k": true
+}
+],
+"end": 28.643
+},
+{
+"t": 28.643,
+"seg": 11,
+"words": [
+{
+"w": "TIENE",
+"o": "tiene",
+"t": 28.643,
+"k": false
+},
+{
+"w": "LA",
+"o": "la",
+"t": 28.943,
+"k": false
+},
+{
+"w": "PALABRA",
+"o": "palabra",
+"t": 29.063,
+"k": false
+}
+],
+"end": 29.363
+},
+{
+"t": 29.363,
+"seg": 11,
+"words": [
+{
+"w": "MEDELLÍN?",
+"o": "Medellín?",
+"t": 29.363,
+"k": false
+}
+],
+"end": 30.07
+},
+{
+"t": 30.07,
+"seg": 12,
+"words": [
+{
+"w": "LA",
+"o": "La",
+"t": 30.07,
+"k": false
+},
+{
+"w": "A:",
+"o": "A:",
+"t": 30.21,
+"k": true
+}
+],
+"end": 30.67
+},
+{
+"t": 30.67,
+"seg": 12,
+"words": [
+{
+"w": "TRESCIENTOS",
+"o": "trescientos",
+"t": 30.67,
+"k": false
+}
+],
+"end": 30.71
+},
+{
+"t": 30.71,
+"seg": 12,
+"words": [
+{
+"w": "CINCUENTA.",
+"o": "cincuenta.",
+"t": 30.71,
+"k": false
+}
+],
+"end": 31.97
+},
+{
+"t": 31.97,
+"seg": 12,
+"words": [
+{
+"w": "LA",
+"o": "La",
+"t": 31.97,
+"k": false
+},
+{
+"w": "B:",
+"o": "B:",
+"t": 32.23,
+"k": true
+}
+],
+"end": 32.61
+},
+{
+"t": 32.61,
+"seg": 12,
+"words": [
+{
+"w": "MÁS",
+"o": "más",
+"t": 32.61,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 32.75,
+"k": false
+},
+{
+"w": "DOS",
+"o": "dos",
+"t": 32.91,
+"k": false
+}
+],
+"end": 33.09
+},
+{
+"t": 33.09,
+"seg": 12,
+"words": [
+{
+"w": "MIL.",
+"o": "mil.",
+"t": 33.09,
+"k": false
+}
+],
+"end": 33.518
+},
+{
+"t": 33.518,
+"seg": 13,
+"words": [
+{
+"w": "ESCRIBE",
+"o": "Escribe",
+"t": 33.518,
+"k": false
+},
+{
+"w": "TU",
+"o": "tu",
+"t": 33.898,
+"k": false
+}
+],
+"end": 34.118
+},
+{
+"t": 34.118,
+"seg": 13,
+"words": [
+{
+"w": "RESPUESTA",
+"o": "respuesta",
+"t": 34.118,
+"k": false
+},
+{
+"w": "ANTES",
+"o": "antes",
+"t": 34.678,
+"k": true
+}
+],
+"end": 35.198
+},
+{
+"t": 35.198,
+"seg": 13,
+"words": [
+{
+"w": "DE",
+"o": "de",
+"t": 35.198,
+"k": false
+},
+{
+"w": "VER",
+"o": "ver",
+"t": 35.418,
+"k": false
+},
+{
+"w": "EL",
+"o": "el",
+"t": 35.558,
+"k": false
+}
+],
+"end": 35.658
+},
+{
+"t": 35.658,
+"seg": 13,
+"words": [
+{
+"w": "FINAL.",
+"o": "final.",
+"t": 35.658,
+"k": false
+}
+],
+"end": 36.157
+},
+{
+"t": 36.157,
+"seg": 14,
+"words": [
+{
+"w": "GUÁRDALO",
+"o": "Guárdalo",
+"t": 36.157,
+"k": true
+},
+{
+"w": "Y",
+"o": "y",
+"t": 36.697,
+"k": false
+}
+],
+"end": 36.937
+},
+{
+"t": 36.937,
+"seg": 14,
+"words": [
+{
+"w": "MÁNDASELO",
+"o": "mándaselo",
+"t": 36.937,
+"k": false
+},
+{
+"w": "A",
+"o": "a",
+"t": 37.677,
+"k": false
+}
+],
+"end": 37.857
+},
+{
+"t": 37.857,
+"seg": 14,
+"words": [
+{
+"w": "ALGUIEN",
+"o": "alguien",
+"t": 37.857,
+"k": false
+},
+{
+"w": "PAISA.",
+"o": "paisa.",
+"t": 38.097,
+"k": true
+}
+],
+"end": 38.864
+},
+{
+"t": 39.524,
+"seg": 15,
+"words": [
+{
+"w": "RESPUESTA:",
+"o": "Respuesta:",
+"t": 39.524,
+"k": false
+}
+],
+"end": 39.964
+},
+{
+"t": 39.964,
+"seg": 15,
+"words": [
+{
+"w": "LA",
+"o": "la",
+"t": 39.964,
+"k": false
+},
+{
+"w": "B.",
+"o": "B.",
+"t": 40.284,
+"k": true
+}
+],
+"end": 40.484
+},
+{
+"t": 40.484,
+"seg": 15,
+"words": [
+{
+"w": "VIENE",
+"o": "Viene",
+"t": 40.484,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 40.984,
+"k": false
+},
+{
+"w": "UNA",
+"o": "una",
+"t": 41.144,
+"k": false
+}
+],
+"end": 41.284
+},
+{
+"t": 41.284,
+"seg": 15,
+"words": [
+{
+"w": "CIUDAD",
+"o": "ciudad",
+"t": 41.284,
+"k": false
+},
+{
+"w": "ROMANA.",
+"o": "romana.",
+"t": 41.504,
+"k": true
+}
+],
+"end": 42.264
+},
+{
+"t": 42.264,
+"seg": 16,
+"words": [
+{
+"w": "METELLINUM,",
+"o": "Metellinum,",
+"t": 42.264,
+"k": true
+}
+],
+"end": 43.164
+},
+{
+"t": 43.164,
+"seg": 16,
+"words": [
+{
+"w": "FUNDADA",
+"o": "fundada",
+"t": 43.164,
+"k": false
+},
+{
+"w": "POR",
+"o": "por",
+"t": 43.724,
+"k": false
+},
+{
+"w": "EL",
+"o": "el",
+"t": 44.004,
+"k": false
+}
+],
+"end": 44.144
+},
+{
+"t": 44.144,
+"seg": 16,
+"words": [
+{
+"w": "CÓNSUL",
+"o": "cónsul",
+"t": 44.144,
+"k": false
+},
+{
+"w": "QUINTO",
+"o": "Quinto",
+"t": 44.584,
+"k": false
+}
+],
+"end": 44.964
+},
+{
+"t": 44.964,
+"seg": 16,
+"words": [
+{
+"w": "CECILIO",
+"o": "Cecilio",
+"t": 44.964,
+"k": false
+},
+{
+"w": "METELO.",
+"o": "Metelo.",
+"t": 45.464,
+"k": true
+}
+],
+"end": 46.047
+},
+{
+"t": 46.047,
+"seg": 17,
+"words": [
+{
+"w": "MEDELLÍN",
+"o": "Medellín",
+"t": 46.047,
+"k": true
+},
+{
+"w": "LLEVA",
+"o": "lleva",
+"t": 46.487,
+"k": false
+},
+{
+"w": "EL",
+"o": "el",
+"t": 46.687,
+"k": false
+}
+],
+"end": 46.807
+},
+{
+"t": 46.807,
+"seg": 17,
+"words": [
+{
+"w": "NOMBRE",
+"o": "nombre",
+"t": 46.807,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 47.047,
+"k": false
+},
+{
+"w": "UN",
+"o": "un",
+"t": 47.207,
+"k": false
+}
+],
+"end": 47.307
+},
+{
+"t": 47.307,
+"seg": 17,
+"words": [
+{
+"w": "ROMANO.",
+"o": "romano.",
+"t": 47.307,
+"k": true
+}
+],
+"end": 47.847
+},
+{
+"t": 47.847,
+"seg": 18,
+"words": [
+{
+"w": "MAÑANA:",
+"o": "Mañana:",
+"t": 47.847,
+"k": false
+}
+],
+"end": 48.607
+},
+{
+"t": 48.607,
+"seg": 18,
+"words": [
+{
+"w": "LA",
+"o": "la",
+"t": 48.607,
+"k": false
+},
+{
+"w": "CANCIÓN",
+"o": "canción",
+"t": 48.687,
+"k": false
+},
+{
+"w": "DE",
+"o": "de",
+"t": 49.067,
+"k": false
+}
+],
+"end": 49.227
+},
+{
+"t": 49.227,
+"seg": 18,
+"words": [
+{
+"w": "SHAKIRA",
+"o": "Shakira",
+"t": 49.227,
+"k": true
+},
+{
+"w": "QUE",
+"o": "que",
+"t": 49.647,
+"k": false
+}
+],
+"end": 49.847
+},
+{
+"t": 49.847,
+"seg": 18,
+"words": [
+{
+"w": "ROMPIÓ",
+"o": "rompió",
+"t": 49.847,
+"k": false
+},
+{
+"w": "RÉCORDS.",
+"o": "récords.",
+"t": 50.267,
+"k": true
+}
+],
+"end": 51.091
+}
+]
+}

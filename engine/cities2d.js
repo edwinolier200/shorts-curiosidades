@@ -249,3 +249,116 @@ export function sign(ctx, x, y, text, { k = 1, size = 90, color = '#F6E7C1', ink
   if (cross > 0) { ctx.strokeStyle = '#E63B2E'; ctx.lineWidth = size * 0.16; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-w * 0.42, size * 0.05); ctx.lineTo(-w * 0.42 + w * 0.84 * clamp(cross), size * 0.05); ctx.stroke(); }
   ctx.restore();
 }
+
+// ════ 2026-12-15 (031 Medellín, CALIDAD paso 2b): valley slopes, cable car, a castle on a hill, Roman ruins, a royal parchment.
+//   CT.slope(ctx, x0, y0, x1, y1, { seed, k, t, hour })   hillside packed with little brick houses (each pops in with k), lit windows at dusk
+//   CT.cableCar(ctx, [x0,y0], [x1,y1], { t, n, col, k })   cable between two towers with gondolas gliding along it (generic, no brand)
+//   CT.castle(ctx, x, y, s, { k, flag, t })                medieval castle on a rocky hill (walls, towers, battlements, a flag)
+//   CT.ruins(ctx, x, y, s, { k, t })                        Roman theatre: stone tiers (cavea) + broken columns + a half arch
+//   CT.scroll(ctx, x, y, w, { lines, k, unroll, seal, title }) parchment that unrolls from the top, with text and a red wax seal
+export function slope(ctx, x0, y0, x1, y1, { seed = 11, k = 1, t = 0, hour = 0.5, ground = '#4E7F3E' } = {}) {
+  // a hillside covered in brick houses, like the valley slopes of Medellín. (x0,y0) = foot, (x1,y1) = top; the top may be on either side.
+  ctx.save();
+  if (x1 < x0) { ctx.translate(x0 + x1, 0); ctx.scale(-1, 1); }
+  const L = Math.min(x0, x1), R = Math.max(x0, x1), w = R - L;
+  const top = (f) => y0 + (y1 - y0) * Math.pow(Math.sin(clamp(f) * Math.PI / 2), 0.7);       // convex mound, flattening at the summit
+  ctx.beginPath(); ctx.moveTo(L - 60, y0 + 60);
+  for (let i = 0; i <= 24; i++) { const f = i / 24; ctx.lineTo(L + w * f, top(f)); }
+  ctx.lineTo(R + 80, y1 + 4); ctx.lineTo(R + 80, y0 + 60); ctx.closePath();
+  ctx.fillStyle = lit(ctx, ground, L, y1, R, y0, { k: 0.8 }); ctx.fill();
+  ctx.save(); ctx.clip();
+  const BR = ['#B8573A', '#C9693F', '#A84B35', '#D07A4E', '#9E4630', '#BF6142'], night = hour > 0.75;
+  const cw = 54, rh = 40, cols = Math.ceil(w / cw) + 2, rows = Math.ceil((y0 - y1) / rh) + 2;
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    const i = r * cols + c, h1 = hash01(i, seed), h2 = hash01(i + 3, seed);
+    const bx = L + (c - 0.5 + (r % 2) * 0.5) * cw + (h1 - 0.5) * 14, f = (bx - L) / w;
+    const by = top(f) + 26 + r * rh + h2 * 8; if (by > y0 + 70) continue;
+    if (hash01(i + 11, seed) > 0.93) { tree(ctx, bx, by + 6, 62, { t, seed: i }); continue; }                 // a few trees between the houses
+    const kk = clamp(k * 1.6 - (1 - f) * 0.6 - r * 0.02); if (kk <= 0) continue;
+    const ww = 40 + hash01(i + 2, seed) * 22, hh = (30 + hash01(i + 4, seed) * 30) * E3(kk), col = BR[Math.floor(hash01(i + 5, seed) * BR.length)];
+    ctx.fillStyle = 'rgba(40,20,10,0.25)'; ctx.fillRect(bx - ww / 2 + 5, by - hh + 5, ww, hh);
+    ctx.fillStyle = lit(ctx, col, bx - ww / 2, by - hh, bx + ww / 2, by, { k: 0.8 }); ctx.fillRect(bx - ww / 2, by - hh, ww, hh);
+    ctx.strokeStyle = 'rgba(80,30,20,0.3)'; ctx.lineWidth = 1.3; for (let yy = by - hh + 7; yy < by; yy += 7) { ctx.beginPath(); ctx.moveTo(bx - ww / 2, yy); ctx.lineTo(bx + ww / 2, yy); ctx.stroke(); }
+    const roof = hash01(i + 7, seed); ctx.fillStyle = roof > 0.75 ? '#7FA8C9' : roof > 0.4 ? '#8E8A86' : '#C9C3B8'; ctx.fillRect(bx - ww / 2 - 3, by - hh - 5, ww + 6, 5);
+    const on = night && hash01(i + Math.floor(t * 0.4), seed + 3) > 0.35;
+    ctx.fillStyle = on ? 'rgba(255,214,120,0.95)' : 'rgba(30,40,60,0.7)'; ctx.fillRect(bx - ww * 0.28, by - hh * 0.62, ww * 0.18, hh * 0.28); ctx.fillRect(bx + ww * 0.1, by - hh * 0.62, ww * 0.18, hh * 0.28);
+  }
+  ctx.restore();
+  // rim light along the ridge
+  ctx.strokeStyle = 'rgba(255,255,255,0.18)'; ctx.lineWidth = 5; ctx.beginPath(); for (let i = 0; i <= 24; i++) { const f = i / 24; i ? ctx.lineTo(L + w * f, top(f)) : ctx.moveTo(L, top(0)); } ctx.stroke();
+  ctx.restore();
+}
+export function cableCar(ctx, a, b, { t = 0, n = 4, col = '#E8C43A', k = 1 } = {}) {
+  if (k <= 0) return; ctx.save(); ctx.globalAlpha *= clamp(k * 1.5);
+  const tower = (x, y) => { ctx.fillStyle = lit(ctx, '#9AA3B5', x - 10, y - 140, x + 10, y); ctx.beginPath(); ctx.moveTo(x - 14, y); ctx.lineTo(x - 5, y - 150); ctx.lineTo(x + 5, y - 150); ctx.lineTo(x + 14, y); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#5C6478'; ctx.fillRect(x - 30, y - 158, 60, 10); };
+  const A = [a[0], a[1] - 150], B = [b[0], b[1] - 150];
+  tower(...a); tower(...b);
+  const sag = (u) => [A[0] + (B[0] - A[0]) * u, A[1] + (B[1] - A[1]) * u + Math.sin(u * Math.PI) * 40];
+  ctx.strokeStyle = '#2A2F3A'; ctx.lineWidth = 4; ctx.beginPath(); for (let i = 0; i <= 30; i++) { const p = sag(i / 30); i ? ctx.lineTo(...p) : ctx.moveTo(...p); } ctx.stroke();
+  for (let i = 0; i < n; i++) {
+    const u = (t * 0.05 + i / n) % 1, [px, py] = sag(u), s = 44;
+    ctx.strokeStyle = '#2A2F3A'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px, py + 30); ctx.stroke();
+    ctx.fillStyle = lit(ctx, col, px - s / 2, py + 30, px + s / 2, py + 30 + s * 0.8); ctx.beginPath(); ctx.roundRect(px - s / 2, py + 30, s, s * 0.8, 10); ctx.fill();
+    ctx.fillStyle = 'rgba(170,215,255,0.9)'; ctx.fillRect(px - s * 0.38, py + 38, s * 0.76, s * 0.3);
+    ctx.strokeStyle = shadeHex(col, -0.4); ctx.lineWidth = 2.5; ctx.beginPath(); ctx.roundRect(px - s / 2, py + 30, s, s * 0.8, 10); ctx.stroke();
+  }
+  ctx.restore();
+}
+export function castle(ctx, x, y, s, { k = 1, flag = '#C8102E', t = 0 } = {}) {
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); const kk = E3(clamp(k)); ctx.scale(1, kk); ctx.globalAlpha *= clamp(k * 2);
+  // rocky hill
+  ctx.fillStyle = lit(ctx, '#B69A6A', -s, -s * 0.5, s, 0, { k: 0.8 }); ctx.beginPath(); ctx.moveTo(-s * 1.1, 0); ctx.quadraticCurveTo(-s * 0.5, -s * 0.55, 0, -s * 0.5); ctx.quadraticCurveTo(s * 0.6, -s * 0.5, s * 1.15, 0); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = 'rgba(90,70,40,0.25)'; for (let i = 0; i < 9; i++) { ctx.beginPath(); ctx.ellipse(-s * 0.8 + i * s * 0.2, -s * 0.12 - Math.sin(i) * s * 0.06, s * 0.08, s * 0.03, 0, 0, TAU); ctx.fill(); }
+  const STONE = '#D8C9A6', base = -s * 0.48;
+  const wall = (x0, w, h) => { ctx.fillStyle = lit(ctx, STONE, x0, base - h, x0 + w, base, { k: 0.8 }); ctx.fillRect(x0, base - h, w, h);
+    const m = s * 0.045; for (let xx = x0; xx < x0 + w - 1; xx += m * 2) ctx.fillRect(xx, base - h - m, m, m);                  // battlements
+    ctx.strokeStyle = 'rgba(110,90,60,0.35)'; ctx.lineWidth = 1.5; for (let yy = base - h + m; yy < base; yy += m) { ctx.beginPath(); ctx.moveTo(x0, yy); ctx.lineTo(x0 + w, yy); ctx.stroke(); } };
+  wall(-s * 0.62, s * 1.24, s * 0.2);
+  [[-s * 0.66, s * 0.36], [s * 0.5, s * 0.36], [-s * 0.12, s * 0.5]].forEach(([tx, th]) => { wall(tx, s * 0.18, th);
+    ctx.fillStyle = '#2A2F3A'; ctx.beginPath(); ctx.roundRect(tx + s * 0.065, base - th * 0.7, s * 0.05, s * 0.09, [s * 0.025, s * 0.025, 0, 0]); ctx.fill(); });
+  ctx.fillStyle = '#2A2F3A'; ctx.beginPath(); ctx.roundRect(-s * 0.06, base - s * 0.14, s * 0.12, s * 0.14, [s * 0.06, s * 0.06, 0, 0]); ctx.fill();     // gate
+  // flag on the keep
+  const fx = -s * 0.03, fy = base - s * 0.55; ctx.strokeStyle = '#3A2F2A'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(fx, fy + s * 0.05); ctx.lineTo(fx, fy - s * 0.16); ctx.stroke();
+  ctx.fillStyle = flag; ctx.beginPath(); ctx.moveTo(fx, fy - s * 0.16); for (let i = 0; i <= 8; i++) ctx.lineTo(fx + i * s * 0.02, fy - s * 0.16 + Math.sin(t * 5 + i * 0.8) * s * 0.012); for (let i = 8; i >= 0; i--) ctx.lineTo(fx + i * s * 0.02, fy - s * 0.08 + Math.sin(t * 5 + i * 0.8) * s * 0.012); ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+export function ruins(ctx, x, y, s, { k = 1, t = 0 } = {}) {
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.globalAlpha *= clamp(k * 2);
+  const ST = '#E2D3B0';
+  contact(ctx, 0, 0, s * 2.2, { a: 0.3 });
+  // cavea: stone half-rings, outer rows higher; each tier = a lit riser band + a lighter seat on top; the orchestra (a sand half-disc) in front
+  const TC = ['#CDBB92', '#D3C29A', '#D9C9A3', '#DFD0AC', '#E5D7B5', '#EBDEBE'];
+  for (let i = 0; i < 6; i++) { const r = s * (1 - i * 0.12), ry = r * 0.32, yy = -(5 - i) * s * 0.075, h = s * 0.075;
+    ctx.fillStyle = lit(ctx, TC[i], -r, yy - ry, r, yy + h, { k: 0.5 }); ctx.beginPath(); ctx.ellipse(0, yy, r, ry, 0, Math.PI, TAU); ctx.lineTo(r, yy + h); ctx.lineTo(-r, yy + h); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(110,85,50,0.45)'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.ellipse(0, yy, r, ry, 0, Math.PI, TAU); ctx.stroke();
+    for (let j = 1; j < 6; j++) { const a = Math.PI + (j / 6) * Math.PI; ctx.beginPath(); ctx.moveTo(Math.cos(a) * r, yy + Math.sin(a) * ry); ctx.lineTo(Math.cos(a) * r * 0.88, yy + Math.sin(a) * ry * 0.88 + h * 0.6); ctx.stroke(); } }  // aisles
+  ctx.fillStyle = lit(ctx, '#E9D9A8', -s * 0.4, 0, s * 0.4, s * 0.2, { k: 0.4 }); ctx.beginPath(); ctx.ellipse(0, s * 0.03, s * 0.36, s * 0.11, 0, Math.PI, TAU); ctx.lineTo(s * 0.36, s * 0.06); ctx.lineTo(-s * 0.36, s * 0.06); ctx.fill();
+  // broken columns (front) and a half arch
+  [[-s * 0.75, 0.9], [-s * 0.45, 0.55], [s * 0.45, 0.75], [s * 0.75, 0.4]].forEach(([cx, hf], i) => { const h = s * 0.7 * hf, w = s * 0.1, kk = E3(clamp(k * 1.6 - i * 0.15));
+    ctx.fillStyle = lit(ctx, '#F1E6CC', cx - w / 2, 0, cx + w / 2, 0); ctx.fillRect(cx - w / 2, s * 0.25 - h * kk, w, h * kk);
+    ctx.strokeStyle = 'rgba(120,95,60,0.35)'; ctx.lineWidth = 2; for (let j = 1; j < 4; j++) { ctx.beginPath(); ctx.moveTo(cx - w / 2 + j * w / 4, s * 0.25 - h * kk); ctx.lineTo(cx - w / 2 + j * w / 4, s * 0.25); ctx.stroke(); }
+    ctx.fillStyle = '#D6C59E'; ctx.fillRect(cx - w * 0.7, s * 0.25 - s * 0.04, w * 1.4, s * 0.04);
+    ctx.beginPath(); ctx.moveTo(cx - w / 2, s * 0.25 - h * kk); ctx.lineTo(cx - w * 0.1, s * 0.25 - h * kk - s * 0.04); ctx.lineTo(cx + w / 2, s * 0.25 - h * kk + s * 0.02); ctx.closePath(); ctx.fillStyle = '#F1E6CC'; ctx.fill(); });
+  ctx.restore();
+}
+const shadeHexSafe = (h, f) => shadeHex(h, f);
+export function scroll(ctx, x, y, w, { lines = [], k = 1, unroll = 1, seal = 1, title = '' } = {}) {
+  if (k <= 0.001) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  const H = (w * 0.9) * E3(clamp(unroll)), rr = w * 0.06;
+  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(-w / 2 + 12, 14, w, H);
+  ctx.fillStyle = lit(ctx, '#F3E2B8', -w / 2, 0, w / 2, H, { k: 0.7 }); ctx.fillRect(-w / 2, 0, w, H);
+  ctx.fillStyle = 'rgba(150,110,50,0.15)'; for (let i = 0; i < 7; i++) { ctx.beginPath(); ctx.ellipse(-w * 0.3 + hash01(i, 4) * w * 0.6, H * hash01(i, 5), w * 0.08, w * 0.04, 0, 0, TAU); ctx.fill(); }
+  ctx.save(); ctx.beginPath(); ctx.rect(-w / 2, 0, w, H); ctx.clip(); ctx.fillStyle = '#4A3420'; ctx.textAlign = 'center';
+  if (title) { ctx.font = `900 ${w * 0.075}px Heavy`; ctx.fillText(title, 0, w * 0.15); }
+  ctx.font = `800 ${w * 0.055}px UI`; lines.forEach((l, i) => ctx.fillText(l, 0, w * (title ? 0.27 : 0.15) + i * w * 0.085));
+  ctx.restore();
+  const roll = (yy) => { ctx.fillStyle = lit(ctx, '#D9BF85', 0, yy - rr, 0, yy + rr); ctx.beginPath(); ctx.roundRect(-w / 2 - rr * 0.5, yy - rr, w + rr, rr * 2, rr); ctx.fill();
+    ctx.fillStyle = '#8A6A3A'; ctx.beginPath(); ctx.arc(-w / 2 - rr * 0.5, yy, rr * 0.7, 0, TAU); ctx.arc(w / 2 + rr * 0.5, yy, rr * 0.7, 0, TAU); ctx.fill(); };
+  roll(0); roll(H);
+  if (seal > 0 && unroll > 0.9) { const sk = E3(clamp(seal)); ctx.save(); ctx.translate(w * 0.3, H - w * 0.12); ctx.scale(sk, sk); ctx.rotate(-0.2);
+    ctx.fillStyle = ST_radial(ctx); ctx.beginPath(); for (let i = 0; i < 14; i++) { const a = i / 14 * TAU, r = w * (i % 2 ? 0.085 : 0.1); ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(80,0,0,0.5)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, w * 0.055, 0, TAU); ctx.stroke(); ctx.restore(); }
+  ctx.restore();
+}
+const ST_radial = (ctx) => radialLit(ctx, '#B3202A', 0, 0, 60);

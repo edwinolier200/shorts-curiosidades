@@ -1,0 +1,741 @@
+{
+ "duration": 51.691,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 1.984,
+   "text": "¿Sabes por qué Medellín se llama así?",
+   "words": [
+    {
+     "w": "¿Sabes",
+     "t": 0.25
+    },
+    {
+     "w": "por",
+     "t": 0.49
+    },
+    {
+     "w": "qué",
+     "t": 0.63
+    },
+    {
+     "w": "Medellín",
+     "t": 0.85
+    },
+    {
+     "w": "se",
+     "t": 1.37
+    },
+    {
+     "w": "llama",
+     "t": 1.43
+    },
+    {
+     "w": "así?",
+     "t": 1.67
+    }
+   ],
+   "heard": " ¿Sabes  por  qué  Medellín  se  llama  así?",
+   "match": 1.0
+  },
+  {
+   "i": 2,
+   "start": 2.134,
+   "end": 4.458,
+   "text": "Te adelanto: el nombre no es colombiano.",
+   "words": [
+    {
+     "w": "Te",
+     "t": 2.134
+    },
+    {
+     "w": "adelanto:",
+     "t": 2.174
+    },
+    {
+     "w": "el",
+     "t": 2.854
+    },
+    {
+     "w": "nombre",
+     "t": 3.014
+    },
+    {
+     "w": "no",
+     "t": 3.354
+    },
+    {
+     "w": "es",
+     "t": 3.634
+    },
+    {
+     "w": "colombiano.",
+     "t": 3.794
+    }
+   ],
+   "heard": " adelante.  El  nombre  no  es  colombiano.",
+   "match": 0.71
+  },
+  {
+   "i": 3,
+   "start": 4.608,
+   "end": 7.989,
+   "text": "En mil seiscientos dieciséis: San Lorenzo de Aburrá.",
+   "words": [
+    {
+     "w": "En",
+     "t": 4.608
+    },
+    {
+     "w": "mil",
+     "t": 4.748
+    },
+    {
+     "w": "seiscientos",
+     "t": 4.788
+    },
+    {
+     "w": "dieciséis:",
+     "t": 4.828
+    },
+    {
+     "w": "San",
+     "t": 6.828
+    },
+    {
+     "w": "Lorenzo",
+     "t": 6.948
+    },
+    {
+     "w": "de",
+     "t": 7.448
+    },
+    {
+     "w": "Aburrá.",
+     "t": 7.588
+    }
+   ],
+   "heard": " en  1616,  San  Lorenzo  de  Aburlá.",
+   "match": 0.88
+  },
+  {
+   "i": 4,
+   "start": 8.139,
+   "end": 10.345,
+   "text": "Un poblado para proteger a los indígenas.",
+   "words": [
+    {
+     "w": "Un",
+     "t": 8.139
+    },
+    {
+     "w": "poblado",
+     "t": 8.259
+    },
+    {
+     "w": "para",
+     "t": 8.699
+    },
+    {
+     "w": "proteger",
+     "t": 8.899
+    },
+    {
+     "w": "a",
+     "t": 9.399
+    },
+    {
+     "w": "los",
+     "t": 9.499
+    },
+    {
+     "w": "indígenas.",
+     "t": 9.619
+    }
+   ],
+   "heard": " un  poblado  para  proteger  a  los  indígenas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 10.495,
+   "end": 13.461,
+   "text": "Hasta que llegó mil seiscientos setenta y cinco.",
+   "words": [
+    {
+     "w": "Hasta",
+     "t": 10.495
+    },
+    {
+     "w": "que",
+     "t": 10.755
+    },
+    {
+     "w": "llegó",
+     "t": 10.915
+    },
+    {
+     "w": "mil",
+     "t": 11.155
+    },
+    {
+     "w": "seiscientos",
+     "t": 11.195
+    },
+    {
+     "w": "setenta",
+     "t": 11.235
+    },
+    {
+     "w": "y",
+     "t": 11.275
+    },
+    {
+     "w": "cinco.",
+     "t": 11.315
+    }
+   ],
+   "heard": " hasta  que  llegó  1675.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 13.611,
+   "end": 18.167,
+   "text": "La volvieron villa, con un nombre larguísimo.",
+   "words": [
+    {
+     "w": "La",
+     "t": 13.611
+    },
+    {
+     "w": "volvieron",
+     "t": 14.311
+    },
+    {
+     "w": "villa,",
+     "t": 14.691
+    },
+    {
+     "w": "con",
+     "t": 15.311
+    },
+    {
+     "w": "un",
+     "t": 15.611
+    },
+    {
+     "w": "nombre",
+     "t": 15.711
+    },
+    {
+     "w": "larguísimo.",
+     "t": 15.991
+    }
+   ],
+   "heard": " La  volvieron  Villa,  con  un  nombre  larguísimo.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 18.317,
+   "end": 20.837,
+   "text": "Villa de Nuestra Señora de la Candelaria de Medellín.",
+   "words": [
+    {
+     "w": "Villa",
+     "t": 18.317
+    },
+    {
+     "w": "de",
+     "t": 18.577
+    },
+    {
+     "w": "Nuestra",
+     "t": 18.737
+    },
+    {
+     "w": "Señora",
+     "t": 19.037
+    },
+    {
+     "w": "de",
+     "t": 19.497
+    },
+    {
+     "w": "la",
+     "t": 19.597
+    },
+    {
+     "w": "Candelaria",
+     "t": 19.697
+    },
+    {
+     "w": "de",
+     "t": 20.217
+    },
+    {
+     "w": "Medellín.",
+     "t": 20.357
+    }
+   ],
+   "heard": " Villa  de  Nuestra  Señora  de  la  Candelaria  de  Medellín.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 20.987,
+   "end": 23.056,
+   "text": "¿Y por qué Medellín? Por un conde español.",
+   "words": [
+    {
+     "w": "¿Y",
+     "t": 20.987
+    },
+    {
+     "w": "por",
+     "t": 21.067
+    },
+    {
+     "w": "qué",
+     "t": 21.207
+    },
+    {
+     "w": "Medellín?",
+     "t": 21.347
+    },
+    {
+     "w": "Por",
+     "t": 22.027
+    },
+    {
+     "w": "un",
+     "t": 22.167
+    },
+    {
+     "w": "conde",
+     "t": 22.267
+    },
+    {
+     "w": "español.",
+     "t": 22.467
+    }
+   ],
+   "heard": " ¿Y  por  qué  Medellín,  por  un  cond  español?",
+   "match": 0.88
+  },
+  {
+   "i": 9,
+   "start": 23.206,
+   "end": 25.05,
+   "text": "Ayudó a que aprobaran la villa en España.",
+   "words": [
+    {
+     "w": "Ayudó",
+     "t": 23.206
+    },
+    {
+     "w": "a",
+     "t": 23.526
+    },
+    {
+     "w": "que",
+     "t": 23.646
+    },
+    {
+     "w": "aprobaran",
+     "t": 23.746
+    },
+    {
+     "w": "la",
+     "t": 24.206
+    },
+    {
+     "w": "villa",
+     "t": 24.306
+    },
+    {
+     "w": "en",
+     "t": 24.466
+    },
+    {
+     "w": "España.",
+     "t": 24.606
+    }
+   ],
+   "heard": " ayudo  a  que  aprobaran  la  villa  en  España.",
+   "match": 0.88
+  },
+  {
+   "i": 10,
+   "start": 25.2,
+   "end": 27.193,
+   "text": "Su título venía de un pueblo de Extremadura.",
+   "words": [
+    {
+     "w": "Su",
+     "t": 25.2
+    },
+    {
+     "w": "título",
+     "t": 25.28
+    },
+    {
+     "w": "venía",
+     "t": 25.54
+    },
+    {
+     "w": "de",
+     "t": 25.98
+    },
+    {
+     "w": "un",
+     "t": 26.12
+    },
+    {
+     "w": "pueblo",
+     "t": 26.2
+    },
+    {
+     "w": "de",
+     "t": 26.42
+    },
+    {
+     "w": "Extremadura.",
+     "t": 26.58
+    }
+   ],
+   "heard": " Su  título  venía  de  un  pueblo  de  Extremadura.",
+   "match": 1.0
+  },
+  {
+   "i": 11,
+   "start": 27.343,
+   "end": 29.92,
+   "text": "Reto: ¿cuántos años tiene la palabra Medellín?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 27.343
+    },
+    {
+     "w": "¿cuántos",
+     "t": 28.143
+    },
+    {
+     "w": "años",
+     "t": 28.483
+    },
+    {
+     "w": "tiene",
+     "t": 28.643
+    },
+    {
+     "w": "la",
+     "t": 28.943
+    },
+    {
+     "w": "palabra",
+     "t": 29.063
+    },
+    {
+     "w": "Medellín?",
+     "t": 29.363
+    }
+   ],
+   "heard": " Reto,  ¿cuántos  años  tiene  la  palabra  Medellín?",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 30.07,
+   "end": 33.368,
+   "text": "La A: trescientos cincuenta. La B: más de dos mil.",
+   "words": [
+    {
+     "w": "La",
+     "t": 30.07
+    },
+    {
+     "w": "A:",
+     "t": 30.21
+    },
+    {
+     "w": "trescientos",
+     "t": 30.67
+    },
+    {
+     "w": "cincuenta.",
+     "t": 30.71
+    },
+    {
+     "w": "La",
+     "t": 31.97
+    },
+    {
+     "w": "B:",
+     "t": 32.23
+    },
+    {
+     "w": "más",
+     "t": 32.61
+    },
+    {
+     "w": "de",
+     "t": 32.75
+    },
+    {
+     "w": "dos",
+     "t": 32.91
+    },
+    {
+     "w": "mil.",
+     "t": 33.09
+    }
+   ],
+   "heard": " La  A,  350.  La  B,  más  de  2 .000.",
+   "match": 0.9
+  },
+  {
+   "i": 13,
+   "start": 33.518,
+   "end": 36.007,
+   "text": "Escribe tu respuesta antes de ver el final.",
+   "words": [
+    {
+     "w": "Escribe",
+     "t": 33.518
+    },
+    {
+     "w": "tu",
+     "t": 33.898
+    },
+    {
+     "w": "respuesta",
+     "t": 34.118
+    },
+    {
+     "w": "antes",
+     "t": 34.678
+    },
+    {
+     "w": "de",
+     "t": 35.198
+    },
+    {
+     "w": "ver",
+     "t": 35.418
+    },
+    {
+     "w": "el",
+     "t": 35.558
+    },
+    {
+     "w": "final.",
+     "t": 35.658
+    }
+   ],
+   "heard": " Escribe  tu  respuesta  antes  de  ver  el  final.",
+   "match": 1.0
+  },
+  {
+   "i": 14,
+   "start": 36.157,
+   "end": 38.614,
+   "text": "Guárdalo y mándaselo a alguien paisa.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 36.157
+    },
+    {
+     "w": "y",
+     "t": 36.697
+    },
+    {
+     "w": "mándaselo",
+     "t": 36.937
+    },
+    {
+     "w": "a",
+     "t": 37.677
+    },
+    {
+     "w": "alguien",
+     "t": 37.857
+    },
+    {
+     "w": "paisa.",
+     "t": 38.097
+    }
+   ],
+   "heard": " Guárdalo  y  mandáselo  a  alguien  paisa.",
+   "match": 0.83
+  },
+  {
+   "i": 15,
+   "start": 38.764,
+   "end": 42.114,
+   "text": "Respuesta: la B. Viene de una ciudad romana.",
+   "words": [
+    {
+     "w": "Respuesta:",
+     "t": 39.524
+    },
+    {
+     "w": "la",
+     "t": 39.964
+    },
+    {
+     "w": "B.",
+     "t": 40.284
+    },
+    {
+     "w": "Viene",
+     "t": 40.484
+    },
+    {
+     "w": "de",
+     "t": 40.984
+    },
+    {
+     "w": "una",
+     "t": 41.144
+    },
+    {
+     "w": "ciudad",
+     "t": 41.284
+    },
+    {
+     "w": "romana.",
+     "t": 41.504
+    }
+   ],
+   "heard": " Respuesta  la  B  viene  de  una  ciudad  romana.",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 42.264,
+   "end": 45.897,
+   "text": "Metellinum, fundada por el cónsul Quinto Cecilio Metelo.",
+   "words": [
+    {
+     "w": "Metellinum,",
+     "t": 42.264
+    },
+    {
+     "w": "fundada",
+     "t": 43.164
+    },
+    {
+     "w": "por",
+     "t": 43.724
+    },
+    {
+     "w": "el",
+     "t": 44.004
+    },
+    {
+     "w": "cónsul",
+     "t": 44.144
+    },
+    {
+     "w": "Quinto",
+     "t": 44.584
+    },
+    {
+     "w": "Cecilio",
+     "t": 44.964
+    },
+    {
+     "w": "Metelo.",
+     "t": 45.464
+    }
+   ],
+   "heard": " metellinum,  fundada  por  el  consul  quinto  Cecilio  Metelo.",
+   "match": 0.88
+  },
+  {
+   "i": 17,
+   "start": 46.047,
+   "end": 47.697,
+   "text": "Medellín lleva el nombre de un romano.",
+   "words": [
+    {
+     "w": "Medellín",
+     "t": 46.047
+    },
+    {
+     "w": "lleva",
+     "t": 46.487
+    },
+    {
+     "w": "el",
+     "t": 46.687
+    },
+    {
+     "w": "nombre",
+     "t": 46.807
+    },
+    {
+     "w": "de",
+     "t": 47.047
+    },
+    {
+     "w": "un",
+     "t": 47.207
+    },
+    {
+     "w": "romano.",
+     "t": 47.307
+    }
+   ],
+   "heard": " Medellín  lleva  el  nombre  de  un  romano.",
+   "match": 1.0
+  },
+  {
+   "i": 18,
+   "start": 47.847,
+   "end": 50.841,
+   "text": "Mañana: la canción de Shakira que rompió récords.",
+   "words": [
+    {
+     "w": "Mañana:",
+     "t": 47.847
+    },
+    {
+     "w": "la",
+     "t": 48.607
+    },
+    {
+     "w": "canción",
+     "t": 48.687
+    },
+    {
+     "w": "de",
+     "t": 49.067
+    },
+    {
+     "w": "Shakira",
+     "t": 49.227
+    },
+    {
+     "w": "que",
+     "t": 49.647
+    },
+    {
+     "w": "rompió",
+     "t": 49.847
+    },
+    {
+     "w": "récords.",
+     "t": 50.267
+    }
+   ],
+   "heard": " mañana,  la  canción  de  Shakira  que  rompió  records.",
+   "match": 0.88
+  }
+ ]
+}
