@@ -54,7 +54,7 @@ Antes de producir cada tema hay que verificar los datos (PLAYBOOK, paso 1) y seg
 | 029 | 2026-12-13 | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas cada noche? (prometido por 022; ÚLTIMO de la serie: el cierre anuncia "el próximo domingo: ¿por qué Venezuela se llama así?") | 🤯 Domingo: ¿Qué le pasa a tu cuerpo si…? (cierre) | ¿Qué le pasa a tu cuerpo si duermes solo 5 horas? 😴 | hecho |
 | 030 | 2026-12-14 | Mientras ves esto, tu cerebro gasta cerca del 20 % de tu energía (prometido por 023; sin Don Tito) | 🫀 Lunes del cuerpo |  | hecho (2026-12-14) |
 | 031 | 2026-12-15 | ¿Por qué Medellín se llama Medellín? Viene de un pueblo de España. Reto A/B | 🏙️ Martes: ¿Por qué se llama así? |  | hecho (2026-12-15) |
-| 032 | 2026-12-16 | Shakira y la canción de despecho que rompió récords Guinness (Music Session 53, 2023) | 🎤 Miércoles de artistas virales |  | pendiente |
+| 032 | 2026-12-16 | Shakira y la canción de despecho que rompió récords Guinness (Music Session 53, 2023) | 🎤 Miércoles de artistas virales |  | hecho (2026-12-16) |
 | 033 | 2026-12-17 | ¿Subes 4 pisos de escaleras sin parar? Mira cuánto tardas y qué dice de tu corazón | 🧪 Jueves: Prueba en casa (Don Tito) |  | pendiente |
 | 034 | 2026-12-18 | ¿Aguantas la rutina de Cristiano Ronaldo? (verificar fuentes; si no hay 2, otro deportista con rutina documentada) | 🥊 Viernes: ¿Aguantas la rutina de…? |  | pendiente |
 | 035 | 2026-12-19 | Bad Bunny lanzó el celular de una fan: qué pasó y qué dijo él (2022). ¿Tuvo razón? A o B | 🎤 Sábado: polémicas de artistas |  | pendiente |

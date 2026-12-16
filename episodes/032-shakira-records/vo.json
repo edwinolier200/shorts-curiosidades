@@ -1,0 +1,687 @@
+{
+ "duration": 51.309,
+ "segments": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "end": 2.899,
+   "text": "¿Sabes cuántos récords rompió una canción de Shakira?",
+   "words": [
+    {
+     "w": "¿Sabes",
+     "t": 0.25
+    },
+    {
+     "w": "cuántos",
+     "t": 0.53
+    },
+    {
+     "w": "récords",
+     "t": 0.97
+    },
+    {
+     "w": "rompió",
+     "t": 1.23
+    },
+    {
+     "w": "una",
+     "t": 1.73
+    },
+    {
+     "w": "canción",
+     "t": 1.87
+    },
+    {
+     "w": "de",
+     "t": 2.25
+    },
+    {
+     "w": "Shakira?",
+     "t": 2.45
+    }
+   ],
+   "heard": " ¿Sabes  cuántos  records  rompió  una  canción  de  Shakira?",
+   "match": 0.88
+  },
+  {
+   "i": 2,
+   "start": 3.099,
+   "end": 5.387,
+   "text": "Hablo de su sesión con Bizarrap.",
+   "words": [
+    {
+     "w": "Hablo",
+     "t": 3.099
+    },
+    {
+     "w": "de",
+     "t": 3.459
+    },
+    {
+     "w": "su",
+     "t": 3.619
+    },
+    {
+     "w": "sesión",
+     "t": 3.659
+    },
+    {
+     "w": "con",
+     "t": 4.319
+    },
+    {
+     "w": "Bizarrap.",
+     "t": 4.599
+    }
+   ],
+   "heard": " Hablo  de  sucesión  con  Bizarrap.",
+   "match": 0.67
+  },
+  {
+   "i": 3,
+   "start": 5.587,
+   "end": 7.426,
+   "text": "Salió en enero de dos mil veintitrés.",
+   "words": [
+    {
+     "w": "Salió",
+     "t": 5.587
+    },
+    {
+     "w": "en",
+     "t": 5.847
+    },
+    {
+     "w": "enero",
+     "t": 5.947
+    },
+    {
+     "w": "de",
+     "t": 6.247
+    },
+    {
+     "w": "dos",
+     "t": 6.367
+    },
+    {
+     "w": "mil",
+     "t": 6.407
+    },
+    {
+     "w": "veintitrés.",
+     "t": 6.447
+    }
+   ],
+   "heard": " salió  en  enero  de  2023.",
+   "match": 1.0
+  },
+  {
+   "i": 4,
+   "start": 7.626,
+   "end": 10.789,
+   "text": "Una canción de despecho, con frases muy directas.",
+   "words": [
+    {
+     "w": "Una",
+     "t": 7.626
+    },
+    {
+     "w": "canción",
+     "t": 7.826
+    },
+    {
+     "w": "de",
+     "t": 8.226
+    },
+    {
+     "w": "despecho,",
+     "t": 8.446
+    },
+    {
+     "w": "con",
+     "t": 9.026
+    },
+    {
+     "w": "frases",
+     "t": 9.306
+    },
+    {
+     "w": "muy",
+     "t": 9.686
+    },
+    {
+     "w": "directas.",
+     "t": 10.066
+    }
+   ],
+   "heard": " una  canción  de  despecho  con  frases  muy  directas.",
+   "match": 1.0
+  },
+  {
+   "i": 5,
+   "start": 10.989,
+   "end": 14.574,
+   "text": "Y el mundo entero se puso a escucharla.",
+   "words": [
+    {
+     "w": "Y",
+     "t": 10.989
+    },
+    {
+     "w": "el",
+     "t": 11.049
+    },
+    {
+     "w": "mundo",
+     "t": 11.149
+    },
+    {
+     "w": "entero",
+     "t": 11.389
+    },
+    {
+     "w": "se",
+     "t": 11.849
+    },
+    {
+     "w": "puso",
+     "t": 12.029
+    },
+    {
+     "w": "a",
+     "t": 12.309
+    },
+    {
+     "w": "escucharla.",
+     "t": 12.369
+    }
+   ],
+   "heard": " y  el  mundo  entero  se  puso  a  escucharla.",
+   "match": 1.0
+  },
+  {
+   "i": 6,
+   "start": 14.774,
+   "end": 18.249,
+   "text": "En Spotify: catorce millones de reproducciones en un día.",
+   "words": [
+    {
+     "w": "En",
+     "t": 14.774
+    },
+    {
+     "w": "Spotify:",
+     "t": 14.874
+    },
+    {
+     "w": "catorce",
+     "t": 15.714
+    },
+    {
+     "w": "millones",
+     "t": 15.994
+    },
+    {
+     "w": "de",
+     "t": 16.354
+    },
+    {
+     "w": "reproducciones",
+     "t": 16.594
+    },
+    {
+     "w": "en",
+     "t": 17.214
+    },
+    {
+     "w": "un",
+     "t": 17.454
+    },
+    {
+     "w": "día.",
+     "t": 17.554
+    }
+   ],
+   "heard": " en  Spotify,  14  millones  de  reproducciones  en  un  día.",
+   "match": 1.0
+  },
+  {
+   "i": 7,
+   "start": 18.449,
+   "end": 21.03,
+   "text": "Ninguna canción latina había llegado tan alto.",
+   "words": [
+    {
+     "w": "Ninguna",
+     "t": 18.449
+    },
+    {
+     "w": "canción",
+     "t": 18.749
+    },
+    {
+     "w": "latina",
+     "t": 19.089
+    },
+    {
+     "w": "había",
+     "t": 19.649
+    },
+    {
+     "w": "llegado",
+     "t": 19.929
+    },
+    {
+     "w": "tan",
+     "t": 20.349
+    },
+    {
+     "w": "alto.",
+     "t": 20.489
+    }
+   ],
+   "heard": " Ninguna  canción  latina  había  llegado  tan  alto.",
+   "match": 1.0
+  },
+  {
+   "i": 8,
+   "start": 21.23,
+   "end": 25.168,
+   "text": "Cien millones de vistas, en menos de tres días.",
+   "words": [
+    {
+     "w": "Cien",
+     "t": 21.23
+    },
+    {
+     "w": "millones",
+     "t": 21.45
+    },
+    {
+     "w": "de",
+     "t": 21.81
+    },
+    {
+     "w": "vistas,",
+     "t": 22.03
+    },
+    {
+     "w": "en",
+     "t": 22.49
+    },
+    {
+     "w": "menos",
+     "t": 22.91
+    },
+    {
+     "w": "de",
+     "t": 23.09
+    },
+    {
+     "w": "tres",
+     "t": 23.29
+    },
+    {
+     "w": "días.",
+     "t": 23.49
+    }
+   ],
+   "heard": " 100  millones  de  vistas  en  menos  de  tres  días.",
+   "match": 1.0
+  },
+  {
+   "i": 9,
+   "start": 25.368,
+   "end": 27.88,
+   "text": "Reto: ¿cuántas vistas tuvo en su primer día?",
+   "words": [
+    {
+     "w": "Reto:",
+     "t": 25.368
+    },
+    {
+     "w": "¿cuántas",
+     "t": 25.948
+    },
+    {
+     "w": "vistas",
+     "t": 26.388
+    },
+    {
+     "w": "tuvo",
+     "t": 26.768
+    },
+    {
+     "w": "en",
+     "t": 27.028
+    },
+    {
+     "w": "su",
+     "t": 27.168
+    },
+    {
+     "w": "primer",
+     "t": 27.288
+    },
+    {
+     "w": "día?",
+     "t": 27.528
+    }
+   ],
+   "heard": " Tretto,  ¿cuántas  vistas  tu  en  su  primer  día?",
+   "match": 0.75
+  },
+  {
+   "i": 10,
+   "start": 28.08,
+   "end": 31.845,
+   "text": "La A: seis millones. La B: sesenta y tres millones.",
+   "words": [
+    {
+     "w": "La",
+     "t": 28.08
+    },
+    {
+     "w": "A:",
+     "t": 28.12
+    },
+    {
+     "w": "seis",
+     "t": 28.34
+    },
+    {
+     "w": "millones.",
+     "t": 28.76
+    },
+    {
+     "w": "La",
+     "t": 29.72
+    },
+    {
+     "w": "B:",
+     "t": 29.88
+    },
+    {
+     "w": "sesenta",
+     "t": 30.06
+    },
+    {
+     "w": "y",
+     "t": 30.1
+    },
+    {
+     "w": "tres",
+     "t": 30.14
+    },
+    {
+     "w": "millones.",
+     "t": 30.8
+    }
+   ],
+   "heard": " A  6  millones,  la  B  63  millones.",
+   "match": 0.9
+  },
+  {
+   "i": 11,
+   "start": 32.045,
+   "end": 34.274,
+   "text": "Escribe tu respuesta antes de ver el final.",
+   "words": [
+    {
+     "w": "Escribe",
+     "t": 32.045
+    },
+    {
+     "w": "tu",
+     "t": 32.345
+    },
+    {
+     "w": "respuesta",
+     "t": 32.525
+    },
+    {
+     "w": "antes",
+     "t": 33.024
+    },
+    {
+     "w": "de",
+     "t": 33.465
+    },
+    {
+     "w": "ver",
+     "t": 33.704
+    },
+    {
+     "w": "el",
+     "t": 33.825
+    },
+    {
+     "w": "final.",
+     "t": 33.945
+    }
+   ],
+   "heard": " Escribe  tu  respuesta  antes  de  ver  el  final.",
+   "match": 1.0
+  },
+  {
+   "i": 12,
+   "start": 34.474,
+   "end": 36.809,
+   "text": "Guárdalo y mándaselo a quien escucha despecho.",
+   "words": [
+    {
+     "w": "Guárdalo",
+     "t": 34.474
+    },
+    {
+     "w": "y",
+     "t": 34.954
+    },
+    {
+     "w": "mándaselo",
+     "t": 35.154
+    },
+    {
+     "w": "a",
+     "t": 35.734
+    },
+    {
+     "w": "quien",
+     "t": 35.814
+    },
+    {
+     "w": "escucha",
+     "t": 35.914
+    },
+    {
+     "w": "despecho.",
+     "t": 36.334
+    }
+   ],
+   "heard": " Guárdalo  y  mandáselo  a  quien  escucha  despecho.",
+   "match": 0.86
+  },
+  {
+   "i": 13,
+   "start": 37.009,
+   "end": 39.468,
+   "text": "En marzo le entregaron cuatro récords Guinness.",
+   "words": [
+    {
+     "w": "En",
+     "t": 37.009
+    },
+    {
+     "w": "marzo",
+     "t": 37.129
+    },
+    {
+     "w": "le",
+     "t": 37.489
+    },
+    {
+     "w": "entregaron",
+     "t": 37.589
+    },
+    {
+     "w": "cuatro",
+     "t": 38.049
+    },
+    {
+     "w": "récords",
+     "t": 38.329
+    },
+    {
+     "w": "Guinness.",
+     "t": 38.849
+    }
+   ],
+   "heard": " En  Marzo  le  entregaron  cuatro  records  Guinness.",
+   "match": 0.86
+  },
+  {
+   "i": 14,
+   "start": 39.668,
+   "end": 42.071,
+   "text": "La respuesta correcta es la B.",
+   "words": [
+    {
+     "w": "La",
+     "t": 39.668
+    },
+    {
+     "w": "respuesta",
+     "t": 39.748
+    },
+    {
+     "w": "correcta",
+     "t": 40.008
+    },
+    {
+     "w": "es",
+     "t": 40.848
+    },
+    {
+     "w": "la",
+     "t": 41.048
+    },
+    {
+     "w": "B.",
+     "t": 41.228
+    }
+   ],
+   "heard": " La  respuesta  correcta  es  la  B.",
+   "match": 1.0
+  },
+  {
+   "i": 15,
+   "start": 42.271,
+   "end": 44.821,
+   "text": "Sesenta y tres millones en veinticuatro horas.",
+   "words": [
+    {
+     "w": "Sesenta",
+     "t": 42.271
+    },
+    {
+     "w": "y",
+     "t": 42.311
+    },
+    {
+     "w": "tres",
+     "t": 42.351
+    },
+    {
+     "w": "millones",
+     "t": 42.971
+    },
+    {
+     "w": "en",
+     "t": 43.331
+    },
+    {
+     "w": "veinticuatro",
+     "t": 43.671
+    },
+    {
+     "w": "horas.",
+     "t": 44.151
+    }
+   ],
+   "heard": " 63  millones  en  24  horas.",
+   "match": 1.0
+  },
+  {
+   "i": 16,
+   "start": 45.021,
+   "end": 47.707,
+   "text": "¿De qué artista quieres el próximo? Escríbelo.",
+   "words": [
+    {
+     "w": "¿De",
+     "t": 45.021
+    },
+    {
+     "w": "qué",
+     "t": 45.161
+    },
+    {
+     "w": "artista",
+     "t": 45.261
+    },
+    {
+     "w": "quieres",
+     "t": 45.681
+    },
+    {
+     "w": "el",
+     "t": 45.961
+    },
+    {
+     "w": "próximo?",
+     "t": 46.181
+    },
+    {
+     "w": "Escríbelo.",
+     "t": 47.061
+    }
+   ],
+   "heard": " de  qué  artista  quieres  el  próximo.  Escríbelo.",
+   "match": 1.0
+  },
+  {
+   "i": 17,
+   "start": 47.907,
+   "end": 50.409,
+   "text": "Mañana: ¿subes cuatro pisos sin parar?",
+   "words": [
+    {
+     "w": "Mañana:",
+     "t": 47.907
+    },
+    {
+     "w": "¿subes",
+     "t": 48.667
+    },
+    {
+     "w": "cuatro",
+     "t": 49.167
+    },
+    {
+     "w": "pisos",
+     "t": 49.367
+    },
+    {
+     "w": "sin",
+     "t": 49.827
+    },
+    {
+     "w": "parar?",
+     "t": 49.987
+    }
+   ],
+   "heard": " mañana,  subes  cuatro  pisos  sin  parar.",
+   "match": 1.0
+  }
+ ]
+}
